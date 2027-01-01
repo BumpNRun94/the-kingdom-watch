@@ -1,58 +1,45 @@
-// Original meme illustrations made for The Kingdom Watch.
-// Images are stored in public/memes/ and served from the paper's web folder.
-export default {
-  political: [
-    {
-      image: "political-1.jpg",
-      alt: "A smiling politician speaks at a podium with confetti while a voter at a kitchen table holds an almost empty wallet.",
-      caption: "When the candidate promises lower taxes and your paycheck still looks like this."
-    },
-    {
-      image: "political-2.jpg",
-      alt: "A man at a family dinner table talks with his fork raised while his family stares at him in tired silence.",
-      caption: "Me: “I will not talk about politics today.” Also me, five minutes later:"
-    },
-    {
-      image: "political-3.jpg",
-      alt: "A giant birthday cake covered in stacks of government paperwork and many lit candles sits before a wall calendar.",
-      caption: "The “temporary” government program, celebrating its 80th anniversary."
-    },
-    {
-      image: "political-4.jpg",
-      alt: "Bored city council members sit at a long table while one official points at a tiny stop sign on an easel.",
-      caption: "City council: 45 minutes to approve the minutes, 3 hours to argue about a stop sign."
-    },
-    {
-      image: "political-5.jpg",
-      alt: "A speaker reads from a paper scroll that loops around the room while an audience member holds an empty popcorn bucket.",
-      caption: "When the filibuster starts and you realize you brought no snacks."
-    }
-  ],
-  religious: [
-    {
-      image: "religious-1.jpg",
-      alt: "A wilted dark flower grows among thorns before three crosses on a hill under heavy clouds and a shaft of light.",
-      caption: "“For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.” — Romans 6:23 (KJV)"
-    },
-    {
-      image: "religious-2.jpg",
-      alt: "An open Bible rests on an old church pew beside a nearly spent candle in cold window light.",
-      caption: "“Remember now thy Creator in the days of thy youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them.” — Ecclesiastes 12:1 (KJV)"
-    },
-    {
-      image: "religious-3.jpg",
-      alt: "A lone figure kneels in shadow on rocky ground before bright light breaking through towering dark clouds.",
-      caption: "“It is a fearful thing to fall into the hands of the living God.” — Hebrews 10:31 (KJV)"
-    },
-    {
-      image: "religious-4.jpg",
-      alt: "A stone tomb stands open with the round stone rolled aside and a small green shoot growing from a crack in the floor.",
-      caption: "“Except a man be born again, he cannot see the kingdom of God.” — John 3:3 (KJV)"
-    },
-    {
-      image: "religious-5.jpg",
-      alt: "An hourglass with little sand left stands on a dark table beside a candle and a closed worn Bible.",
-      caption: "“Boast not thyself of to morrow; for thou knowest not what a day may bring forth.” — Proverbs 27:1 (KJV)"
-    }
-  ]
-};
+// Saved memes from The Patriot Post (https://patriotpost.us/memes).
+// Images are linked from The Patriot Post's CDN and are not made by The Kingdom Watch.
+// Scripture memes are not included because their images use a non-KJV translation.
+export default [
+  {"caption":"Thatcher on Freedom","alt":"Thatcher on Freedom — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-thatcher-on-freedom.jpg?v=tqv475","sourceUrl":"https://patriotpost.us/memes/1003923-thatcher-on-freedom"},
+  {"caption":"Jingle All the Way","alt":"Jingle All the Way — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-jingle-all-the-way.jpg?v=tqi3tz","sourceUrl":"https://patriotpost.us/memes/1003842-jingle-all-the-way"},
+  {"caption":"Hope It’s a Dog","alt":"Hope It’s a Dog — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-hope-it-s-a-dog.jpg?v=tqi3tv","sourceUrl":"https://patriotpost.us/memes/1003841-hope-its-a-dog"},
+  {"caption":"Happy Holidays","alt":"Happy Holidays — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-happy-holidays.jpg?v=tqi3tu","sourceUrl":"https://patriotpost.us/memes/1003840-happy-holidays"},
+  {"caption":"See You Next Year","alt":"See You Next Year — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-see-you-next-year.jpg?v=tqi3to","sourceUrl":"https://patriotpost.us/memes/1003838-see-you-next-year"},
+  {"caption":"New Year New You","alt":"New Year New You — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-new-year-new-you.jpg?v=tqi3ti","sourceUrl":"https://patriotpost.us/memes/1003837-new-year-new-you"},
+  {"caption":"New Year Resolution","alt":"New Year Resolution — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-new-year-resolution.jpg?v=tqi3te","sourceUrl":"https://patriotpost.us/memes/1003836-new-year-resolution"},
+  {"caption":"Forrest Gump New Year","alt":"Forrest Gump New Year — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-forrest-gump-new-year.jpg?v=tqi3ta","sourceUrl":"https://patriotpost.us/memes/1003835-forrest-gump-new-year"},
+  {"caption":"New Year Happy","alt":"New Year Happy — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-new-year-happy.jpg?v=tqi3t7","sourceUrl":"https://patriotpost.us/memes/1003834-new-year-happy"},
+  {"caption":"Christmas Tip","alt":"Christmas Tip — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-christmas-tip.jpg?v=tqi3so","sourceUrl":"https://patriotpost.us/memes/1003833-christmas-tip"},
+  {"caption":"Christmas Lights Ladder","alt":"Christmas Lights Ladder — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-christmas-lights-ladder.jpg?v=tqemvj","sourceUrl":"https://patriotpost.us/memes/1003788-christmas-lights-ladder"},
+  {"caption":"Gulf of John Wayne","alt":"Gulf of John Wayne — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-gulf-of-john-wayne.jpg?v=tqemvg","sourceUrl":"https://patriotpost.us/memes/1003787-gulf-of-john-wayne"},
+  {"caption":"Pelosi Catholic","alt":"Pelosi Catholic — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-pelosi-catholic.jpg?v=tq8slo","sourceUrl":"https://patriotpost.us/memes/1003726-pelosi-catholic"},
+  {"caption":"AOC Lowercase Capitalism","alt":"AOC Lowercase Capitalism — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-aoc-lowercase-capitalism.jpg?v=tq8sl9","sourceUrl":"https://patriotpost.us/memes/1003725-aoc-lowercase-capitalism"},
+  {"caption":"Musk Congressional Spending","alt":"Musk Congressional Spending — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-musk-congressional-spending.jpg?v=tq70us","sourceUrl":"https://patriotpost.us/memes/1003692-musk-congressional-spending"},
+  {"caption":"Cost of Violent Riots","alt":"Cost of Violent Riots — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-cost-of-violent-riots.jpg?v=tq5l0i","sourceUrl":"https://patriotpost.us/memes/1003666-cost-of-violent-riots"},
+  {"caption":"Washing Machine Update","alt":"Washing Machine Update — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-washing-machine-update.jpg?v=tq0sdb","sourceUrl":"https://patriotpost.us/memes/1003554-washing-machine-update"},
+  {"caption":"Dearborn First Snow","alt":"Dearborn First Snow — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-dearborn-first-snow.jpg?v=tq0sd4","sourceUrl":"https://patriotpost.us/memes/1003553-dearborn-first-snow"},
+  {"caption":"Dear Santa","alt":"Dear Santa — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-dear-santa.jpg?v=tq0scl","sourceUrl":"https://patriotpost.us/memes/1003551-dear-santa"},
+  {"caption":"Mamdani Transformation","alt":"Mamdani Transformation — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-mamdani-transformation.jpg?v=tq0sci","sourceUrl":"https://patriotpost.us/memes/1003550-mamdani-transformation"},
+  {"caption":"Every City Burning","alt":"Every City Burning — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-every-city-burning.jpg?v=tq0s2b","sourceUrl":"https://patriotpost.us/memes/1003540-every-city-burning"},
+  {"caption":"Constitution Hamstringing Government","alt":"Constitution Hamstringing Government — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-constitution-hamstringing-government.jpg?v=tq0s26","sourceUrl":"https://patriotpost.us/memes/1003539-constitution-hamstringing-government"},
+  {"caption":"Blue Wave","alt":"Blue Wave — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-blue-wave.jpg?v=to8oct","sourceUrl":"https://patriotpost.us/memes/1002680-blue-wave"},
+  {"caption":"Same Thing","alt":"Same Thing — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-islam-death-america-vote-dem.jpg?v=tmfran","sourceUrl":"https://patriotpost.us/memes/1001619-same-thing"},
+  {"caption":"Nike Goes Woke","alt":"Nike Goes Woke — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/meme-nike-collapsing.jpg?v=tld7yv","sourceUrl":"https://patriotpost.us/memes/1000979-nike-goes-woke"},
+  {"caption":"Fraud Deniers","alt":"Fraud Deniers — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01M0CWKPX5EAAM89H68TA1HJJJ.jpeg?v=tk0ldm","sourceUrl":"https://patriotpost.us/memes/130070-fraud-deniers-2026-08-19"},
+  {"caption":"Three Pillars","alt":"Three Pillars — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KYM67WRWVB7B5GSG8TM1KDDQ.jpeg?v=tivtdb","sourceUrl":"https://patriotpost.us/memes/129499-three-pillars-2026-07-28"},
+  {"caption":"Reject Injustice","alt":"Reject Injustice — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6C4QQ55V8841EPWBGDYTWM.jpeg?v=thyv61","sourceUrl":"https://patriotpost.us/memes/129051-reject-injustice-2026-07-11"},
+  {"caption":"Pick One","alt":"Pick One — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6C28MK7XY50R72KVWS2YMZ.jpeg?v=thyv4d","sourceUrl":"https://patriotpost.us/memes/129050-pick-one-2026-07-11"},
+  {"caption":"A Modern Retelling","alt":"A Modern Retelling — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6BZDE2D81TFTDSKKXHZPN7.jpeg?v=thyv10","sourceUrl":"https://patriotpost.us/memes/129048-a-modern-retelling-2026-07-11"},
+  {"caption":"Another Modern Retelling","alt":"Another Modern Retelling — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6C0F70975EDWQQZD8FCRNW.jpeg?v=thyv2n","sourceUrl":"https://patriotpost.us/memes/129049-another-modern-retelling-2026-07-11"},
+  {"caption":"Same Logic","alt":"Same Logic — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6BJYWWGRFEQ3N6PBGAF7PP.jpeg?v=thyuqz","sourceUrl":"https://patriotpost.us/memes/129042-same-logic-2026-07-11"},
+  {"caption":"C’est Bien","alt":"C’est Bien — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6BXB5A3VJREAF9EAAVR37K.jpeg?v=thyuzb","sourceUrl":"https://patriotpost.us/memes/129047-c-est-bien-2026-07-11"},
+  {"caption":"Quit It","alt":"Quit It — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6BSXPT411ZF8EHQ4CDVQ0D.jpeg?v=thyuxm","sourceUrl":"https://patriotpost.us/memes/129046-quit-it-2026-07-10"},
+  {"caption":"Cut The Ladder","alt":"Cut The Ladder — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6BNJCYVW54GYZD6B9DXY51.jpeg?v=thyuub","sourceUrl":"https://patriotpost.us/memes/129043-cut-the-ladder-2026-07-10"},
+  {"caption":"Thanks, Unions","alt":"Thanks, Unions — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6BFRSKYS8636NTXNBNC0ZF.jpeg?v=thyunp","sourceUrl":"https://patriotpost.us/memes/129041-thanks-unions-2026-07-10"},
+  {"caption":"Seen It Before","alt":"Seen It Before — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX6BEM2CAQ4BFFKC3TP1Q4ZC.jpeg?v=thyuno","sourceUrl":"https://patriotpost.us/memes/129040-seen-it-before-2026-07-10"},
+  {"caption":"Very Historical","alt":"Very Historical — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX3Z5RT46MY193X4T2RAR01E.jpeg?v=thx4xy","sourceUrl":"https://patriotpost.us/memes/129016-very-historical-2026-07-09"},
+  {"caption":"Won the Lottery","alt":"Won the Lottery — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX3Z4B7T5CF45ST9Q684K8GH.jpeg?v=thx4wc","sourceUrl":"https://patriotpost.us/memes/129015-won-the-lottery-2026-07-09"},
+  {"caption":"Not For The Better","alt":"Not For The Better — a meme from The Patriot Post","image":"https://cdn.patriotpost.us/cdn-cgi/image/width=800,format=auto/01KX3YT0XFVS688R2AVQMERVDB.jpeg?v=thx4mb","sourceUrl":"https://patriotpost.us/memes/129013-not-for-the-better-2026-07-09"}
+];

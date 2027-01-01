@@ -29,7 +29,8 @@ if (puritans.length < 24) throw new Error("Expected at least 24 Puritan quotes")
 if (baptists.length < 24) throw new Error("Expected at least 24 Baptist quotes");
 if (!facebookPosts.quotes?.length || !facebookPosts.articles?.length || !facebookPosts.history?.length) throw new Error("Expected saved Facebook quotes, articles, and history");
 if (!xPosts.quotes?.length || !xPosts.history?.length) throw new Error("Expected saved X quotes and history");
-if (memes.political?.length !== 5 || memes.religious?.length !== 5) throw new Error("Expected five political memes and five religious memes");
+if (!Array.isArray(memes) || memes.length < 10) throw new Error("Expected at least ten saved Patriot Post memes");
+if (memes.some((meme) => !meme.caption || !meme.alt || !/^https:\/\/cdn\.patriotpost\.us\//.test(meme.image || "") || !/^https:\/\/patriotpost\.us\/memes\//.test(meme.sourceUrl || ""))) throw new Error("Expected each saved meme to link to The Patriot Post");
 if (mcheyne.length !== 12) throw new Error("Expected 12 months of M'Cheyne readings");
 const mcheyneDays = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 if (mcheyne.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of M'Cheyne readings");
