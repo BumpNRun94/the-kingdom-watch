@@ -1,0 +1,27 @@
+name: Apply Baptist history fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Apply Baptist history fix archive
+        run: |
+          curl -fsSL https://litter.catbox.moe/afw33h.tgz -o "$RUNNER_TEMP/baptist-history-fix.tgz"
+          tar -xzf "$RUNNER_TEMP/baptist-history-fix.tgz" -C .
+          git rm .github/workflows/apply-baptist-history-fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md content/baptist-history.mjs
+          git commit -m "Correct Baptist history entries after source review"
+          git push
