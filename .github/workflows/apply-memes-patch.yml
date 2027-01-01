@@ -1,0 +1,46 @@
+name: Apply memes patch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Add meme images and apply the patch
+        run: |
+          mkdir -p public/memes
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/03412dd7-c8c9-4641-9cc2-b436ccf3b657.jpg' -o public/memes/political-1.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/666a69f0-dfd4-4a12-bccc-ca4aaf152a3e.jpg' -o public/memes/political-2.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/8f040dbd-ea6f-40b7-b4c6-f86bfbad30c3.jpg' -o public/memes/political-3.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/2aaf5a3f-1da2-4a90-855a-dfb65681e345.jpg' -o public/memes/political-4.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/1de1d4c5-145c-46e9-989a-3da8a552b1ef.jpg' -o public/memes/political-5.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/fb7e609b-259e-4e65-bf50-a022a09a8b0f.jpg' -o public/memes/religious-1.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/f86fb058-f139-4396-8e96-94b35922f96c.jpg' -o public/memes/religious-2.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/30b75147-ee81-4d07-b28b-8a3d2c2784ea.jpg' -o public/memes/religious-3.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/4b64491b-b13d-4c0b-add5-252d7a973b81.jpg' -o public/memes/religious-4.jpg
+          curl -fsSL 'https://www.codebuff.com/api/v1/generate-image/8ff4d0a6-bda3-4aed-b3a2-b1ab820f3c85.jpg' -o public/memes/religious-5.jpg
+          if ! command -v convert >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq imagemagick
+          fi
+          for f in public/memes/*.jpg; do
+            convert "$f" -resize '900x900>' -strip -quality 82 "$f"
+          done
+          base64 -d deploy.patch.gz.b64 | gunzip > deploy.patch
+          git apply --whitespace=nowarn deploy.patch
+          rm deploy.patch deploy.patch.gz.b64 .github/workflows/apply-memes-patch.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git add -f public/memes
+          git commit -m "Add meme section and illustrations"
+          git push
