@@ -22,7 +22,7 @@ if (verses.length !== 31) throw new Error("Expected 31 verses");
 if (rushdoony.length !== 37) throw new Error("Expected 37 Rushdoony quotes");
 if (puritans.length < 24) throw new Error("Expected at least 24 Puritan quotes");
 if (baptists.length < 24) throw new Error("Expected at least 24 Baptist quotes");
-if (!facebookPosts.quotes?.length || !facebookPosts.history?.length) throw new Error("Expected saved Facebook posts");
+if (!facebookPosts.quotes?.length || !facebookPosts.articles?.length || !facebookPosts.history?.length) throw new Error("Expected saved Facebook quotes, articles, and history");
 
 for (const [kind, items] of [["church", churchFallback], ["america", americaFallback]]) {
   const table = lessonTable(kind);

@@ -9,7 +9,7 @@ A daily email paper built from a Reformed Baptist viewpoint. Each issue has:
 5. Two American history facts, each with a short lesson
 6. One pastoral and ministry article: today's newest post from *The Biblical Man* on Substack
 7. Two site highlights: the newest posts from Liberty Action Network and News With Views
-8. Quotes and history from Christopher's Facebook feed (saved posts)
+8. Quotes, articles, and history from Christopher's Facebook feed and named friends and pages (saved posts)
 
 The paper is prepared for **Christopher**. It sends one email each day at **6:00 AM Eastern** to the address in `PAPER_TO`.
 
@@ -33,7 +33,7 @@ The paper is prepared for **Christopher**. It sends one email each day at **6:00
   - Each day has 8 KJV verses, 3 Spurgeon readings, 8 Rushdoony quotes, 7 Puritan quotes, and 7 Baptist quotes. Puritan and Baptist selections are capped at two quotes per author each day.
   - If a *Morning and Evening* reading is unavailable, another KJV verse takes its place so the total stays at 33. If *Faith's Checkbook* is unavailable, a checked saved reading is used.
 - **Sites and commentary:** the newest post from Liberty Action Network (`thelibertyactionnetwork.com/feed/`) and News With Views (`newswithviews.com/feed/`), with a short excerpt and a link. Opinions are those of the authors.
-- **Facebook:** saved quote and history posts from Christopher's Facebook feed, captured on January 1, 2027. Facebook does not give the cloud runner access to his logged-in browser session, so the paper uses these saved posts each day. To refresh them, sign in to Facebook in the browser panel and ask Freebuff to collect new quote and history posts from the feed.
+- **Facebook:** saved quote, article, and history posts from Christopher's Facebook feed and from the friends and pages he named, captured on January 1, 2027. Facebook does not give the cloud runner access to his logged-in browser session, so the paper uses these saved posts each day. To refresh them, sign in to Facebook in the browser panel and ask Freebuff to collect new quote, article, and history posts.
 - **Anthropology:** original notes written for this paper from a Christian view.
 - **American history:** William J. Federer, *American Minute* (`amerisearch.net`), used with acknowledgement, with a short lesson added to each fact.
 - **Pastoral and ministry article:** *The Biblical Man* by Adam Johnson (`biblicalman.substack.com`), newest feed post. The email shows a short excerpt and links to the full article.
