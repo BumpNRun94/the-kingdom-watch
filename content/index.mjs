@@ -15,6 +15,7 @@ import baptistHistory from "./baptist-history.mjs";
 import americanHeritage from "./american-heritage.mjs";
 import americanQuotes from "./american-quotes.mjs";
 import memes from "./memes.mjs";
+import metals from "./metals.mjs";
 import churchFallback from "./church-a.mjs";
 import americaFallback from "./america-a.mjs";
 import { lessonTable } from "./lessons.mjs";
@@ -22,7 +23,7 @@ import { lessonTable } from "./lessons.mjs";
 export const reflections = [...reflectionsA, ...reflectionsB];
 export const anthropology = [...anthropologyA, ...anthropologyB];
 export const verses = kjvVerses;
-export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, churchHistory, baptistHistory, americanHeritage, americanQuotes, memes, churchFallback, americaFallback };
+export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, churchHistory, baptistHistory, americanHeritage, americanQuotes, memes, metals, churchFallback, americaFallback };
 
 if (reflections.length !== 31) throw new Error("Expected 31 reflections");
 if (anthropology.length !== 31) throw new Error("Expected 31 anthropology notes");
@@ -53,6 +54,8 @@ if (americanHeritage.some((month, i) => month.length !== mcheyneDays[i])) throw 
 if (americanHeritage.some((month) => month.some((day) => !day?.history?.year || !day.history.title || !day.history.theme || !day.history.text || !day.history.source || !day.history.sourceUrl || !["Founding", "Government", "Law", "Education", "Culture", "Religious Movements"].includes(day.history.theme)))) throw new Error("Expected a titled American Christian heritage reading each day");
 if (!Array.isArray(americanQuotes) || americanQuotes.length < 100) throw new Error("Expected at least 100 American heritage quotes");
 if (americanQuotes.some((q) => !q?.text || !q.attribution || !q.detail || !q.source || !q.sourceUrl)) throw new Error("Expected a full citation for each American heritage quote");
+if (!Array.isArray(metals) || metals.length !== 2 || metals[0]?.metal !== "Gold" || metals[1]?.metal !== "Silver") throw new Error("Expected saved APMEX gold and silver prices");
+if (metals.some((m) => !m.symbol || !Number.isFinite(m.price) || m.price <= 0 || !Number.isFinite(m.change) || !Number.isFinite(m.changePct) || !m.updated)) throw new Error("Expected complete saved APMEX gold and silver prices");
 
 for (const [kind, items] of [["church", churchFallback], ["america", americaFallback]]) {
   const table = lessonTable(kind);
