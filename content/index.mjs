@@ -11,6 +11,7 @@ import xPosts from "./x-posts.mjs";
 import mcheyne from "./mcheyne.mjs";
 import mcheyneCommentary from "./mcheyne-commentary.mjs";
 import churchHistory from "./church-history.mjs";
+import baptistHistory from "./baptist-history.mjs";
 import memes from "./memes.mjs";
 import churchFallback from "./church-a.mjs";
 import americaFallback from "./america-a.mjs";
@@ -19,7 +20,7 @@ import { lessonTable } from "./lessons.mjs";
 export const reflections = [...reflectionsA, ...reflectionsB];
 export const anthropology = [...anthropologyA, ...anthropologyB];
 export const verses = kjvVerses;
-export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, churchHistory, memes, churchFallback, americaFallback };
+export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, churchHistory, baptistHistory, memes, churchFallback, americaFallback };
 
 if (reflections.length !== 31) throw new Error("Expected 31 reflections");
 if (anthropology.length !== 31) throw new Error("Expected 31 anthropology notes");
@@ -41,6 +42,9 @@ if (mcheyneCommentary.some((month) => month.some((day) => !Array.isArray(day) ||
 if (churchHistory.length !== 12) throw new Error("Expected 12 months of Church History Library readings");
 if (churchHistory.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of Church History Library readings");
 if (churchHistory.some((month) => month.some((day) => !day?.history?.year || !day.history.text || !day.history.source || !day.history.sourceUrl || !day.quote?.text || !day.quote.attribution || !day.quote.detail || !day.quote.sourceUrl))) throw new Error("Expected a history reading and quote each day");
+if (baptistHistory.length !== 12) throw new Error("Expected 12 months of Baptist history readings");
+if (baptistHistory.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of Baptist history readings");
+if (baptistHistory.some((month) => month.some((day) => !day?.history?.year || !day.history.text || !day.history.source || !day.history.sourceUrl))) throw new Error("Expected a Baptist history reading each day");
 
 for (const [kind, items] of [["church", churchFallback], ["america", americaFallback]]) {
   const table = lessonTable(kind);
