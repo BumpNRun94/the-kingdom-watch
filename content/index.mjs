@@ -40,7 +40,8 @@ if (mcheyne.some((month, i) => month.length !== mcheyneDays[i])) throw new Error
 if (mcheyne.some((month) => month.some((day) => !Array.isArray(day) || day.length !== 4 || day.some((reading) => !reading)))) throw new Error("Expected four M'Cheyne readings each day");
 if (mcheyneCommentary.length !== 12) throw new Error("Expected 12 months of M'Cheyne commentary");
 if (mcheyneCommentary.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of M'Cheyne commentary");
-if (mcheyneCommentary.some((month) => month.some((day) => !Array.isArray(day) || day.length !== 2 || day.some((note) => !note?.reference || !note?.text)))) throw new Error("Expected two M'Cheyne commentary notes each day");
+if (mcheyneCommentary.some((month) => month.some((day) => !Array.isArray(day) || day.length !== 2 || day.some((note) => !note?.reference || !note?.author || !note?.work || !note?.text)))) throw new Error("Expected two fully cited M'Cheyne commentary notes each day");
+if (mcheyneCommentary.some((month) => month.some((day) => day[0]?.author === day[1]?.author))) throw new Error("Expected two different M'Cheyne commentary authors each day");
 if (churchHistory.length !== 12) throw new Error("Expected 12 months of Church History Library readings");
 if (churchHistory.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of Church History Library readings");
 if (churchHistory.some((month) => month.some((day) => !day?.history?.year || !day.history.text || !day.history.source || !day.history.sourceUrl || !day.quote?.text || !day.quote.attribution || !day.quote.detail || !day.quote.sourceUrl))) throw new Error("Expected a history reading and quote each day");
