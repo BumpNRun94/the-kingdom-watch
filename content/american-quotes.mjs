@@ -1,6 +1,7 @@
 // Three daily quotes for This Day in America's Christian Heritage.
 // Drawn from the Spiritual Foundations of America quote catalog
-// (https://bumpnrun94.github.io/Spiritual-Foundations-of-America/quotes.html).
+// (https://bumpnrun94.github.io/Spiritual-Foundations-of-America/quotes.html)
+// and verified public-domain works by colonial and American ministers and theologians.
 // Each quote names its work or speech; source links point to the online text
 // when one is listed in the site's quote-links data.
 
@@ -124,6 +125,206 @@ export default [
     "group": "cl",
     "pillar": "faith",
     "year": 1835
+  },
+  {
+    "text": "Every man must give an account of himself to God, and therefore every man ought to be at liberty to serve God in that way that he can best reconcile it to his conscience.",
+    "attribution": "John Leland",
+    "detail": "Baptist minister and religious liberty advocate",
+    "source": "The Rights of Conscience Inalienable",
+    "sourceUrl": "https://consource.org/document/the-rights-of-conscience-inalienable-by-john-leland-1791/",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1791
+  },
+  {
+    "text": "Government has no more to do with the religious opinions of men than it has with the principles of the mathematics.",
+    "attribution": "John Leland",
+    "detail": "Baptist minister and religious liberty advocate",
+    "source": "The Rights of Conscience Inalienable",
+    "sourceUrl": "https://consource.org/document/the-rights-of-conscience-inalienable-by-john-leland-1791/",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1791
+  },
+  {
+    "text": "Liberty is a jewel which was handed down to man from the cabinet of Heaven, and is coeval with his existence.",
+    "attribution": "Lemuel Haynes",
+    "detail": "Congregational minister and abolitionist writer",
+    "source": "Liberty Further Extended",
+    "sourceUrl": "https://teachingamericanhistory.org/document/liberty-further-extended-or-free-thoughts-on-the-illegality-of-slave-keeping-under-construction/",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1776
+  },
+  {
+    "text": "Let us all learn to be free, and to be loyal. Let us not profess ourselves vassals to the lawless pleasure of any man on earth.",
+    "attribution": "Jonathan Mayhew",
+    "detail": "Congregational minister of Boston",
+    "source": "A Discourse Concerning Unlimited Submission and Non-Resistance to the Higher Powers",
+    "sourceUrl": "https://nationalhumanitiescenter.org/pds/becomingamer/american/text5/mayhewsubmission.pdf",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1750
+  },
+  {
+    "text": "The first humane subject and original of civil power is the people.",
+    "attribution": "John Wise",
+    "detail": "Congregational minister and colonial political thinker",
+    "source": "A Vindication of the Government of New England Churches",
+    "sourceUrl": "https://constitution.org/1-History/primarysources/wise.html",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1717
+  },
+  {
+    "text": "Our opportunities to do good are our talents.",
+    "attribution": "Cotton Mather",
+    "detail": "Puritan minister and author",
+    "source": "Bonifacius: An Essay upon the Good",
+    "sourceUrl": "https://archive.org/details/essaystodogood00mathgoog",
+    "group": "cl",
+    "pillar": "morality",
+    "year": 1710
+  },
+  {
+    "text": "It is an invaluable honour to do good; it is an incomparable pleasure.",
+    "attribution": "Cotton Mather",
+    "detail": "Puritan minister and author",
+    "source": "Bonifacius: An Essay upon the Good",
+    "sourceUrl": "https://archive.org/details/essaystodogood00mathgoog",
+    "group": "cl",
+    "pillar": "morality",
+    "year": 1710
+  },
+  {
+    "text": "Our holy religion teaches us to bear personal injuries without private revenge: but national insults and indignities ought to excite the public resentment.",
+    "attribution": "Samuel Davies",
+    "detail": "Presbyterian minister and president of the College of New Jersey",
+    "source": "Religion and Patriotism",
+    "sourceUrl": "https://www.biblestudytools.com/classics/sermons-on-important-subjects-volume-3/sermon-lxi.html",
+    "group": "cl",
+    "pillar": "morality",
+    "year": 1755
+  },
+  {
+    "text": "Holiness ought to be the end of all civil government.",
+    "attribution": "Ezra Stiles",
+    "detail": "Congregational minister and president of Yale College",
+    "source": "The United States Elevated to Glory and Honor",
+    "sourceUrl": "http://www.belcherfoundation.org/united_states_elevated.htm",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1783
+  },
+  {
+    "text": "Our system of dominion and civil polity would be imperfect without the true religion.",
+    "attribution": "Ezra Stiles",
+    "detail": "Congregational minister and president of Yale College",
+    "source": "The United States Elevated to Glory and Honor",
+    "sourceUrl": "http://www.belcherfoundation.org/united_states_elevated.htm",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1783
+  },
+  {
+    "text": "Moral government is a government by laws; whose nature, and sanctions, are the great inducements to obedience, and the great means of order, peace, and happiness, to subjects; and of honour and reverence to the Ruler.",
+    "attribution": "Timothy Dwight",
+    "detail": "Congregational minister and president of Yale College",
+    "source": "Theology Explained and Defended, Vol. I",
+    "sourceUrl": "https://archive.org/details/theologyexplai01dwig",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1818
+  },
+  {
+    "text": "The history of the world shows us, that the deliverance of the children of Israel from their bondage, is not the only instance, in which it has pleased God to appear in behalf of oppressed and distressed nations, as the deliverer of the innocent, and of those who call upon his name.",
+    "attribution": "Absalom Jones",
+    "detail": "Episcopal priest and abolitionist",
+    "source": "A Thanksgiving Sermon",
+    "sourceUrl": "https://anglicanhistory.org/usa/ajones/thanksgiving1808.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1808
+  },
+  {
+    "text": "I have had reason to bless my dear Lord that a door was opened unexpectedly for me to buy my time, and enjoy my liberty.",
+    "attribution": "Richard Allen",
+    "detail": "Founder and first bishop of the African Methodist Episcopal Church",
+    "source": "The Life, Experience, and Gospel Labours of the Rt. Rev. Richard Allen",
+    "sourceUrl": "https://docsouth.unc.edu/neh/allen/allen.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1833
+  },
+  {
+    "text": "True religion, in great part, consists in holy affections.",
+    "attribution": "Jonathan Edwards",
+    "detail": "Congregational minister and theologian",
+    "source": "Religious Affections",
+    "sourceUrl": "https://ccel.org/ccel/edwards/affections/affections.iii.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1746
+  },
+  {
+    "text": "The Bible is to the theologian what nature is to the man of science. It is his store-house of facts; and his method of ascertaining what the Bible teaches, is the same as that which the natural philosopher adopts to ascertain what nature teaches.",
+    "attribution": "Charles Hodge",
+    "detail": "Presbyterian theologian and Princeton professor",
+    "source": "Systematic Theology, Vol. I",
+    "sourceUrl": "https://archive.org/details/systematictheolo01hodg",
+    "group": "cl",
+    "pillar": "education",
+    "year": 1871
+  },
+  {
+    "text": "The truth is (which I pray you to notice), it is not properly our unworthiness, but our pride and haughtiness that hinder us from coming to Christ.",
+    "attribution": "Thomas Hooker",
+    "detail": "Puritan minister and founder of Connecticut",
+    "source": "The Poor Doubting Christian Drawn to Christ",
+    "sourceUrl": "https://drive.google.com/file/d/1nA6QmpWw9fOWmzYMud_zUHYrDM3IfXpN/view",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1629
+  },
+  {
+    "text": "A Faith that antedates Conviction may justly be suspected: He that never knew his own distress, never went to Christ as a Savior.",
+    "attribution": "Samuel Willard",
+    "detail": "Puritan minister and theologian",
+    "source": "Mercy Magnified",
+    "sourceUrl": "https://drive.google.com/file/d/10LiF0eQpUqK_ubj-TdIzkBdCIR4uRgzn/view",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1684
+  },
+  {
+    "text": "Religion is a voluntary obedience unto God, which therefore force cannot promote.",
+    "attribution": "Isaac Backus",
+    "detail": "Baptist minister and historian",
+    "source": "An Appeal to the Public for Religious Liberty",
+    "sourceUrl": "https://www.consource.org/document/an-appeal-to-the-public-for-religious-liberty-by-isaac-backus-1773",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1773
+  },
+  {
+    "text": "But this outward forcing of men in matters of conscience towards God to believe as others believe, and to practise and worship as others do, cannot stand with the peace, liberty, prosperity, and safety of a place, commonwealth, or nation.",
+    "attribution": "John Clarke",
+    "detail": "Baptist minister and co-founder of Rhode Island",
+    "source": "Ill News from New England",
+    "sourceUrl": "https://commonplace.study/quote/691336",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1652
+  },
+  {
+    "text": "I am going to live to God, and to bring others so to do.",
+    "attribution": "Francis Asbury",
+    "detail": "Methodist missionary and pioneer bishop in America",
+    "source": "Journal, 12 September 1771",
+    "sourceUrl": "https://wesley.nnu.edu/other-theologians/francis-asbury/the-journal-and-letters-of-francis-asbury-volume-i/francis-asbury-the-journal-vol-1-chapter-1",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1771
   },
   {
     "text": "The God who gave us life gave us liberty at the same time.",
