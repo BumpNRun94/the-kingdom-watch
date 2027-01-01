@@ -1,0 +1,139 @@
+# The Kingdom Watch
+
+A daily email paper built from a Reformed Baptist viewpoint. Each issue has:
+
+1. Two church history facts for today's date, each with a short lesson
+2. One reflection on Christ
+3. Thirty-three quotes: eight King James Version verses, three readings from Charles Spurgeon (*Morning and Evening* and *Faith's Checkbook*), eight from R. J. Rushdoony's *A Word in Season*, seven from Puritan writers, and seven from Baptist writers
+4. One Christian anthropology note
+5. Two American history facts, each with a short lesson
+6. One pastoral and ministry article: today's newest post from *The Biblical Man* on Substack
+7. Two site highlights: the newest posts from Liberty Action Network and News With Views
+8. Quotes and history from public X accounts
+
+The paper is prepared for **Christopher**. It sends one email each day at **6:00 AM Eastern** to the address in `PAPER_TO`.
+
+## What is in this folder
+
+- `content/` — the 31-day library of reflections, anthropology notes, and KJV verses; the Rushdoony, Puritan, and Baptist quote pools; saved X posts; archive history facts; and the history lesson tables.
+- `lib/sources.mjs` — fetches live sources, loads the quote pools, filters X posts, and builds the issue.
+- `lib/render.mjs` — makes the mobile-friendly HTML email and plain-text version, with the "In This Issue" jump menu, grouped quotes, lessons, source notice, and "Read in browser" link.
+- `lib/smtp.mjs` — sends the email through Gmail.
+- `paper.mjs` — the main program, including the duplicate-send guard.
+- `public/today.html` and `public/today.txt` — today's issue, also published at `https://bumpnrun94.github.io/the-kingdom-watch/`.
+- `send-daily.ps1` — the Windows scheduled script.
+- `setup-windows-task.ps1` — creates the 6:00 AM Windows task.
+- `.github/workflows/morning-paper.yml` — cloud schedule and GitHub Pages deployment.
+- `.state/last-sent.json` — records the last successful send so the same issue is not emailed twice.
+
+## Sources used each day
+
+- **Church history:** Christian History Institute, *Today in Christian History* (`christianhistoryinstitute.org/today/M/D`), with a short lesson added to each fact.
+- **Quotes:** King James Version (public domain); C. H. Spurgeon, *Morning and Evening* and *Faith's Checkbook* (public domain, `ccel.org`); R. J. Rushdoony, *A Word in Season*, as cited by the Chalcedon Foundation; Puritan quotations cited from Reformation Heritage Books and Wikiquote; Baptist quotations from John Bunyan, Benjamin Keach, John Gill, Andrew Fuller, Adoniram Judson, J. P. Boyce, John L. Dagg, and Isaac Backus, cited to public-domain texts, CCEL, Project Gutenberg, and the Andrew Fuller Center. Full citations appear with every quote.
+  - Each day has 8 KJV verses, 3 Spurgeon readings, 8 Rushdoony quotes, 7 Puritan quotes, and 7 Baptist quotes. Puritan and Baptist selections are capped at two quotes per author each day.
+  - If a *Morning and Evening* reading is unavailable, another KJV verse takes its place so the total stays at 33. If *Faith's Checkbook* is unavailable, a checked saved reading is used.
+- **Sites and commentary:** the newest post from Liberty Action Network (`thelibertyactionnetwork.com/feed/`) and News With Views (`newswithviews.com/feed/`), with a short excerpt and a link. Opinions are those of the authors.
+- **X (Twitter):** newest posts from public accounts through the official X API v2. Default quote accounts are `@SpurgeonBooks`, `@Scruton_Quotes`, `@alfredsparks`, `@dailyspurgeon`, and `@mljquotes`. Default history accounts are `@IntrFactsGuy` and `@HistoricalRook`. Posts that do not look like quotes or history are filtered out; if fewer than three quotes or two history posts pass, saved X posts fill the gaps. Change accounts with `X_QUOTE_ACCOUNTS` and `X_HISTORY_ACCOUNTS`.
+- **Anthropology:** original notes written for this paper from a Christian view.
+- **American history:** William J. Federer, *American Minute* (`amerisearch.net`), used with acknowledgement, with a short lesson added to each fact.
+- **Pastoral and ministry article:** *The Biblical Man* by Adam Johnson (`biblicalman.substack.com`), newest feed post. The email shows a short excerpt and links to the full article.
+
+If a live source is down, the paper uses a checked archive fact so the email still arrives. A visible **Source Notice** near the top of the email lists any failed live sources and explains that archive material filled the gaps.
+
+## Step 1: Create your Gmail app password
+
+Do not send the password in chat.
+
+1. Go to `https://myaccount.google.com/security` and turn on **2-Step Verification**.
+2. Go to `https://myaccount.google.com/apppasswords`.
+3. Name the app password **The Kingdom Watch** and create it.
+4. Copy the 16-character password.
+5. Open the folder `.env` in this project and replace `your_16_character_app_password` with that password. Save the file.
+6. Put your Gmail address in `GMAIL_ADDRESS` and the delivery address in `PAPER_TO`.
+
+The `.env` file is listed in `.gitignore`, so it is not uploaded to GitHub. Use the same password for the GitHub Actions secret in Step 4.
+
+## Step 2: Test the email on this computer
+
+In this folder, run:
+
+```powershell
+node paper.mjs --send
+```
+
+Or run:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\send-daily.ps1
+```
+
+The log is saved to `.state/last-run.log`. To resend the same date on purpose, add `--force`:
+
+```powershell
+node paper.mjs --send --force
+```
+
+## Step 3: Turn on live X posts (paid, optional)
+
+The X section already shows saved posts from public accounts. To fetch new posts each morning, use the official X API. It needs credits, but no X login or browser at 6:00 AM.
+
+1. Sign in at `https://console.x.com` with your X account.
+2. Create a project and app, then copy its **App-only Bearer Token**.
+3. Buy API credits under Billing. Post reads cost $0.005 each. With the seven default accounts, the most the paper can read in a day is 70 posts ($0.35), and most accounts post only a few times, so normal cost is lower.
+4. Open `.env` and replace `your_x_api_bearer_token` with that token.
+5. Optional: change the accounts with `X_QUOTE_ACCOUNTS` and `X_HISTORY_ACCOUNTS` in `.env` (comma-separated handles, no `@` needed).
+6. Run `node paper.mjs` to test. If the token is missing or the API fails, the paper logs a warning, shows it in the Source Notice, and uses saved X posts.
+
+Do not send the token in chat. `.env` is in `.gitignore`, so the token stays out of Git.
+
+## Step 4: Daily schedule
+
+Use **one** schedule, not both, or you may get two emails.
+
+### Option A: Cloud delivery with GitHub Actions (recommended)
+
+The project is in the public GitHub repository `https://github.com/BumpNRun94/the-kingdom-watch`. It is public so the free GitHub Pages plan can host the "Read in browser" pages. No passwords or tokens are stored in the repository; `.env` is not committed.
+
+1. Open the repository on GitHub: **Settings → Secrets and variables → Actions**.
+2. Under **Repository secrets**, add:
+   - `GMAIL_ADDRESS` = your Gmail address
+   - `GMAIL_APP_PASSWORD` = your 16-character Gmail app password
+   - `PAPER_TO` = the delivery address (optional; defaults to the sender)
+   - `X_BEARER_TOKEN` = your X API App-only Bearer Token (optional; needed for live X posts)
+3. The workflow `.github/workflows/morning-paper.yml` runs from the cloud. It has two UTC schedule entries to cover 6:17 AM Eastern in daylight and standard time. It allows a short catch-up window through 8:59 AM Eastern and skips any second send for the same date.
+4. Until `GMAIL_APP_PASSWORD` is added, the workflow still builds and publishes the issue to GitHub Pages but does not send email.
+5. After adding the secrets, test with **Actions → The Kingdom Watch → Run workflow**. A manual run sends immediately and also updates the public page.
+6. When cloud delivery works, remove the local Windows task so only one schedule is active:
+
+```powershell
+Unregister-ScheduledTask -TaskName "The Kingdom Watch" -Confirm:$false
+```
+
+The browser version of each issue is at:
+
+- Today: `https://bumpnrun94.github.io/the-kingdom-watch/today.html`
+- Archive: `https://bumpnrun94.github.io/the-kingdom-watch/archive/YYYY-MM-DD.html`
+
+### Option B: This Windows computer
+
+The task **The Kingdom Watch** is set to run every day at **6:00 AM local time** (Eastern on this computer). It runs only while you are signed in, and if the computer is asleep at 6:00 AM, it runs when the computer wakes. Its log is `.state/last-run.log`.
+
+Check it:
+
+```powershell
+Get-ScheduledTask -TaskName "The Kingdom Watch" | Get-ScheduledTaskInfo
+```
+
+To recreate it:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\setup-windows-task.ps1
+```
+
+## Duplicate-send guard
+
+After each successful send, the program writes `.state/last-sent.json` with the issue date and recipient. Any later run for the same date skips sending and logs `Already sent ...`. Use `--force` (or run the GitHub workflow manually) when you really want to resend. The GitHub workflow caches `.state` between runs so the guard also works in the cloud.
+
+## Phone reminder
+
+Turn on notifications for the Gmail app. The paper arrives as an email from your own Gmail account with the subject `The Kingdom Watch - [date]`.
