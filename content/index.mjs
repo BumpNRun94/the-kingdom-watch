@@ -6,7 +6,7 @@ import kjvVerses from "./quotes.mjs";
 import rushdoony from "./rushdoony.mjs";
 import puritans from "./puritans.mjs";
 import baptists from "./baptists.mjs";
-import xPosts from "./x-posts.mjs";
+import facebookPosts from "./facebook-posts.mjs";
 import churchFallback from "./church-a.mjs";
 import americaFallback from "./america-a.mjs";
 import { lessonTable } from "./lessons.mjs";
@@ -14,7 +14,7 @@ import { lessonTable } from "./lessons.mjs";
 export const reflections = [...reflectionsA, ...reflectionsB];
 export const anthropology = [...anthropologyA, ...anthropologyB];
 export const verses = kjvVerses;
-export { rushdoony, puritans, baptists, xPosts, churchFallback, americaFallback };
+export { rushdoony, puritans, baptists, facebookPosts, churchFallback, americaFallback };
 
 if (reflections.length !== 31) throw new Error("Expected 31 reflections");
 if (anthropology.length !== 31) throw new Error("Expected 31 anthropology notes");
@@ -22,7 +22,7 @@ if (verses.length !== 31) throw new Error("Expected 31 verses");
 if (rushdoony.length !== 37) throw new Error("Expected 37 Rushdoony quotes");
 if (puritans.length < 24) throw new Error("Expected at least 24 Puritan quotes");
 if (baptists.length < 24) throw new Error("Expected at least 24 Baptist quotes");
-if (!xPosts.quotes?.length || !xPosts.history?.length) throw new Error("Expected saved X posts");
+if (!facebookPosts.quotes?.length || !facebookPosts.history?.length) throw new Error("Expected saved Facebook posts");
 
 for (const [kind, items] of [["church", churchFallback], ["america", americaFallback]]) {
   const table = lessonTable(kind);

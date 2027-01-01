@@ -9,14 +9,14 @@ A daily email paper built from a Reformed Baptist viewpoint. Each issue has:
 5. Two American history facts, each with a short lesson
 6. One pastoral and ministry article: today's newest post from *The Biblical Man* on Substack
 7. Two site highlights: the newest posts from Liberty Action Network and News With Views
-8. Quotes and history from public X accounts
+8. Quotes and history from Christopher's Facebook feed (saved posts)
 
 The paper is prepared for **Christopher**. It sends one email each day at **6:00 AM Eastern** to the address in `PAPER_TO`.
 
 ## What is in this folder
 
-- `content/` — the 31-day library of reflections, anthropology notes, and KJV verses; the Rushdoony, Puritan, and Baptist quote pools; saved X posts; archive history facts; and the history lesson tables.
-- `lib/sources.mjs` — fetches live sources, loads the quote pools, filters X posts, and builds the issue.
+- `content/` — the 31-day library of reflections, anthropology notes, and KJV verses; the Rushdoony, Puritan, and Baptist quote pools; saved Facebook posts; archive history facts; and the history lesson tables.
+- `lib/sources.mjs` — fetches live sources, loads the quote pools and saved Facebook posts, and builds the issue.
 - `lib/render.mjs` — makes the mobile-friendly HTML email and plain-text version, with the "In This Issue" jump menu, grouped quotes, lessons, source notice, and "Read in browser" link.
 - `lib/smtp.mjs` — sends the email through Gmail.
 - `paper.mjs` — the main program, including the duplicate-send guard.
@@ -33,7 +33,7 @@ The paper is prepared for **Christopher**. It sends one email each day at **6:00
   - Each day has 8 KJV verses, 3 Spurgeon readings, 8 Rushdoony quotes, 7 Puritan quotes, and 7 Baptist quotes. Puritan and Baptist selections are capped at two quotes per author each day.
   - If a *Morning and Evening* reading is unavailable, another KJV verse takes its place so the total stays at 33. If *Faith's Checkbook* is unavailable, a checked saved reading is used.
 - **Sites and commentary:** the newest post from Liberty Action Network (`thelibertyactionnetwork.com/feed/`) and News With Views (`newswithviews.com/feed/`), with a short excerpt and a link. Opinions are those of the authors.
-- **X (Twitter):** newest posts from public accounts through the official X API v2. Default quote accounts are `@SpurgeonBooks`, `@Scruton_Quotes`, `@alfredsparks`, `@dailyspurgeon`, and `@mljquotes`. Default history accounts are `@IntrFactsGuy` and `@HistoricalRook`. Posts that do not look like quotes or history are filtered out; if fewer than three quotes or two history posts pass, saved X posts fill the gaps. Change accounts with `X_QUOTE_ACCOUNTS` and `X_HISTORY_ACCOUNTS`.
+- **Facebook:** saved quote and history posts from Christopher's Facebook feed, captured on January 1, 2027. Facebook does not give the cloud runner access to his logged-in browser session, so the paper uses these saved posts each day. To refresh them, sign in to Facebook in the browser panel and ask Freebuff to collect new quote and history posts from the feed.
 - **Anthropology:** original notes written for this paper from a Christian view.
 - **American history:** William J. Federer, *American Minute* (`amerisearch.net`), used with acknowledgement, with a short lesson added to each fact.
 - **Pastoral and ministry article:** *The Biblical Man* by Adam Johnson (`biblicalman.substack.com`), newest feed post. The email shows a short excerpt and links to the full article.
@@ -51,7 +51,7 @@ Do not send the password in chat.
 5. Open the folder `.env` in this project and replace `your_16_character_app_password` with that password. Save the file.
 6. Put your Gmail address in `GMAIL_ADDRESS` and the delivery address in `PAPER_TO`.
 
-The `.env` file is listed in `.gitignore`, so it is not uploaded to GitHub. Use the same password for the GitHub Actions secret in Step 4.
+The `.env` file is listed in `.gitignore`, so it is not uploaded to GitHub. Use the same password for the GitHub Actions secret in Step 3.
 
 ## Step 2: Test the email on this computer
 
@@ -73,20 +73,7 @@ The log is saved to `.state/last-run.log`. To resend the same date on purpose, a
 node paper.mjs --send --force
 ```
 
-## Step 3: Turn on live X posts (paid, optional)
-
-The X section already shows saved posts from public accounts. To fetch new posts each morning, use the official X API. It needs credits, but no X login or browser at 6:00 AM.
-
-1. Sign in at `https://console.x.com` with your X account.
-2. Create a project and app, then copy its **App-only Bearer Token**.
-3. Buy API credits under Billing. Post reads cost $0.005 each. With the seven default accounts, the most the paper can read in a day is 70 posts ($0.35), and most accounts post only a few times, so normal cost is lower.
-4. Open `.env` and replace `your_x_api_bearer_token` with that token.
-5. Optional: change the accounts with `X_QUOTE_ACCOUNTS` and `X_HISTORY_ACCOUNTS` in `.env` (comma-separated handles, no `@` needed).
-6. Run `node paper.mjs` to test. If the token is missing or the API fails, the paper logs a warning, shows it in the Source Notice, and uses saved X posts.
-
-Do not send the token in chat. `.env` is in `.gitignore`, so the token stays out of Git.
-
-## Step 4: Daily schedule
+## Step 3: Daily schedule
 
 Use **one** schedule, not both, or you may get two emails.
 
@@ -99,7 +86,6 @@ The project is in the public GitHub repository `https://github.com/BumpNRun94/th
    - `GMAIL_ADDRESS` = your Gmail address
    - `GMAIL_APP_PASSWORD` = your 16-character Gmail app password
    - `PAPER_TO` = the delivery address (optional; defaults to the sender)
-   - `X_BEARER_TOKEN` = your X API App-only Bearer Token (optional; needed for live X posts)
 3. The workflow `.github/workflows/morning-paper.yml` runs from the cloud. It has two UTC schedule entries to cover 6:17 AM Eastern in daylight and standard time. It allows a short catch-up window through 8:59 AM Eastern and skips any second send for the same date.
 4. Until `GMAIL_APP_PASSWORD` is added, the workflow still builds and publishes the issue to GitHub Pages but does not send email.
 5. After adding the secrets, test with **Actions → The Kingdom Watch → Run workflow**. A manual run sends immediately and also updates the public page.
