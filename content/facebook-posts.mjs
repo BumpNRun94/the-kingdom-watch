@@ -118,6 +118,31 @@ export default {
       author: "Robbie Crystal Patterson",
       text: "Before the Pilgrims ever settled at Plymouth in 1620, they put in writing why they came. The Mayflower Compact declares that they made the voyage \"for the Glory of God, and Advancement of the Christian Faith.\"",
       url: "https://www.facebook.com/robbieandcrystal1"
+    },
+    {
+      author: "History Moments with Ted",
+      text: "On Christmas night in 1776, George Washington's army crossed the Delaware River, made a midnight march, and attacked the Hessian force at Trenton. A British Loyalist in Philadelphia, Sally Long, wrote that the news \"greatly elated the Whigs & as much depress'd the Tories.\" General Henry Knox wrote that the troops marched \"with the most profound silence and good order.\" Washington won the battle.",
+      url: "https://www.facebook.com/p/History-Moments-with-Ted-LLC-61573426361213"
+    },
+    {
+      author: "The Founders, Religion and Government",
+      text: "Almost all of America's Founders belonged to Christian denominations, and they brought their faith into public life. God is named four times in the Declaration of Independence. God and Christianity are also mentioned in the Articles of Confederation, the Treaty of Paris, the Northwest Ordinance, and the Constitution.",
+      url: "https://www.facebook.com/profile.php?id=100057516636645"
+    },
+    {
+      author: "Foundation for American Christian Education",
+      text: "December 21 is the day the Pilgrims landed at Plymouth Rock and began the work of settling New England for the glory of God. In Plymouth, Massachusetts, the National Monument to the Forefathers stands as a witness to the Christian character and faith of these godly men and women.",
+      url: "https://www.facebook.com/FoundationForAmericanChristianEducation"
+    },
+    {
+      author: "History With Jacob",
+      text: "Thomas Jefferson sent envoys to Paris to buy New Orleans. Napoleon offered the whole Louisiana Territory instead. In 1803, Robert Livingston and James Monroe could spend up to $10 million for New Orleans and the Floridas. France offered 828,000 square miles of Louisiana for $15 million, about four cents an acre. They accepted, even though the offer went beyond their orders. The purchase doubled the size of the United States and became all or part of 15 states.",
+      url: "https://www.facebook.com/profile.php?id=61588770654942"
+    },
+    {
+      author: "World History Institute",
+      text: "The Protestant Reformation changed the course of history more than 500 years ago. From Wycliffe and Hus to Luther, Calvin, and Knox, each generation carried the work forward. Miles Coverdale wrote: \"Wherever the Scripture is known it reformeth all things, and setteth everything in order. And why? Because it is given by the inspiration of God.\"",
+      url: "https://www.facebook.com/WorldHistoryInstitute"
     }
   ]
 };
