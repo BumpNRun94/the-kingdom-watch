@@ -6,6 +6,31 @@
 export default {
   quotes: [
     {
+      author: "Jason Garwood",
+      text: "“The reason there is such a ubiquity of circumstantial ‘exceptions,’ caveatism, moral relativism, and ambiguous ‘whataboutism’ on issues like child sacrifice (and other hot-button cultural issues) is that our culture has wholesale rejected the transcendent moral principles afforded by God’s law. And they must be told this.”",
+      url: "https://www.facebook.com/Dr.JasonGarwood"
+    },
+    {
+      author: "Jason Garwood",
+      text: "“May God give us strong men and suitable helpmeets who know what God commands and are utterly inflexible about selling out this glorious call.”",
+      url: "https://www.facebook.com/Dr.JasonGarwood"
+    },
+    {
+      author: "Jason Garwood",
+      text: "Luther: “Many are lost because they cannot use possessive pronouns.” Jesus is Savior, indeed! But can you say, “He is MY Savior”?",
+      url: "https://www.facebook.com/Dr.JasonGarwood"
+    },
+    {
+      author: "Jason Garwood",
+      text: "“[Jesus] created His own Mother when He was with the Father; and when He was born of that Mother He remained in His Father.” — Augustine",
+      url: "https://www.facebook.com/Dr.JasonGarwood"
+    },
+    {
+      author: "Jason Garwood",
+      text: "“The great thing, if one can, is to stop regarding all the unpleasant things as interruptions of one’s ‘own’, or ‘real’ life. The truth is of course that what one calls the interruptions are precisely one’s real life—the life God is sending one day by day: what one calls one’s ‘real life’ is a phantom of one’s own imagination.” — C. S. Lewis",
+      url: "https://www.facebook.com/Dr.JasonGarwood"
+    },
+    {
       author: "Southern Presbyterian Cosa Nostra",
       text: "“Each human soul became an actual sinner when it began to exist.” — R. L. Dabney, Discussions by R. L. Dabney, Vol. 1, p. 168",
       url: "https://www.facebook.com/southern.presbyterian.cosa.nostra"
@@ -57,6 +82,33 @@ export default {
     }
   ],
   articles: [
+    {
+      author: "Jason Garwood",
+      type: "Article",
+      title: "Books I’ve Read in 2026",
+      excerpt: "“Merry Christmas & Happy New Year! Per my usual stubborn habit I have decided once again to impose my reading list upon the world. All joking aside, the annual publication of this list is for fun and interaction.”",
+      url: "https://jasongarwood.com/books-ive-read-in-2026/",
+      linkLabel: "Read the article",
+      facebookUrl: "https://www.facebook.com/Dr.JasonGarwood"
+    },
+    {
+      author: "Jason Garwood",
+      type: "Talk",
+      title: "Christ Is King Over Every Area of Life | Building Christendom with Jason Garwood",
+      excerpt: "Here's the full 30-minute talk I gave in South Africa called \"Building Christendom.\"",
+      url: "https://www.youtube.com/watch?v=4WjJxwalBqA",
+      linkLabel: "Watch the talk",
+      facebookUrl: "https://www.facebook.com/Dr.JasonGarwood"
+    },
+    {
+      author: "Jason Garwood",
+      type: "Article",
+      title: "Announcement: 2025 Faith and Medicine Conference Registration – NOW OPEN",
+      excerpt: "Thinking Biblically in Healthcare: Jason Garwood announces the 2025 Faith and Medicine Conference at Covenant Presbyterian Church in Buford, Georgia, for healthcare professionals, health experts, and the public.",
+      url: "https://jasongarwood.com/announcement-2025-faith-and-medicine-conference-registration-now-open/",
+      linkLabel: "Read the article",
+      facebookUrl: "https://www.facebook.com/Dr.JasonGarwood"
+    },
     {
       author: "Yael's Letters",
       type: "Article",
