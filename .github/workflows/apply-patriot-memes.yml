@@ -1,0 +1,32 @@
+name: Add Patriot Post Memes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode and apply patch
+        run: |
+          EXPECTED="b64818b409fd3eb257f7830cc0cec1f21604df92325a62ab634de6ec28a6a243"
+          : > /tmp/memes.b64
+          for f in .tmp-memes.bz2.b64.*; do tail -c +2 "$f" >> /tmp/memes.b64; done
+          echo "b64 bytes: $(wc -c < /tmp/memes.b64)"
+          test "$(wc -c < /tmp/memes.b64)" -eq 13088
+          test "$(sha256sum /tmp/memes.b64 | cut -d' ' -f1)" = "$EXPECTED"
+          base64 -d /tmp/memes.b64 | bzip2 -dc > /tmp/memes.patch
+          git apply --whitespace=nowarn /tmp/memes.patch
+          git rm -q public/memes/political-*.jpg public/memes/religious-*.jpg
+      - name: Remove temporary files and commit
+        run: |
+          rm -f .github/workflows/apply-patriot-memes.yml .tmp-memes.bz2.b64.*
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Use daily memes from The Patriot Post"
+          git push
