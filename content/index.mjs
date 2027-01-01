@@ -12,6 +12,8 @@ import mcheyne from "./mcheyne.mjs";
 import mcheyneCommentary from "./mcheyne-commentary.mjs";
 import churchHistory from "./church-history.mjs";
 import baptistHistory from "./baptist-history.mjs";
+import americanHeritage from "./american-heritage.mjs";
+import americanQuotes from "./american-quotes.mjs";
 import memes from "./memes.mjs";
 import churchFallback from "./church-a.mjs";
 import americaFallback from "./america-a.mjs";
@@ -20,7 +22,7 @@ import { lessonTable } from "./lessons.mjs";
 export const reflections = [...reflectionsA, ...reflectionsB];
 export const anthropology = [...anthropologyA, ...anthropologyB];
 export const verses = kjvVerses;
-export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, churchHistory, baptistHistory, memes, churchFallback, americaFallback };
+export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, churchHistory, baptistHistory, americanHeritage, americanQuotes, memes, churchFallback, americaFallback };
 
 if (reflections.length !== 31) throw new Error("Expected 31 reflections");
 if (anthropology.length !== 31) throw new Error("Expected 31 anthropology notes");
@@ -45,6 +47,11 @@ if (churchHistory.some((month) => month.some((day) => !day?.history?.year || !da
 if (baptistHistory.length !== 12) throw new Error("Expected 12 months of Baptist history readings");
 if (baptistHistory.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of Baptist history readings");
 if (baptistHistory.some((month) => month.some((day) => !day?.history?.year || !day.history.text || !day.history.source || !day.history.sourceUrl))) throw new Error("Expected a Baptist history reading each day");
+if (americanHeritage.length !== 12) throw new Error("Expected 12 months of American Christian heritage readings");
+if (americanHeritage.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of American Christian heritage readings");
+if (americanHeritage.some((month) => month.some((day) => !day?.history?.year || !day.history.title || !day.history.theme || !day.history.text || !day.history.source || !day.history.sourceUrl || !["Founding", "Government", "Law", "Education", "Culture", "Religious Movements"].includes(day.history.theme)))) throw new Error("Expected a titled American Christian heritage reading each day");
+if (!Array.isArray(americanQuotes) || americanQuotes.length < 100) throw new Error("Expected at least 100 American heritage quotes");
+if (americanQuotes.some((q) => !q?.text || !q.attribution || !q.detail || !q.source || !q.sourceUrl)) throw new Error("Expected a full citation for each American heritage quote");
 
 for (const [kind, items] of [["church", churchFallback], ["america", americaFallback]]) {
   const table = lessonTable(kind);
