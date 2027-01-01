@@ -1,0 +1,85 @@
+name: The Kingdom Watch
+
+on:
+  schedule:
+    # Two UTC times cover 6:17 AM Eastern in daylight and standard time.
+    # The script also allows a short catch-up window and guards against a
+    # second send on the same date.
+    - cron: "17 10 * * *"
+    - cron: "17 11 * * *"
+  workflow_dispatch: # Manual run sends immediately when the Gmail secret is set.
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: the-kingdom-watch
+  cancel-in-progress: false
+
+jobs:
+  send-kingdom-watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Restore the duplicate-send guard
+        uses: actions/cache@v4
+        with:
+          path: .state
+          key: kingdom-watch-state-${{ github.run_id }}
+          restore-keys: |
+            kingdom-watch-state-
+
+      - name: Check for the Gmail app password
+        id: check
+        env:
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: |
+          if [ -z "$GMAIL_APP_PASSWORD" ]; then
+            echo "send=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::GMAIL_APP_PASSWORD is not set. The paper will build and publish, but no email will be sent."
+          else
+            echo "send=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build and send at 6:00 AM Eastern
+        id: paper
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          PAPER_TO: ${{ secrets.PAPER_TO }}
+          PAPER_NAME: Christopher
+          PAPER_TIMEZONE: America/New_York
+          PAPER_HOUR: "6"
+          PAPER_WEB_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          FORCE_SEND: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: |
+          if [ "${{ steps.check.outputs.send }}" = "true" ]; then
+            node paper.mjs --scheduled
+          else
+            node paper.mjs --build-only
+          fi
+
+      - name: Upload the issue for GitHub Pages
+        if: ${{ always() && steps.paper.outputs.built == 'true' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: ${{ always() && steps.paper.outputs.built == 'true' }}
+        uses: actions/deploy-pages@v4

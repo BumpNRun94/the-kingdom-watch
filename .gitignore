@@ -1,0 +1,7 @@
+.env
+.state/
+.cache/
+.freebuff/
+public/
+node_modules/
+*.log
