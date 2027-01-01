@@ -1,0 +1,27 @@
+name: Apply Facebook history patch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Apply the patch and commit
+        run: |
+          git apply --whitespace=nowarn deploy.patch
+          rm deploy.patch
+          rm .github/workflows/apply-facebook-history-patch.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add Facebook history from named history pages"
+          git push
