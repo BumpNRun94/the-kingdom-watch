@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 0
       - name: Decode and apply patch
         run: |
-          base64 -d .tmp-x.patch.gz.b64.* > /tmp/x.patch.gz
+          cat .tmp-x.patch.gz.b64.* | base64 -d > /tmp/x.patch.gz
           gzip -dc /tmp/x.patch.gz > /tmp/x.patch
           git apply --whitespace=nowarn /tmp/x.patch
       - name: Remove temporary files and commit
