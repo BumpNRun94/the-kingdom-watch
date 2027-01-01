@@ -12,13 +12,13 @@ A daily email paper built from a Reformed Baptist viewpoint. Each issue has:
 8. Quotes, articles, and history from Christopher's Facebook feed and named friends and pages (saved posts)
 9. Five funny political memes and five somber religious memes (original illustrations)
 10. Eight saved quotes and eight saved history posts from X accounts Christopher named (rotating daily selection)
-11. Today's readings from Robert Murray M’Cheyne’s daily Bible reading plan: two Family readings and two Private readings
+11. Today's readings from Robert Murray M’Cheyne’s daily Bible reading plan: two Family readings and two Private readings, with two short commentary notes from John Gill on the first Family and first Private readings
 
 The paper is prepared for **Christopher**. It sends one email each day at **6:00 AM Eastern** to the address in `PAPER_TO`.
 
 ## What is in this folder
 
-- `content/` — the 31-day library of reflections, anthropology notes, and KJV verses; the Rushdoony, Puritan, and Baptist quote pools; saved Facebook posts; saved X posts; the M’Cheyne daily Bible reading plan; meme captions; archive history facts; and the history lesson tables.
+- `content/` — the 31-day library of reflections, anthropology notes, and KJV verses; the Rushdoony, Puritan, and Baptist quote pools; saved Facebook posts; saved X posts; the M’Cheyne daily Bible reading plan and its short commentary notes; meme captions; archive history facts; and the history lesson tables.
 - `lib/sources.mjs` — fetches live sources, loads the quote pools and saved Facebook and X posts, and builds the issue.
 - `lib/render.mjs` — makes the mobile-friendly HTML email and plain-text version, with the "In This Issue" jump menu, grouped quotes, lessons, source notice, and "Read in browser" link.
 - `lib/smtp.mjs` — sends the email through Gmail.
@@ -39,7 +39,7 @@ The paper is prepared for **Christopher**. It sends one email each day at **6:00
 - **Facebook:** saved quote, article, and history posts from Christopher's Facebook feed and from the friends and pages he named (including quotes and linked articles from Jason Garwood), captured on January 1, 2027. Facebook does not give the cloud runner access to his logged-in browser session, so the paper uses these saved posts each day. To refresh them, sign in to Facebook in the browser panel and ask Freebuff to collect new quote, article, and history posts.
 - **Memes:** five funny political memes and five somber religious memes. Captions are stored in `content/memes.mjs`; original illustrations are in `public/memes/`. Scripture captions use the King James Version.
 - **X:** saved quote and history posts from Echoes of War, Barnaby Breaks History, Raymond Ibrahim, Ayaan Hirsi Ali, History Arc, Stephen R. C. Hicks, History Calendar, Kurt Mahlburg, Humble Flow, Josh Barzon, Dr. Maalouf, Farai Mazhindu, Krzysztof Szczawinski, Old Stock Appalachian, Julie Behling, and Will Durant (quotes), gathered on January 1, 2027. The cloud runner cannot sign in to X, so the paper keeps this saved pool in `content/x-posts.mjs` and shows a rotating daily selection of eight quotes and eight history items. Opinions and historical claims are those of the authors. To refresh the pool, sign in to X in the browser panel and ask Freebuff to collect new quote and history posts.
-- **Bible reading plan:** Robert Murray M’Cheyne's daily Bible reading plan (`content/mcheyne.mjs`), from *A Plan for Bible Reading, developed by Robert Murray M’Cheyne*. Each issue shows the two Family readings and two Private readings for that calendar day. The plan has no reading for February 29.
+- **Bible reading plan:** Robert Murray M’Cheyne's daily Bible reading plan (`content/mcheyne.mjs`), from *A Plan for Bible Reading, developed by Robert Murray M’Cheyne*. Each issue shows the two Family readings and two Private readings for that calendar day, plus two short commentary notes (`content/mcheyne-commentary.mjs`) from John Gill's *An Exposition of the Old and New Testaments* (public domain), lightly abridged, on the first Family reading and the first Private reading. The plan has no reading for February 29.
 - **Anthropology:** original notes written for this paper from a Christian view.
 - **American history:** William J. Federer, *American Minute* (`amerisearch.net`), used with acknowledgement, with a short lesson added to each fact.
 - **Pastoral and ministry article:** *The Biblical Man* by Adam Johnson (`biblicalman.substack.com`), newest feed post. The email shows a short excerpt and links to the full article.

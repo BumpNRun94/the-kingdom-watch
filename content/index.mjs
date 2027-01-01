@@ -9,6 +9,7 @@ import baptists from "./baptists.mjs";
 import facebookPosts from "./facebook-posts.mjs";
 import xPosts from "./x-posts.mjs";
 import mcheyne from "./mcheyne.mjs";
+import mcheyneCommentary from "./mcheyne-commentary.mjs";
 import memes from "./memes.mjs";
 import churchFallback from "./church-a.mjs";
 import americaFallback from "./america-a.mjs";
@@ -17,7 +18,7 @@ import { lessonTable } from "./lessons.mjs";
 export const reflections = [...reflectionsA, ...reflectionsB];
 export const anthropology = [...anthropologyA, ...anthropologyB];
 export const verses = kjvVerses;
-export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, memes, churchFallback, americaFallback };
+export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, memes, churchFallback, americaFallback };
 
 if (reflections.length !== 31) throw new Error("Expected 31 reflections");
 if (anthropology.length !== 31) throw new Error("Expected 31 anthropology notes");
@@ -32,6 +33,9 @@ if (mcheyne.length !== 12) throw new Error("Expected 12 months of M'Cheyne readi
 const mcheyneDays = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 if (mcheyne.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of M'Cheyne readings");
 if (mcheyne.some((month) => month.some((day) => !Array.isArray(day) || day.length !== 4 || day.some((reading) => !reading)))) throw new Error("Expected four M'Cheyne readings each day");
+if (mcheyneCommentary.length !== 12) throw new Error("Expected 12 months of M'Cheyne commentary");
+if (mcheyneCommentary.some((month, i) => month.length !== mcheyneDays[i])) throw new Error("Expected 365 days of M'Cheyne commentary");
+if (mcheyneCommentary.some((month) => month.some((day) => !Array.isArray(day) || day.length !== 2 || day.some((note) => !note?.reference || !note?.text)))) throw new Error("Expected two M'Cheyne commentary notes each day");
 
 for (const [kind, items] of [["church", churchFallback], ["america", americaFallback]]) {
   const table = lessonTable(kind);
