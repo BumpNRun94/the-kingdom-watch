@@ -1,0 +1,12 @@
+{
+  "name": "the-kingdom-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A daily Reformed Baptist paper delivered by email at 6:00 AM Eastern.",
+  "scripts": {
+    "build": "node paper.mjs",
+    "send": "node paper.mjs --send",
+    "scheduled": "node paper.mjs --scheduled"
+  }
+}
