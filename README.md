@@ -18,13 +18,15 @@ A daily email paper built from a Reformed Baptist viewpoint. Each issue has:
 14. One reading and three quotes for "This Day in America's Christian Heritage" (primary documents and events from the Avalon Project, the Library of Congress, the National Archives, Founders Online, the Spiritual Foundations of America project, and Christopher's US HISTORY Google Drive folder)
 15. Today's gold and silver spot prices per troy ounce from APMEX, with the daily change and update time
 
+Each issue carries a rotating alliterative daily title, alliterative section headings, and a short thematic phrase for every section to make the paper memorable and engaging.
+
 The paper is prepared for **Christopher**. It sends one email each day at **6:00 AM Eastern** to the address in `PAPER_TO`.
 
 ## What is in this folder
 
 - `content/` — the 31-day library of reflections, anthropology notes, and KJV verses; the Rushdoony, Puritan, and Baptist quote pools; saved Facebook posts; saved X posts; the M’Cheyne daily Bible reading plan and its short commentary notes; the Church History Library readings and quotes; the Baptist history readings for "This Day in Baptist History"; the American Christian heritage readings and quote pool for "This Day in America's Christian Heritage"; saved APMEX gold and silver prices; saved Patriot Post memes; archive history facts; and the history lesson tables.
 - `lib/sources.mjs` — fetches live sources, loads the quote pools and saved Facebook and X posts, and builds the issue.
-- `lib/render.mjs` — makes the mobile-friendly HTML email and plain-text version, with the "In This Issue" jump menu, grouped quotes, lessons, source notice, and "Read in browser" link.
+- `lib/render.mjs` — makes the mobile-friendly HTML email and plain-text version, with rotating alliterative daily titles, alliterative section headings and thematic phrases, the "Pages in Preview" jump menu, grouped quotes, lessons, source status, and "Read in browser" link.
 - `lib/smtp.mjs` — sends the email through Gmail.
 - `paper.mjs` — the main program, including the duplicate-send guard.
 - `public/today.html` and `public/today.txt` — today's issue, also published at `https://bumpnrun94.github.io/the-kingdom-watch/`.
@@ -136,4 +138,4 @@ After each successful send, the program writes `.state/last-sent.json` with the 
 
 ## Phone reminder
 
-Turn on notifications for the Gmail app. The paper arrives as an email from your own Gmail account with the subject `The Kingdom Watch - [date]`.
+Turn on notifications for the Gmail app. The paper arrives as an email from your own Gmail account with the subject `The Kingdom Watch - [daily title] - [date]`.
