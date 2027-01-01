@@ -91,9 +91,10 @@ async function main() {
   }
 
   const webUrl = webBase ? `${webBase}/archive/${key}.html` : "";
+  const assetBase = webBase ? `${webBase}/memes` : "memes";
   const issue = await collectIssue(date, { offline });
-  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl });
-  const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl });
+  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase });
+  const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase });
   const subject = renderSubject(issue);
 
   const publicDir = path.join(ROOT, "public");
