@@ -1,0 +1,44 @@
+name: Apply American Heritage update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Verify and unpack update
+        run: |
+          curl -fsSL --retry 3 -o /tmp/section14.tar.gz https://litter.catbox.moe/iobgob.gz
+          echo "9f91abe9f4fcd9e52905027050a67c763f6cf953b67adaf228a018ac6059f55e  /tmp/section14.tar.gz" | sha256sum -c -
+          rm -rf /tmp/section14
+          mkdir -p /tmp/section14
+          tar -xzf /tmp/section14.tar.gz -C /tmp/section14
+          cp /tmp/section14/README.md README.md
+          cp /tmp/section14/content/index.mjs content/index.mjs
+          cp /tmp/section14/content/american-heritage.mjs content/american-heritage.mjs
+          cp /tmp/section14/content/american-quotes.mjs content/american-quotes.mjs
+          cp /tmp/section14/lib/render.mjs lib/render.mjs
+          cp /tmp/section14/lib/sources.mjs lib/sources.mjs
+
+      - name: Commit update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md content/index.mjs content/american-heritage.mjs content/american-quotes.mjs lib/render.mjs lib/sources.mjs
+          git commit -m "Add This Day in America's Christian Heritage"
+          git push origin HEAD:main
+
+      - name: Remove temporary workflow
+        run: |
+          git rm .github/workflows/apply-american-heritage.yml
+          git commit -m "Remove temporary American Heritage workflow"
+          git push origin HEAD:main
