@@ -1,4 +1,5 @@
 // Verified Baptist quotations from public-domain works and scholarly citations.
+// Includes quotations from the Commonplace Archive (commonplace.study), saved from Christopher's Google Drive quote folder.
 const BUNYAN_PP = "https://www.gutenberg.org/cache/epub/131/pg131-images.html";
 const BUNYAN_GA = "https://www.gutenberg.org/files/654/654-h/654-h.htm";
 const KEACH = "https://benjaminkeachjournal.com/2017/12/24/keachs-catechism/";
@@ -172,5 +173,77 @@ export default [
     attribution: "Isaac Backus",
     detail: "An Appeal to the Public for Religious Liberty (1773)",
     sourceUrl: BACKUS
+  },
+  {
+    text: "Child of God, thou that fearest God, here is mercy nigh thee, mercy enough, everlasting mercy upon thee.",
+    attribution: "John Bunyan",
+    detail: "The Fear of God, p. 146",
+    sourceUrl: "https://commonplace.study/quote/566965"
+  },
+  {
+    text: "There is therefore heart-attracting glory in the Lord Jesus Christ, which, when discovered, subjects the heart to the Word, and makes us come to him.",
+    attribution: "John Bunyan",
+    detail: "Come & Welcome to Jesus Christ, p. 97",
+    sourceUrl: "https://commonplace.study/quote/635463"
+  },
+  {
+    text: "We may believe many things that God has said in his Holy Word, without believing in Christ; and we may believe many truths concerning Christ, without possessing that faith in him which has the promise of eternal life.",
+    attribution: "John L. Dagg",
+    detail: "Manual of Theology, p. 177",
+    sourceUrl: "https://commonplace.study/quote/334634"
+  },
+  {
+    text: "The warnings which the Scriptures give to the people of God, constitute an important part of the means which God has appointed for their perseverance in holiness to eternal life.",
+    attribution: "John L. Dagg",
+    detail: "Manual of Theology, p. 296",
+    sourceUrl: "https://commonplace.study/quote/334751"
+  },
+  {
+    text: "The preaching of Christ crucified was to the Jews a stumbling-block, and to the Greeks foolishness, yet salvation by the Cross is the grand peculiarity of the gospel.",
+    attribution: "John L. Dagg",
+    detail: "Manual of Theology, p. 31",
+    sourceUrl: "https://commonplace.study/quote/334493"
+  },
+  {
+    text: "The doctrine of the final perseverance of the saints teaches, that those who are effectually called of God to the exercise of genuine faith in Christ, will certainly persevere unto final salvation.",
+    attribution: "J. P. Boyce",
+    detail: "Abstract of Systematic Theology, p. 444",
+    sourceUrl: "https://commonplace.study/quote/281139"
+  },
+  {
+    text: "The gospel knows of no priests in the Christian church, but Jesus Christ, and the souls which are built by faith upon him, by hearing his sayings and doing them.",
+    attribution: "Isaac Backus",
+    detail: "Truth Is Great, and Will Prevail, p. 22",
+    sourceUrl: "https://commonplace.study/quote/618104"
+  },
+  {
+    text: "All the reformation that ever took place, in any age or country, was produced by the word of truth, enforced by the spirit of truth, upon each heart and conscience.",
+    attribution: "Isaac Backus",
+    detail: "A Church History of New England, Vol. 2, Preface",
+    sourceUrl: "https://commonplace.study/quote/691882"
+  },
+  {
+    text: "But this outward forcing of men in matters of conscience towards God to believe as others believe, and to practise and worship as others do, cannot stand with the peace, liberty, prosperity, and safety of a place, commonwealth, or nation.",
+    attribution: "John Clarke",
+    detail: "Ill News from New England, p. 72",
+    sourceUrl: "https://commonplace.study/quote/691336"
+  },
+  {
+    text: "If he cannot compel my soul, he cannot compel me to worship God, for God cannot be worshipped without the soul.",
+    attribution: "Thomas Helwys",
+    detail: "Objections Answered by Way of Dialogue, p. 7",
+    sourceUrl: "https://commonplace.study/quote/691128"
+  },
+  {
+    text: "Christian love is the great duty of church-members, which, when faithfully performed, secures the performance of all other duties that they owe one another.",
+    attribution: "J. M. Pendleton",
+    detail: "Church Manual, Designed for the Use of Baptist Churches, p. 149",
+    sourceUrl: "https://commonplace.study/quote/698553"
+  },
+  {
+    text: "Where the spirit of Christian love and courtesy prevails, very few rules are necessary in the transaction of church business.",
+    attribution: "J. M. Pendleton",
+    detail: "Church Manual, Designed for the Use of Baptist Churches, p. 163",
+    sourceUrl: "https://commonplace.study/quote/698560"
   }
 ];
