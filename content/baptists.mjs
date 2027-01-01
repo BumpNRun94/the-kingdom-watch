@@ -1,5 +1,7 @@
 // Verified Baptist quotations from public-domain works and scholarly citations.
-// Includes quotations from the Commonplace Archive (commonplace.study), saved from Christopher's Google Drive quote folder.
+// Includes quotations from the Commonplace Archive (commonplace.study), saved from Christopher's Google Drive quote folder,
+// and from public-domain books in Christopher's Google Drive archives: Christian Open Library and
+// Monergism Christian Classics (full citations and Drive links appear on each quote).
 const BUNYAN_PP = "https://www.gutenberg.org/cache/epub/131/pg131-images.html";
 const BUNYAN_GA = "https://www.gutenberg.org/files/654/654-h/654-h.htm";
 const KEACH = "https://benjaminkeachjournal.com/2017/12/24/keachs-catechism/";
@@ -245,5 +247,167 @@ export default [
     attribution: "J. M. Pendleton",
     detail: "Church Manual, Designed for the Use of Baptist Churches, p. 163",
     sourceUrl: "https://commonplace.study/quote/698560"
+  },
+  {
+    text: "In their doctrine on this important subject, grace does not only appear; it shines, reigns, triumphs: it is the only thing.",
+    attribution: "Abraham Booth",
+    detail: "The Reign of Grace, Introduction",
+    sourceUrl: "https://drive.google.com/file/d/1xe3J88d5CDqv-xGkGXKuKGLhktnGQhlT/view"
+  },
+  {
+    text: "To seek for peace at the expense of truth, will be found in the end, no other than a wicked conspiracy against both God and man.",
+    attribution: "Abraham Booth",
+    detail: "The Reign of Grace, Introduction",
+    sourceUrl: "https://drive.google.com/file/d/1xe3J88d5CDqv-xGkGXKuKGLhktnGQhlT/view"
+  },
+  {
+    text: "It is a solemn thing to preach the gospel, and therefore a very solemn thing to attempt instruction or even suggestion as to the means of preaching well.",
+    attribution: "John A. Broadus",
+    detail: "A Treatise on the Preparation and Delivery of Sermons, Preface",
+    sourceUrl: "https://drive.google.com/file/d/1lm805p5C0waCUcvIyaUazboTRz8uTp1U/view"
+  },
+  {
+    text: "The preacher can be really eloquent only when he speaks of those vital gospel truths which have necessarily become familiar.",
+    attribution: "John A. Broadus",
+    detail: "A Treatise on the Preparation and Delivery of Sermons, Introduction, §2 ('Nature of Eloquence')",
+    sourceUrl: "https://drive.google.com/file/d/1lm805p5C0waCUcvIyaUazboTRz8uTp1U/view"
+  },
+  {
+    text: "Where Grace has called you, there let Providence keep you, and use you for God.",
+    attribution: "Octavius Winslow",
+    detail: "Consider Jesus: Thoughts for Daily Duty, Service, and Suffering, 'In the Elevation of Rank'",
+    sourceUrl: "https://drive.google.com/file/d/1DZqyMxsdGUblXWsqYX7YpKgC8gRoGwUC/view"
+  },
+  {
+    text: "Be ready for any labor, prepared for any duty, willing for any sacrifice, active, honest, and earnest in any and every sphere in which God may place you.",
+    attribution: "Octavius Winslow",
+    detail: "Consider Jesus: Thoughts for Daily Duty, Service, and Suffering, 'In Lowliness of Birth'",
+    sourceUrl: "https://drive.google.com/file/d/1DZqyMxsdGUblXWsqYX7YpKgC8gRoGwUC/view"
+  },
+  {
+    text: "Opposition to the Pauline theology is opposition to the gospel of Christ.",
+    attribution: "A. H. Strong",
+    detail: "Systematic Theology, Part VI, ch. 1, sec. 4 ('The Offices of Christ')",
+    sourceUrl: "https://drive.google.com/file/d/1fky9Yf5QjCOlLcVWv1iwIWkuZ5lYSX_9/view"
+  },
+  {
+    text: "God's call to all men to repent and to believe the gospel is no more insincere than his command to all men to love him with all the heart.",
+    attribution: "A. H. Strong",
+    detail: "Systematic Theology, Part VI, ch. 2, sec. 1 ('The Application of Christ's Redemption in Its Preparation')",
+    sourceUrl: "https://drive.google.com/file/d/1fky9Yf5QjCOlLcVWv1iwIWkuZ5lYSX_9/view"
+  },
+  {
+    text: "It is a most righteous and reasonable thing that Man should obey God, and that the will of the creature should ever be subject to the will of the Creator.",
+    attribution: "Nehemiah Coxe",
+    detail: "A Discourse of the Covenants, ch. 2 ('God's Transactions with Adam')",
+    sourceUrl: "https://drive.google.com/file/d/1sro62O3yy3IiqWBejUdKrdXG1H2znQZB/view"
+  },
+  {
+    text: "This uprightness or rectitude of nature consisted in the perfect harmony of his Soul with that Law of God which he was made under and subjected to.",
+    attribution: "Nehemiah Coxe",
+    detail: "A Discourse of the Covenants, ch. 2 ('God's Transactions with Adam')",
+    sourceUrl: "https://drive.google.com/file/d/1sro62O3yy3IiqWBejUdKrdXG1H2znQZB/view"
+  },
+  {
+    text: "All things in God's Worship must have a Warrant out of God's Word, must be Commanded; it's not enough that 'tis not Forbidden, and what hurt is there in it?",
+    attribution: "William Kiffin",
+    detail: "A Sober Discourse of Right to Church Communion, ch. 3",
+    sourceUrl: "https://drive.google.com/file/d/1Yo48VyeX2Xf0vgnRw5TDB8u5yrfg1HOz/view"
+  },
+  {
+    text: "It is commendable to keep the Ordinances of Christ pure, as they were delivered, because it prevents the creeping in of the Inventions of Men in the Worship of God.",
+    attribution: "William Kiffin",
+    detail: "A Sober Discourse of Right to Church Communion, ch. 3",
+    sourceUrl: "https://drive.google.com/file/d/1Yo48VyeX2Xf0vgnRw5TDB8u5yrfg1HOz/view"
+  },
+  {
+    text: "How vastly different is the God of Scripture from the god of the average pulpit!",
+    attribution: "A. W. Pink",
+    detail: "The Attributes of God, ch. 1 ('The Solitariness of God')",
+    sourceUrl: "https://drive.google.com/file/d/1vhkUZ_-WhiNKmM64CmzH0f1YjkBzDyYD/view"
+  },
+  {
+    text: "\"God is a Spirit\" (John 4:24), and therefore can only be known spiritually.",
+    attribution: "A. W. Pink",
+    detail: "The Attributes of God, ch. 1 ('The Solitariness of God')",
+    sourceUrl: "https://drive.google.com/file/d/1vhkUZ_-WhiNKmM64CmzH0f1YjkBzDyYD/view"
+  },
+  {
+    text: "After all, the uncivilized state of the heathen, instead of affording an objection against preaching the gospel to them, ought to furnish an argument for it.",
+    attribution: "William Carey",
+    detail: "An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens, Section IV",
+    sourceUrl: "https://drive.google.com/file/d/1yCPvWcZNKUPQS1oChG9qbPriox55HQGw/view"
+  },
+  {
+    text: "A Christian minister is a person who in a peculiar sense is not his own; he is the servant of God, and therefore ought to be wholly devoted to him.",
+    attribution: "William Carey",
+    detail: "An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens, Section IV",
+    sourceUrl: "https://drive.google.com/file/d/1yCPvWcZNKUPQS1oChG9qbPriox55HQGw/view"
+  },
+  {
+    text: "This faith arouses the entire being, the intellect, the emotions, the will, and the moral nature.",
+    attribution: "E. Y. Mullins",
+    detail: "The Axioms of Religion, ch. 2 ('Denominationalism in Terms of the Kingdom of God')",
+    sourceUrl: "https://drive.google.com/file/d/1VPAm-86u2FNwUH31kgDNumDJOPaUS6ow/view"
+  },
+  {
+    text: "Christ is the object of the soul's trust, and he thus inducts it into the kingdom, and reveals to it God's fatherhood.",
+    attribution: "E. Y. Mullins",
+    detail: "The Axioms of Religion, ch. 2 ('Denominationalism in Terms of the Kingdom of God')",
+    sourceUrl: "https://drive.google.com/file/d/1VPAm-86u2FNwUH31kgDNumDJOPaUS6ow/view"
+  },
+  {
+    text: "Formal Professors know not the worth of Christ, they are not sensible of their want of Grace, therefore they slight, neglect and refuse the Offers of Grace.",
+    attribution: "Hanserd Knollys",
+    detail: "The Parable of the Kingdom of Heaven Expounded, Proposition 2",
+    sourceUrl: "https://drive.google.com/file/d/11vpwTZG3nQFkCoFOs_iSlhVXrpMY2zG_/view"
+  },
+  {
+    text: "They are willing to seem Religious, but as for the truth of Grace and power of Godliness they regard it not.",
+    attribution: "Hanserd Knollys",
+    detail: "The Parable of the Kingdom of Heaven Expounded, Proposition 2",
+    sourceUrl: "https://drive.google.com/file/d/11vpwTZG3nQFkCoFOs_iSlhVXrpMY2zG_/view"
+  },
+  {
+    text: "It cannot be insisted on too earnestly that the only reason why we are savingly benefited by the death of Christ is that he died in our place.",
+    attribution: "J. M. Pendleton",
+    detail: "Christian Doctrines: A Compendium of Theology, ch. 16 ('The Mediatorial Office of Christ'), section I ('The Nature of the Atonement')",
+    sourceUrl: "https://drive.google.com/file/d/1V0hNYQYMbHl9DEBk9ktZxVBFxgeD53VX/view"
+  },
+  {
+    text: "He that striveth lawfully, must take God and Christ along with him to the work, otherwise he will certainly be undone.",
+    attribution: "John Bunyan",
+    detail: "The Strait Gate, question II ('How should we strive?')",
+    sourceUrl: "https://drive.google.com/file/d/1T4XcSmE9ATj8eioc_yeXh9is4xfVn7Jp/view"
+  },
+  {
+    text: "God is the God of order, and not of confusion in all the churches of the saints.",
+    attribution: "Benjamin Keach",
+    detail: "The Glory of a True Church, on church order",
+    sourceUrl: "https://drive.google.com/file/d/1X8QQ8ZEtAVqmJd5U1mrf_iqvj3FGiU7V/view"
+  },
+  {
+    text: "It is by faith that saints are kept unto salvation, and are saved by grace through it.",
+    attribution: "John Gill",
+    detail: "A Body of Practical Divinity, ch. 6 ('Of Faith in God and in Christ')",
+    sourceUrl: "https://drive.google.com/file/d/1BNnP8nallE8cqVQ7sHQp3o94hfGyj6qb/view"
+  },
+  {
+    text: "God has nowhere declared concerning any one of us as individuals, that we shall be saved.",
+    attribution: "Andrew Fuller",
+    detail: "The Gospel Worthy of All Acceptation, Part I ('Inquiry into the Nature of Saving Faith')",
+    sourceUrl: "https://drive.google.com/file/d/1TApzsNTgro784RAG27II-cgJaCr66-XD/view"
+  },
+  {
+    text: "The Bible, therefore, plainly teaches that God may be known, and so known as to be truly worshipped.",
+    attribution: "J. P. Boyce",
+    detail: "Abstract of Systematic Theology, ch. 2 ('The Being of God')",
+    sourceUrl: "https://drive.google.com/file/d/12q5pE2inoPDofNu6xAOiCeKPg4tdod9V/view"
+  },
+  {
+    text: "The unity of God renders his moral government one, uniting the subjects of it into one great empire.",
+    attribution: "John L. Dagg",
+    detail: "The Doctrine of God, ch. 2, sec. 1 ('Unity')",
+    sourceUrl: "https://drive.google.com/file/d/1doCWEO_Bv--VcaTvBVhHPdAVVK4yjsWi/view"
   }
 ];
