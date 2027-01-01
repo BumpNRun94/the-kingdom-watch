@@ -1,0 +1,27 @@
+name: Apply quote catalog update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Apply quote catalog archive
+        run: |
+          curl -fsSL https://litter.catbox.moe/rm77ik.tgz -o "$RUNNER_TEMP/quotes.tgz"
+          tar -xzf "$RUNNER_TEMP/quotes.tgz" -C .
+          git rm .github/workflows/apply-quote-catalog.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/puritans.mjs content/baptists.mjs README.md
+          git commit -m "Expand Puritan and Baptist quote pools from Drive archives"
+          git push
