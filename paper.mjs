@@ -54,6 +54,18 @@ function setOutput(key, value) {
   }
 }
 
+function writeMemeImages(publicDir) {
+  const sourceDir = path.join(ROOT, "content", "meme-images");
+  const destDir = path.join(publicDir, "memes");
+  fs.rmSync(destDir, { recursive: true, force: true });
+  if (!fs.existsSync(sourceDir)) return;
+  fs.mkdirSync(destDir, { recursive: true });
+  for (const file of fs.readdirSync(sourceDir)) {
+    if (!/\.(jpe?g|png|gif|webp)$/i.test(file)) continue;
+    fs.copyFileSync(path.join(sourceDir, file), path.join(destDir, file));
+  }
+}
+
 async function main() {
   if (hasFlag("--smtp-check")) {
     const result = await smtpCheck();
@@ -104,6 +116,7 @@ async function main() {
   const archiveDir = path.join(publicDir, "archive");
   fs.mkdirSync(archiveDir, { recursive: true });
   writeFlags(path.join(publicDir, "flags"));
+  writeMemeImages(publicDir);
   fs.writeFileSync(path.join(publicDir, "today.html"), html, "utf8");
   fs.writeFileSync(path.join(publicDir, "today.txt"), text, "utf8");
   fs.writeFileSync(path.join(publicDir, ".nojekyll"), "", "utf8");
