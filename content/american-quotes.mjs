@@ -407,7 +407,7 @@ export default [
     "year": 1793
   },
   {
-    "text": "The churches' extremity is God's opportunity.",
+    "text": "The church's extremity is God's opportunity.",
     "attribution": "Aaron Burr Sr.",
     "detail": "Presbyterian minister and president of the College of New Jersey",
     "source": "The Watchman's Answer to the Question, What of the Night?",
