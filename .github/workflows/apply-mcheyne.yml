@@ -1,0 +1,35 @@
+name: Apply M'Cheyne commentary update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the update archive
+        run: |
+          curl -fsSL "https://files.catbox.moe/iggmb9.tgz" -o /tmp/mcheyne.tgz
+          echo "df67f5199d80d130d7c898dba35707df5dd5ed5cb2a928f1e221e9a55d45cad9  /tmp/mcheyne.tgz" | sha256sum -c -
+
+      - name: Apply the updated commentary
+        run: |
+          tar -xzf /tmp/mcheyne.tgz -C .
+          echo "6885aa9af23c2c6abb54c68613807c49ce5cf387e0a75f2aaebdac28fcbcbc69  content/mcheyne-commentary.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/mcheyne-commentary.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Audit M'Cheyne commentary openings against public-domain sources"
+            git push origin HEAD:main
+          fi
