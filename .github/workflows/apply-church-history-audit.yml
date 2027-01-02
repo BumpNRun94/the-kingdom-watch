@@ -1,0 +1,35 @@
+name: Apply church history audit fixes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the church history archive
+        run: |
+          curl -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "https://filebin.net/church-history-audit-0102/church-history-audit.tgz" -o /tmp/church-history-audit.tgz
+          echo "5e6ba250fd42cf05557d1df4aa1b20c09a2fa28ac3d202bf51a72f8b6e5f64e0  /tmp/church-history-audit.tgz" | sha256sum -c -
+
+      - name: Apply the corrected church history
+        run: |
+          tar -xzf /tmp/church-history-audit.tgz -C .
+          echo "35116757908e87e51966b8d62397535f4b93df3757c2a00060586c541b76ac27  content/church-history.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/church-history.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Audit church history entries for dates, overclaims, and source links"
+            git push origin HEAD:main
+          fi
