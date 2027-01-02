@@ -17,8 +17,18 @@ jobs:
 
       - name: Download and verify the Baptist history archive
         run: |
-          curl -fsSL "https://files.catbox.moe/mai7t3.tgz" -o /tmp/baptist-history.tgz
-          echo "cb605e0214b09a604e8fda7d00c3543d0a21d12c23adf6aa922c463ee4076439  /tmp/baptist-history.tgz" | sha256sum -c -
+          ok=0
+          for url in "https://litter.catbox.moe/xro46g.tgz" "https://files.catbox.moe/mai7t3.tgz"; do
+            echo "Trying $url"
+            rm -f /tmp/baptist-history.tgz
+            if curl -4 -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "$url" -o /tmp/baptist-history.tgz; then
+              if echo "cb605e0214b09a604e8fda7d00c3543d0a21d12c23adf6aa922c463ee4076439  /tmp/baptist-history.tgz" | sha256sum -c -; then
+                ok=1
+                break
+              fi
+            fi
+          done
+          test "$ok" = "1"
 
       - name: Apply the updated Baptist history
         run: |
