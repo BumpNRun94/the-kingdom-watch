@@ -1,0 +1,36 @@
+name: Apply offline section downloads
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the archive
+        run: |
+          curl -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "https://filebin.net/offline-sections-1798871959/offline-sections.tgz" -o /tmp/offline-sections.tgz
+          echo "d662f776777799bce15bfdb8e3d60cd3fccb09e290b0e81a294da336893f83ef  /tmp/offline-sections.tgz" | sha256sum -c -
+
+      - name: Apply the offline section downloads fix
+        run: |
+          tar -xzf /tmp/offline-sections.tgz -C .
+          echo "53d1fdbce5d015781a3b4ff50ec5ecf8a2b600d18ed7aad84185d96d8d12b00e  lib/render.mjs" | sha256sum -c -
+          echo "a046abe41c8ba7e34306bca543015bb94299a3233938cac04b13dfead7f977ac  paper.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/render.mjs paper.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Embed images in offline section downloads"
+            git push origin HEAD:main
+          fi
