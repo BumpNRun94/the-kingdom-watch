@@ -60,7 +60,7 @@ jobs:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           PAPER_TO: ${{ secrets.PAPER_TO }}
-          PAPER_NAME: Christopher
+          PAPER_NAME: Kingdom Crusader
           PAPER_TIMEZONE: America/New_York
           PAPER_HOUR: "6"
           PAPER_WEB_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
