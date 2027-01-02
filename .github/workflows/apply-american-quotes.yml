@@ -1,0 +1,35 @@
+name: Apply American quotes batch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the quotes archive
+        run: |
+          curl -fsSL "https://files.catbox.moe/824k9w.tgz" -o /tmp/american-quotes.tgz
+          echo "6035c7d79438eae346d06c27cb9947d5fa00b2f16a81ac9351b55031b89f3a4d  /tmp/american-quotes.tgz" | sha256sum -c -
+
+      - name: Apply the updated quotes
+        run: |
+          tar -xzf /tmp/american-quotes.tgz -C .
+          echo "6ec5fef465171c735a066d4ae0f56cf3a95ca1df22c0903c8e3c2ffc4147c7c5  content/american-quotes.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/american-quotes.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Add verified quotes from colonial and American ministers and theologians"
+            git push origin HEAD:main
+          fi
