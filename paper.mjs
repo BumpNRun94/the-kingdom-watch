@@ -7,7 +7,7 @@ import {
   loadEnv, localDateParts, parseDateArg, dateKey
 } from "./lib/util.mjs";
 import { collectIssue } from "./lib/sources.mjs";
-import { renderHtml, renderText, renderSubject } from "./lib/render.mjs";
+import { renderHtml, renderText, renderSubject, SECTION_ORDER } from "./lib/render.mjs";
 import { sendMail, smtpCheck } from "./lib/smtp.mjs";
 import { writeFlags } from "./lib/flags.mjs";
 
@@ -108,7 +108,7 @@ async function embedOfflineImage(src, publicDir, allowRemote) {
     try { pathname = new URL(src).pathname; } catch { return src; }
   }
   pathname = decodeURIComponent(pathname.split("?")[0].split("#")[0]);
-  const local = pathname.match(/\/(flags|memes)\/([^/]+)$/);
+  const local = pathname.match(/(?:^|\/)(flags|memes)\/([^/]+)$/);
   if (local) {
     const file = path.join(publicDir, local[1], path.basename(local[2]));
     if (fs.existsSync(file)) {
@@ -146,6 +146,45 @@ async function buildOfflineHtml(html, { publicDir, allowRemote }) {
   const printScript = '<script>(function(){if(new URLSearchParams(location.search).get("print")==="1"){window.addEventListener("load",function(){window.setTimeout(function(){window.print();},350);});}})();</script>';
   if (out.includes("</body>")) out = out.replace("</body>", `${printScript}\n</body>`);
   return out;
+}
+
+function escapeHtml(value) {
+  return String(value || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function extractSectionRow(html, id) {
+  const start = html.indexOf(`<tr id="${id}"`);
+  if (start < 0) return "";
+  const tag = /<tr(?=[\s>])|<\/tr>/gi;
+  tag.lastIndex = start;
+  let depth = 0;
+  let match;
+  while ((match = tag.exec(html))) {
+    if (match[0].toLowerCase() === "<tr") depth++;
+    else {
+      depth--;
+      if (depth === 0) return html.slice(start, tag.lastIndex);
+    }
+  }
+  return "";
+}
+
+function buildSectionHtml(offlineHtml, issue, sectionId) {
+  const row = extractSectionRow(offlineHtml, sectionId);
+  if (!row) return "";
+  const headingMatch = row.match(/<div class="section-heading"[^>]*>([\s\S]*?)<\/div>/i);
+  const heading = headingMatch ? headingMatch[1].replace(/<[^>]+>/g, "").replace(/&nbsp;/gi, " ").replace(/&middot;/gi, "·").replace(/\s+/g, " ").trim() : sectionId;
+  const styleMatch = offlineHtml.match(/<style>([\s\S]*?)<\/style>/i);
+  const styleText = styleMatch ? styleMatch[1] : "";
+  const dateLabel = `${issue.longDate} · Issue No. ${issue.issueNo}`;
+  const header =
+    '<tr><td class="pad" style="padding:30px 34px 0;text-align:center;">' +
+    '<div style="font-family:Georgia,\'Times New Roman\',Times,serif;font-size:30px;line-height:1.1;color:#f8f1df;">The Kingdom Watch</div>' +
+    `<div style="font-family:Arial,Helvetica,sans-serif;font-size:9.5px;font-weight:bold;letter-spacing:1.4px;text-transform:uppercase;color:#c4b594;padding-top:8px;">${escapeHtml(dateLabel)}</div>` +
+    '<div style="margin-top:16px;border-top:3px solid #c9a24a;border-bottom:1px solid #c9a24a;height:4px;line-height:4px;font-size:4px;">&nbsp;</div>' +
+    "</td></tr>";
+  const footer = '<tr><td class="pad" style="padding:28px 34px 30px;"><div style="border-top:1px solid #8a7142;padding-top:12px;text-align:center;font-family:Georgia,\'Times New Roman\',Times,serif;font-size:12px;font-style:italic;color:#c4b594;">Saved from The Kingdom Watch for offline reading.</div></td></tr>';
+  return '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="color-scheme" content="light only">\n<meta name="supported-color-schemes" content="light only">\n<title>' + escapeHtml(heading + " - The Kingdom Watch") + "</title>\n<style>\n" + styleText + '\nbody{background-color:#061325;}\n</style>\n</head>\n<body bgcolor="#061325" style="margin:0;padding:0;background-color:#061325;">\n<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="royal-backdrop" bgcolor="#061325" style="background-color:#061325;margin:0;padding:0;">\n<tr><td align="center" bgcolor="#061325" style="background-color:#061325;padding:18px 10px 30px;">\n<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="royal-paper" bgcolor="#0b2140" style="width:100%;max-width:640px;background-color:#0b2140;border:1px solid #c9a24a;border-top:4px solid #c9a24a;border-collapse:collapse;">\n' + header + "\n" + row + "\n" + footer + "\n</table>\n</td></tr>\n</table>\n</body>\n</html>";
 }
 
 async function main() {
@@ -204,6 +243,10 @@ async function main() {
   const subject = renderSubject(issue);
   const offlineHtml = await buildOfflineHtml(emailHtml, { publicDir, allowRemote: !offline });
   fs.writeFileSync(path.join(downloadDir, `kingdom-watch-${key}.html`), offlineHtml, "utf8");
+  for (const sectionId of SECTION_ORDER) {
+    const sectionHtml = buildSectionHtml(offlineHtml, issue, sectionId);
+    if (sectionHtml) fs.writeFileSync(path.join(downloadDir, `kingdom-watch-${key}-${sectionId}.html`), sectionHtml, "utf8");
+  }
   fs.writeFileSync(path.join(downloadDir, `kingdom-watch-${key}.txt`), text, "utf8");
   fs.writeFileSync(path.join(publicDir, "today.html"), html, "utf8");
   fs.writeFileSync(path.join(publicDir, "today.txt"), text, "utf8");
