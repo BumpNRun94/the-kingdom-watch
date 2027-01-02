@@ -1,0 +1,35 @@
+name: Apply Aaron Burr Sr. quote correction
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the quote archive
+        run: |
+          curl -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "https://filebin.net/burr-quote-0102/burr-quote.tgz" -o /tmp/burr-quote.tgz
+          echo "b035761b54121f84584779737b8cc042d9d0ba4f250928ba0872631c7dcbd66b  /tmp/burr-quote.tgz" | sha256sum -c -
+
+      - name: Apply the quote correction
+        run: |
+          tar -xzf /tmp/burr-quote.tgz -C .
+          echo "8214cff896e117218ea57c208749999a028e2cf3a4093411f71328a0913d929e  content/american-quotes.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/american-quotes.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Correct Aaron Burr Sr. quote to singular church"
+            git push origin HEAD:main
+          fi
