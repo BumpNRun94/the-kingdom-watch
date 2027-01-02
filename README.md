@@ -26,10 +26,10 @@ The paper is prepared for **Kingdom Crusader**. It sends one email each day at *
 
 - `content/` — the 31-day library of reflections, anthropology notes, and KJV verses; the Rushdoony, Puritan, and Baptist quote pools; saved Facebook posts; saved X posts; the M’Cheyne daily Bible reading plan and its short commentary notes; the Church History Library readings and quotes; the Baptist history readings for "This Day in Baptist History"; the American Christian heritage readings and quote pool for "This Day in America's Christian Heritage"; saved APMEX gold and silver prices; saved Patriot Post memes; saved community memes and puns (`community-memes.mjs` with images in `meme-images/`); archive history facts; and the history lesson tables.
 - `lib/sources.mjs` — fetches live sources, loads the quote pools and saved Facebook and X posts, and builds the issue.
-- `lib/render.mjs` — makes the mobile-friendly HTML email and plain-text version, with the daily crusader flag in the banner, rotating alliterative daily titles, alliterative section headings and thematic phrases, the "Pages in Preview" jump menu, grouped quotes, lessons, source status, and "Read in browser" link.
+- `lib/render.mjs` — makes the mobile-friendly HTML email and plain-text version, with the daily crusader flag in the banner, rotating alliterative daily titles, alliterative section headings and thematic phrases, the "Pages in Preview" jump menu, grouped quotes, lessons, source status, "Read in browser" link, and a "Keep & Share" panel with download, print, email, and copy-link options in both the email and web editions.
 - `lib/flags.mjs` — makes 365 distinct heraldic crusader flag images in the royal blue and gold palette and writes them to `public/flags/` for the paper and its archive.
 - `lib/smtp.mjs` — sends the email through Gmail.
-- `paper.mjs` — the main program, including the duplicate-send guard.
+- `paper.mjs` — the main program, including the duplicate-send guard and the self-contained offline HTML and text copies in `public/download/`.
 - `public/today.html` and `public/today.txt` — today's issue, also published at `https://bumpnrun94.github.io/the-kingdom-watch/`.
 - `send-daily.ps1` — the Windows scheduled script.
 - `setup-windows-task.ps1` — creates the 6:00 AM Windows task.

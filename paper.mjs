@@ -66,6 +66,63 @@ function writeMemeImages(publicDir) {
   }
 }
 
+function imageMime(filePath) {
+  switch (path.extname(filePath).toLowerCase()) {
+    case ".png": return "image/png";
+    case ".gif": return "image/gif";
+    case ".webp": return "image/webp";
+    case ".svg": return "image/svg+xml";
+    default: return "image/jpeg";
+  }
+}
+
+async function embedOfflineImage(src, publicDir, allowRemote) {
+  if (src.startsWith("data:")) return src;
+  let pathname = src;
+  if (/^https?:\/\//i.test(src)) {
+    try { pathname = new URL(src).pathname; } catch { return src; }
+  }
+  pathname = decodeURIComponent(pathname.split("?")[0].split("#")[0]);
+  const local = pathname.match(/\/(flags|memes)\/([^/]+)$/);
+  if (local) {
+    const file = path.join(publicDir, local[1], path.basename(local[2]));
+    if (fs.existsSync(file)) {
+      return `data:${imageMime(file)};base64,${fs.readFileSync(file).toString("base64")}`;
+    }
+  }
+  if (!allowRemote || !/^https?:\/\//i.test(src)) return src;
+  try {
+    const response = await fetch(src, { signal: AbortSignal.timeout(10000), headers: { accept: "image/*" } });
+    if (!response.ok) return src;
+    const type = (response.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
+    if (!type.startsWith("image/")) return src;
+    const data = Buffer.from(await response.arrayBuffer());
+    if (!data.length || data.length > 5 * 1024 * 1024) return src;
+    return `data:${type};base64,${data.toString("base64")}`;
+  } catch {
+    return src;
+  }
+}
+
+async function buildOfflineHtml(html, { publicDir, allowRemote }) {
+  const srcs = new Set();
+  for (const match of html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/gi)) {
+    srcs.add(match[1].replace(/&amp;/g, "&"));
+  }
+  const embedded = new Map();
+  await Promise.all([...srcs].map(async (src) => {
+    embedded.set(src, await embedOfflineImage(src, publicDir, allowRemote));
+  }));
+  let out = html.replace(/(<img\b[^>]*\bsrc=")([^"]+)(")/gi, (all, before, src, after) => {
+    const original = src.replace(/&amp;/g, "&");
+    const replacement = embedded.get(original);
+    return replacement ? `${before}${replacement}${after}` : all;
+  });
+  const printScript = '<script>(function(){if(new URLSearchParams(location.search).get("print")==="1"){window.addEventListener("load",function(){window.setTimeout(function(){window.print();},350);});}})();</script>';
+  if (out.includes("</body>")) out = out.replace("</body>", `${printScript}\n</body>`);
+  return out;
+}
+
 async function main() {
   if (hasFlag("--smtp-check")) {
     const result = await smtpCheck();
@@ -106,17 +163,23 @@ async function main() {
   const webUrl = webBase ? `${webBase}/archive/${key}.html` : "";
   const assetBase = webBase ? `${webBase}/memes` : "memes";
   const flagBase = webBase ? `${webBase}/flags` : "flags";
+  const downloadBase = webBase ? `${webBase}/download` : "download";
   const issue = await collectIssue(date, { offline });
-  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, interactive: true });
-  const emailHtml = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, interactive: false });
-  const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase });
+  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, downloadBase, interactive: true });
+  const emailHtml = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, downloadBase, interactive: false });
+  const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, downloadBase });
   const subject = renderSubject(issue);
 
   const publicDir = path.join(ROOT, "public");
   const archiveDir = path.join(publicDir, "archive");
+  const downloadDir = path.join(publicDir, "download");
   fs.mkdirSync(archiveDir, { recursive: true });
+  fs.mkdirSync(downloadDir, { recursive: true });
   writeFlags(path.join(publicDir, "flags"));
   writeMemeImages(publicDir);
+  const offlineHtml = await buildOfflineHtml(emailHtml, { publicDir, allowRemote: !offline });
+  fs.writeFileSync(path.join(downloadDir, `kingdom-watch-${key}.html`), offlineHtml, "utf8");
+  fs.writeFileSync(path.join(downloadDir, `kingdom-watch-${key}.txt`), text, "utf8");
   fs.writeFileSync(path.join(publicDir, "today.html"), html, "utf8");
   fs.writeFileSync(path.join(publicDir, "today.txt"), text, "utf8");
   fs.writeFileSync(path.join(publicDir, ".nojekyll"), "", "utf8");
