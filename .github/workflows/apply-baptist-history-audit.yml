@@ -1,0 +1,35 @@
+name: Apply Baptist history audit fixes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the Baptist history archive
+        run: |
+          curl -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "https://filebin.net/baptist-history-audit-0102/baptist-history-audit.tgz" -o /tmp/baptist-history-audit.tgz
+          echo "ec488a380eaa4637c3bc8d1d628fe7373ce6693eeb210cc9af31b97f6ba7e60a  /tmp/baptist-history-audit.tgz" | sha256sum -c -
+
+      - name: Apply the corrected Baptist history
+        run: |
+          tar -xzf /tmp/baptist-history-audit.tgz -C .
+          echo "d057e45a073b6d7263ef889c2f1806fb47ee1dd501eedf09ea98f4c62b32bd03  content/baptist-history.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/baptist-history.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Audit Baptist history entries for dates, overclaims, and source links"
+            git push origin HEAD:main
+          fi
