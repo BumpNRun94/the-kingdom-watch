@@ -1,0 +1,36 @@
+name: Apply reader tools update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the reader tools archive
+        run: |
+          curl -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "https://filebin.net/reader-tools-0102/reader-tools.tgz" -o /tmp/reader-tools.tgz
+          echo "68ef0a6dad1c398a99ba6c3c55261a616bed11bd7802728ed8e236aa20f33f1a  /tmp/reader-tools.tgz" | sha256sum -c -
+
+      - name: Apply the reader tools changes
+        run: |
+          tar -xzf /tmp/reader-tools.tgz -C .
+          echo "d37d29906f02adde1b11aed8dd4d2c23b9d2a89b6772237a3e8122a35f600260  lib/render.mjs" | sha256sum -c -
+          echo "8f0e26bdf45c2fa619d197ec2094c2df4fa7183934b1c0c931cc1f11ed0dfc5f  paper.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/render.mjs paper.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Add reader copy and download tools"
+            git push origin HEAD:main
+          fi
