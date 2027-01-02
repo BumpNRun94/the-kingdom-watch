@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -58,11 +59,35 @@ function writeMemeImages(publicDir) {
   const sourceDir = path.join(ROOT, "content", "meme-images");
   const destDir = path.join(publicDir, "memes");
   fs.rmSync(destDir, { recursive: true, force: true });
-  if (!fs.existsSync(sourceDir)) return;
   fs.mkdirSync(destDir, { recursive: true });
+  if (!fs.existsSync(sourceDir)) return;
   for (const file of fs.readdirSync(sourceDir)) {
     if (!/\.(jpe?g|png|gif|webp)$/i.test(file)) continue;
     fs.copyFileSync(path.join(sourceDir, file), path.join(destDir, file));
+  }
+}
+
+async function mirrorMemeImages(issue, destDir, allowRemote) {
+  const items = issue.memes?.items || [];
+  if (!allowRemote) return;
+  const remotes = [...new Set(items.map((item) => item.image).filter((src) => src && /^https?:\/\//i.test(src)))];
+  const mirrored = new Map();
+  await Promise.all(remotes.map(async (src) => {
+    try {
+      const response = await fetch(src, { signal: AbortSignal.timeout(12000), headers: { accept: "image/*" } });
+      if (!response.ok) return;
+      const type = (response.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
+      if (!type.startsWith("image/")) return;
+      const data = Buffer.from(await response.arrayBuffer());
+      if (!data.length || data.length > 6 * 1024 * 1024) return;
+      const ext = type === "image/png" ? "png" : type === "image/webp" ? "webp" : type === "image/gif" ? "gif" : "jpg";
+      const name = `meme-live-${crypto.createHash("sha1").update(src).digest("hex").slice(0, 12)}.${ext}`;
+      fs.writeFileSync(path.join(destDir, name), data);
+      mirrored.set(src, name);
+    } catch {}
+  }));
+  for (const item of items) {
+    if (mirrored.has(item.image)) item.image = mirrored.get(item.image);
   }
 }
 
@@ -165,11 +190,6 @@ async function main() {
   const flagBase = webBase ? `${webBase}/flags` : "flags";
   const downloadBase = webBase ? `${webBase}/download` : "download";
   const issue = await collectIssue(date, { offline });
-  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, downloadBase, interactive: true });
-  const emailHtml = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, downloadBase, interactive: false });
-  const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, downloadBase });
-  const subject = renderSubject(issue);
-
   const publicDir = path.join(ROOT, "public");
   const archiveDir = path.join(publicDir, "archive");
   const downloadDir = path.join(publicDir, "download");
@@ -177,6 +197,11 @@ async function main() {
   fs.mkdirSync(downloadDir, { recursive: true });
   writeFlags(path.join(publicDir, "flags"));
   writeMemeImages(publicDir);
+  await mirrorMemeImages(issue, path.join(publicDir, "memes"), !offline);
+  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, downloadBase, interactive: true });
+  const emailHtml = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, downloadBase, interactive: false });
+  const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, downloadBase });
+  const subject = renderSubject(issue);
   const offlineHtml = await buildOfflineHtml(emailHtml, { publicDir, allowRemote: !offline });
   fs.writeFileSync(path.join(downloadDir, `kingdom-watch-${key}.html`), offlineHtml, "utf8");
   fs.writeFileSync(path.join(downloadDir, `kingdom-watch-${key}.txt`), text, "utf8");
