@@ -1,0 +1,35 @@
+name: Apply site preview fixes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the archive
+        run: |
+          curl -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "https://filebin.net/site-previews-1798873778/site-previews.tgz" -o /tmp/site-previews.tgz
+          echo "5f1bb52190de2fcaa6f9e572bea44729ebad29ea7f9b6952a76ca31e438e4b80  /tmp/site-previews.tgz" | sha256sum -c -
+
+      - name: Apply the site preview fixes
+        run: |
+          tar -xzf /tmp/site-previews.tgz -C .
+          echo "740ffcb8ed91cf2f8095410d2cffe60b605a4905ca8da5275b8257ff1192e432  lib/sources.mjs" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/sources.mjs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Clean site preview titles, excerpts, and fallback feeds"
+            git push origin HEAD:main
+          fi
