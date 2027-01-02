@@ -1,6 +1,6 @@
 // Saved quote, article, and history posts from Christopher's Facebook feed
 // and from the friends and pages he named.
-// Captured on January 1, 2027 from the logged-in browser session.
+// Captured on January 1–2, 2027 from the logged-in browser session.
 // Facebook does not give the cloud runner access to that session, so the
 // paper uses these saved posts each day.
 export default {
@@ -79,6 +79,61 @@ export default {
       author: "Paul Chappell",
       text: "“Happy New Year! My great desire for 2027 is to know Christ and make Him known. May God grant you His grace, peace, and power in this new year!”",
       url: "https://www.facebook.com/pastor.paul.chappell"
+    },
+    {
+      author: "Dr. Douglas J. Pietersma",
+      text: "“The free-market is the solution to the failing, monopolistic, taxpayer-funded schooling system.”",
+      url: "https://www.facebook.com/DrDouglasPietersma"
+    },
+    {
+      author: "Dr. Douglas J. Pietersma",
+      text: "“The antithesis of living by biblical wisdom is to constantly seek rebellion against God and any biblical authority; but because the wicked are not corrected by gentle admonishments (vs. 10), a much more dreadful judgement will eventually come upon them.”",
+      url: "https://www.facebook.com/DrDouglasPietersma"
+    },
+    {
+      author: "T.J. Moe",
+      text: "“When a people actually follow Christ, it shows up in everything they build.”",
+      url: "https://www.facebook.com/TJMoe28"
+    },
+    {
+      author: "T.J. Moe",
+      text: "“A quiet toddler staring at an iPad is not well behaved. He is checked out.”",
+      url: "https://www.facebook.com/TJMoe28"
+    },
+    {
+      author: "H.B. Charles Jr.",
+      text: "“As I preach through Ecclesiastes, sermon preparation continues to be hard work. But I am thankful for and encouraged by a congregation that comes to worship for a nourishing meal - not junk food!”",
+      url: "https://www.facebook.com/hbcharlesjr"
+    },
+    {
+      author: "H.B. Charles Jr.",
+      text: "“The book of Ecclesiastes is not getting easier. But I am pressing my way... Hard texts make good preachers!”",
+      url: "https://www.facebook.com/hbcharlesjr"
+    },
+    {
+      author: "John Moody",
+      text: "“Alvin Plantinga, probably the greatest philosopher of religion of this generation, has passed. I am extremely grateful for his influence on my own thinking and his model of gracious engagement with his opponents - something far too lacking in our day and age.”",
+      url: "https://www.facebook.com/johnlmoody"
+    },
+    {
+      author: "Tait Zimmerman",
+      text: "“Ironically, the path to true happiness is not found in dismissing responsibility and covenant, but in embracing them.”",
+      url: "https://www.facebook.com/tait.zimmerman"
+    },
+    {
+      author: "Tait Zimmerman",
+      text: "“We can modify as needed, but we will miss 100% of the goals we do not set.”",
+      url: "https://www.facebook.com/tait.zimmerman"
+    },
+    {
+      author: "Virginia is for Huguenots",
+      text: "“The new year on which we are about to enter is unopened, and we know not what shall befall us; but if we follow Christ we need have no fear. So let us leave the old year with gratitude to God for its mercies, with penitence for its failures and sins, and let us enter the new with earnest resolve in Christ’s name to make it the best and most beautiful year we have ever lived.” — J. R. Miller, Come Ye Apart: Daily Bible Readings in the Life of Christ (1890)",
+      url: "https://www.facebook.com/profile.php?id=100057146933050"
+    },
+    {
+      author: "Virginia is for Huguenots",
+      text: "“Here, I might lament the lack of holy meditation. Most people live in a hurry. They are so distracted by the cares of the world that they can find no time to meditate or ask their souls how they are doing. We are not like the saints in former ages.” — Thomas Watson, Heaven Taken by Storm",
+      url: "https://www.facebook.com/profile.php?id=100057146933050"
     }
   ],
   articles: [
