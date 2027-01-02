@@ -8,6 +8,7 @@ import puritans from "./puritans.mjs";
 import baptists from "./baptists.mjs";
 import facebookPosts from "./facebook-posts.mjs";
 import xPosts from "./x-posts.mjs";
+import websiteArticles from "./website-articles.mjs";
 import mcheyne from "./mcheyne.mjs";
 import mcheyneCommentary from "./mcheyne-commentary.mjs";
 import churchHistory from "./church-history.mjs";
@@ -23,7 +24,7 @@ import { lessonTable } from "./lessons.mjs";
 export const reflections = [...reflectionsA, ...reflectionsB];
 export const anthropology = [...anthropologyA, ...anthropologyB];
 export const verses = kjvVerses;
-export { rushdoony, puritans, baptists, facebookPosts, xPosts, mcheyne, mcheyneCommentary, churchHistory, baptistHistory, americanHeritage, americanQuotes, memes, metals, churchFallback, americaFallback };
+export { rushdoony, puritans, baptists, facebookPosts, xPosts, websiteArticles, mcheyne, mcheyneCommentary, churchHistory, baptistHistory, americanHeritage, americanQuotes, memes, metals, churchFallback, americaFallback };
 
 if (reflections.length !== 31) throw new Error("Expected 31 reflections");
 if (anthropology.length !== 31) throw new Error("Expected 31 anthropology notes");
@@ -33,6 +34,7 @@ if (puritans.length < 24) throw new Error("Expected at least 24 Puritan quotes")
 if (baptists.length < 24) throw new Error("Expected at least 24 Baptist quotes");
 if (!facebookPosts.quotes?.length || !facebookPosts.articles?.length || !facebookPosts.history?.length) throw new Error("Expected saved Facebook quotes, articles, and history");
 if (!xPosts.quotes?.length || !xPosts.history?.length) throw new Error("Expected saved X quotes and history");
+if (!Array.isArray(websiteArticles) || websiteArticles.length < 7) throw new Error("Expected at least seven saved website articles");
 if (!Array.isArray(memes) || memes.length < 10) throw new Error("Expected at least ten saved Patriot Post memes");
 if (memes.some((meme) => !meme.caption || !meme.alt || !/^https:\/\/cdn\.patriotpost\.us\//.test(meme.image || "") || !/^https:\/\/patriotpost\.us\/memes\//.test(meme.sourceUrl || ""))) throw new Error("Expected each saved meme to link to The Patriot Post");
 if (mcheyne.length !== 12) throw new Error("Expected 12 months of M'Cheyne readings");

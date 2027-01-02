@@ -152,6 +152,120 @@ export default {
       handle: "@realMaalouf",
       text: "“People forget Egypt was completely Christian for 6 centuries. It's not anymore. All of North Africa was completely Christian for 6 centuries. It is not anymore. Constantinople was the largest Christian city in the world, and the largest Christian church in the world for hundreds of years was the Hagia Sophia. And it was turned into a mosque.” — Historian Bill Federer, quoted by Dr. Maalouf",
       url: "https://x.com/realMaalouf/status/2068699454123716744"
+    },
+    {
+      author: "Ayaan Hirsi Ali",
+      handle: "@Ayaan",
+      text: "I know what it means to live without freedom—and I know the civilization that made my freedom possible must be defended.",
+      url: "https://x.com/Ayaan/status/2029625799758991779"
+    },
+    {
+      author: "Will Durant",
+      handle: "@DurantQuotesBot",
+      text: "Vanity flourishes even in the humble.",
+      url: "https://x.com/DurantQuotesBot/status/2139158703685435681"
+    },
+    {
+      author: "Will Durant",
+      handle: "@DurantQuotesBot",
+      text: "Modern theory lives by nibbling at tradition.",
+      url: "https://x.com/DurantQuotesBot/status/2139130832086503758"
+    },
+    {
+      author: "Will Durant",
+      handle: "@DurantQuotesBot",
+      text: "But for the abundance and cheapness of slaves Archimedes might have been the head of a veritable Industrial Revolution.",
+      url: "https://x.com/DurantQuotesBot/status/2139078164626432345"
+    },
+    {
+      author: "Will Durant",
+      handle: "@DurantQuotesBot",
+      text: "If peace and security are more favorable than war to the production of literature and art, yet war and profound social disturbances turn up the earth about the plants of thought and nourish the seeds that mature in peace.",
+      url: "https://x.com/DurantQuotesBot/status/2138854033737839025"
+    },
+    {
+      author: "Will Durant",
+      handle: "@DurantQuotesBot",
+      text: "Christian astronomers in the thirteenth century pictured the planets as revolving about the earth... the center and summit of the universe was that same man whom the theologians described as a miserable worm tainted with sin and mostly doomed to hell.",
+      url: "https://x.com/DurantQuotesBot/status/2138839026736181623"
+    },
+    {
+      author: "Julie Behling",
+      handle: "@JulieABehling",
+      text: "You don't hate communism enough.",
+      url: "https://x.com/JulieABehling/status/2122157756639768977"
+    },
+    {
+      author: "Julie Behling",
+      handle: "@JulieABehling",
+      text: "Down with communism!",
+      url: "https://x.com/JulieABehling/status/2138842653915791526"
+    },
+    {
+      author: "Farai Mazhindu",
+      handle: "@FaraiMazhindu",
+      text: "For years, America's enemies believed America had become soft. ... Weakness invites war, but strength prevents it.",
+      url: "https://x.com/FaraiMazhindu/status/2139212323000582300"
+    },
+    {
+      author: "Farai Mazhindu",
+      handle: "@FaraiMazhindu",
+      text: "The U.S. has recorded its largest annual drop in violent crime in 90 years. Violent crime fell 9.3%, murder fell 18.1%, and the murder rate is now at its lowest level in 125 years.",
+      url: "https://x.com/FaraiMazhindu/status/2139203195716919538"
+    },
+    {
+      author: "Farai Mazhindu",
+      handle: "@FaraiMazhindu",
+      text: "Africa will not rise as one. It will split. 2027 is a big year. African countries that want to step up will rise. Those that want to dive into the gutter will fall.",
+      url: "https://x.com/FaraiMazhindu/status/2139026066081513697"
+    },
+    {
+      author: "Farai Mazhindu",
+      handle: "@FaraiMazhindu",
+      text: "Meritocracy is the missing substance in African governance. Unnecessary tribal wars in governance and national policy are how Africa remains underdeveloped.",
+      url: "https://x.com/FaraiMazhindu/status/2139023534475051072"
+    },
+    {
+      author: "Krzysztof Szczawinski",
+      handle: "@Kristof_Poland",
+      text: "We want Peak Human Flourishing. And that means having children!! And Aristotle with Leonardo teaching them.",
+      url: "https://x.com/Kristof_Poland/status/2137670553737838889"
+    },
+    {
+      author: "Krzysztof Szczawinski",
+      handle: "@Kristof_Poland",
+      text: "Yes! And this is the start of a Council of Our Civilization. I volunteer too. Human flourishing on Earth and expansion to the stars.",
+      url: "https://x.com/Kristof_Poland/status/2137497792545202404"
+    },
+    {
+      author: "Old Stock Appalachian",
+      handle: "@TheAmRev",
+      text: "Once you convince a people that inheritance, lineage, and posterity mean nothing, you’ve weakened one of the oldest reasons men sacrifice for a future they’ll never live to see.",
+      url: "https://x.com/TheAmRev/status/2100349154056638856"
+    },
+    {
+      author: "Old Stock Appalachian",
+      handle: "@TheAmRev",
+      text: "Fifteen months before Jefferson drafted the Declaration, Edmund Burke was already explaining to Parliament what made Americans American. The strictly propositional crowd has it backwards. The American creed was a product of the American people.",
+      url: "https://x.com/TheAmRev/status/2139126541028315595"
+    },
+    {
+      author: "Humble Flow",
+      handle: "@HumbleFlow",
+      text: "As a man, you need friends who push you to become better. Friends who challenge your thinking, hold you accountable, and encourage you to dream bigger. Friends who want to see you win just as much as they want to win themselves.",
+      url: "https://x.com/HumbleFlow/status/2139127577826730157"
+    },
+    {
+      author: "Humble Flow",
+      handle: "@HumbleFlow",
+      text: "10 books by G.K. Chesterton worth reading in 2027: Orthodoxy, The Everlasting Man, Heretics, St. Thomas Aquinas, St. Francis of Assisi, The Catholic Church and Conversion, The Thing, What's Wrong with the World, The Man Who Was Thursday, and The Ballad of the White Horse. Every Catholic home library should have a shelf devoted to Chesterton.",
+      url: "https://x.com/HumbleFlow/status/2139108150360039515"
+    },
+    {
+      author: "Dr. Maalouf",
+      handle: "@realMaalouf",
+      text: "This is an attack against the Islamic regime, NOT Iranian people. Iranians stand with America and Israel against the Islamic regime!",
+      url: "https://x.com/realMaalouf/status/2139206737349533696"
     }
   ],
   history: [
@@ -304,6 +418,102 @@ export default {
       handle: "@DurantQuotesBot",
       text: "“The Roman emperors themselves were the chief victims of their power,” Will Durant wrote. “7 of these 10 met a violent end; nearly all of them were unhappy, surrounded by conspiracy, dishonesty, and intrigue, trying to govern a world from the anarchy of home.”",
       url: "https://x.com/DurantQuotesBot/status/2133395746481422603"
+    },
+    {
+      author: "Echoes of War",
+      handle: "@EchoesofWarYT",
+      text: "Ted and James Dresnok are two of the most unusual people in North Korea. Both were born in Pyongyang and grew up there, and they are the sons of an American soldier who walked across the DMZ and never came back.",
+      url: "https://x.com/EchoesofWarYT/status/2139212700630597935"
+    },
+    {
+      author: "Echoes of War",
+      handle: "@EchoesofWarYT",
+      text: "In 1848, a mountain man in buckskins and a wolfskin cap walked into the White House and introduced himself as the \"Envoy Extraordinary and Minister Plenipotentiary from the Republic of Oregon to the Court of the United States.\" He had just crossed the continent in the dead of winter to get there. And the President of the United States was his cousin by marriage. His name was Joe Meek.",
+      url: "https://x.com/EchoesofWarYT/status/2139187580973265127"
+    },
+    {
+      author: "Echoes of War",
+      handle: "@EchoesofWarYT",
+      text: "At Gettysburg, a 21-year-old Confederate colonel picked up his regiment's flag after it had been shot down again and again, and led his men forward into the Union line. It was one of the deadliest attacks by any regiment in the entire war. His name was Henry King Burgwyn Jr. His friends called him Harry.",
+      url: "https://x.com/EchoesofWarYT/status/2139178711962243102"
+    },
+    {
+      author: "Echoes of War",
+      handle: "@EchoesofWarYT",
+      text: "In 1782, Benjamin Franklin printed a fake American newspaper on a secret printing press in France, filled it with a made-up atrocity story, and tricked newspapers in Britain and America into running it as real news. Almost nobody knows he did it.",
+      url: "https://x.com/EchoesofWarYT/status/2139133666865385688"
+    },
+    {
+      author: "Echoes of War",
+      handle: "@EchoesofWarYT",
+      text: "On New Year's Eve 1986, a luxury hotel on the beach in San Juan, Puerto Rico, was getting ready for one of the biggest parties of the year. Guests lounged by the pool, and the casino was packed. At about 3:30 that afternoon, a fire broke out that killed 98 people, making it the second-deadliest hotel fire in American history.",
+      url: "https://x.com/EchoesofWarYT/status/2138823549183725938"
+    },
+    {
+      author: "Echoes of War",
+      handle: "@EchoesofWarYT",
+      text: "On New Year's Eve 1879, crowds poured off special trains into a little New Jersey village to see something almost nobody had ever seen: a street lit by electric light bulbs. The breakthrough came in October 1879, when Thomas Edison's team found that a carbonized filament in a vacuum glass bulb would glow for hours.",
+      url: "https://x.com/EchoesofWarYT/status/2138805431250108792"
+    },
+    {
+      author: "Barnaby Breaks History",
+      handle: "@BarnabyHistory",
+      text: "On New Year's Day 1776, George Washington ordered the Grand Union Flag raised, fired a 13-gun salute, and had the men give 13 cheers. The British thought he was surrendering. The flag had 13 red and white stripes with the British Union Jack in the corner. It was visible from Boston up on Prospect Hill.",
+      url: "https://x.com/BarnabyHistory/status/2139059089372242360"
+    },
+    {
+      author: "Barnaby Breaks History",
+      handle: "@BarnabyHistory",
+      text: "For over a decade, Founding Fathers John Adams and Thomas Jefferson refused to speak to each other. That silence ended on this day in 1812 with a single New Year's letter. They had been close during the Revolution and served together in Europe. Politics broke them apart. The bitter election of 1800 and Adams's \"midnight appointments\" left them estranged.",
+      url: "https://x.com/BarnabyHistory/status/2139149675236085911"
+    },
+    {
+      author: "Barnaby Breaks History",
+      handle: "@BarnabyHistory",
+      text: "British warships sailed right past George Washington's home during the War of 1812. They dropped their sails in salute and played Washington's March. August 1814. Just days after burning the White House. A squadron under Captain James Alexander Gordon sailed up the Potomac past Mount Vernon.",
+      url: "https://x.com/BarnabyHistory/status/2139104383702794702"
+    },
+    {
+      author: "Barnaby Breaks History",
+      handle: "@BarnabyHistory",
+      text: "“Happy New Year from Korea 1952.” Men of the 19th Infantry Regiment, 24th Infantry Division along the Kumsong front in Korea, December 14, 1951.",
+      url: "https://x.com/BarnabyHistory/status/2139013790087737791"
+    },
+    {
+      author: "History Calendar",
+      handle: "@HistoryCalendar",
+      text: "The five Sullivan brothers, George, Francis, Joseph, Madison, and Albert aboard the Atlanta-class light cruiser USS Juneau (CL-52). Tragically, all five brothers were killed in action when their ship was hit by torpedoes and sank on November 13, 1943.",
+      url: "https://x.com/HistoryCalendar/status/2139123290106991001"
+    },
+    {
+      author: "History Calendar",
+      handle: "@HistoryCalendar",
+      text: "January 1, 1772 -- The first traveler's cheques, which could be used in 90 European cities, were issued by the London Credit Exchange Company.",
+      url: "https://x.com/HistoryCalendar/status/2139120820844691833"
+    },
+    {
+      author: "History Calendar",
+      handle: "@HistoryCalendar",
+      text: "Celebrators filled Times Square as the world entered the year 2000, marking the arrival of a new millennium. (2000)",
+      url: "https://x.com/HistoryCalendar/status/2138847707699527703"
+    },
+    {
+      author: "History Calendar",
+      handle: "@HistoryCalendar",
+      text: "It is also estimated that the U.S. will record more deaths than births for the first time in its history during the year 2030.",
+      url: "https://x.com/HistoryCalendar/status/2138851362268172554"
+    },
+    {
+      author: "History Arc",
+      handle: "@HistoryArcs",
+      text: "Cologne was a historic cultural city on the Rhine, dating all the way back to the Roman era. It was home to the famous Cologne Cathedral, which took roughly 600 years to build. Although the cathedral survived, the Allies reduced the surrounding city to rubble. Its population collapsed from nearly 770,000 to about 40,000 as people fled or died. The old town was almost completely erased, with roughly 90% of the city annihilated.",
+      url: "https://x.com/HistoryArcs/status/2138689390675374159"
+    },
+    {
+      author: "History Arc",
+      handle: "@HistoryArcs",
+      text: "December 21, 1945. 81 years ago today, General George S. Patton succumbs to his injuries inflicted by a car \"accident\" just 12 days earlier. His loyal bull terrier, Willie, sank into a deep depression, mourning the loss of the man he had followed through final years of the Second World War.",
+      url: "https://x.com/HistoryArcs/status/2135123394358042856"
     }
   ]
 };

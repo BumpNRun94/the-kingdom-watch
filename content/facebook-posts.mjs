@@ -134,6 +134,56 @@ export default {
       author: "Virginia is for Huguenots",
       text: "“Here, I might lament the lack of holy meditation. Most people live in a hurry. They are so distracted by the cares of the world that they can find no time to meditate or ask their souls how they are doing. We are not like the saints in former ages.” — Thomas Watson, Heaven Taken by Storm",
       url: "https://www.facebook.com/profile.php?id=100057146933050"
+    },
+    {
+      author: "T.J. Moe",
+      text: "You can't love what's good without fighting what's evil.",
+      url: "https://www.facebook.com/TJMoe28"
+    },
+    {
+      author: "T.J. Moe",
+      text: "Worse is in the vow for a reason.",
+      url: "https://www.facebook.com/TJMoe28"
+    },
+    {
+      author: "The Spurgeon Library",
+      text: "“I would rather speak five words out of [the Bible] than fifty thousand words of the philosophers.” — Charles Spurgeon",
+      url: "https://www.facebook.com/SpurgeonLibrary"
+    },
+    {
+      author: "Paul Chappell",
+      text: "“Another year is dawning! Dear Master, let it be, In working or in waiting, Another year with Thee.” — Frances Ridley Havergal",
+      url: "https://www.facebook.com/pastor.paul.chappell"
+    },
+    {
+      author: "Simul Justus et Peccator",
+      text: "“Still a sinner in himself, yet justified in Christ; still being sanctified, yet already accepted; still fighting, yet no longer condemned.”",
+      url: "https://www.facebook.com/bondageofwill"
+    },
+    {
+      author: "Southern Presbyterian Cosa Nostra",
+      text: "“Communion with God the Father, communion with God the Son, communion with God the Holy Spirit is the essence of true religion in its highest exercise.” — Morton H. Smith, Systematic Theology, Vol. 2, p. 495",
+      url: "https://www.facebook.com/southern.presbyterian.cosa.nostra"
+    },
+    {
+      author: "Douglas Bond",
+      text: "“Every day we may see some new thing in Christ. His love has neither brim nor bottom. In our fluctuations of feeling, it is well to remember that Jesus admits no change in His affections; your heart is not the compass Jesus saileth by.” — Samuel Rutherford",
+      url: "https://www.facebook.com/douglas.bond.792"
+    },
+    {
+      author: "World History Institute",
+      text: "“Thus out of small beginnings greater things have been produced by his hand that made all things of nothing, and gives being to all things that are; and as one small candle may light a thousand, so the light here kindled hath shown to many, yea in some sort to our whole nation; let the glorious name of Jehovah have all the praise.” — William Bradford, Of Plimouth Plantation",
+      url: "https://www.facebook.com/WorldHistoryInstitute"
+    },
+    {
+      author: "John Moody",
+      text: "“Ring out old shapes of foul disease; Ring out the narrowing lust of gold; Ring out the thousand wars of old, Ring in the thousand years of peace. Ring in the valiant man and free, The larger heart, the kindlier hand; Ring out the darkness of the land, Ring in the Christ that is to be.” — Alfred, Lord Tennyson",
+      url: "https://www.facebook.com/johnlmoody"
+    },
+    {
+      author: "Kendall Lankford",
+      text: "“2027 launched and in the water—I’m so grateful my fickle feelings are not the compass Jesus sails by.”",
+      url: "https://www.facebook.com/Kendall.W.Lankford"
     }
   ],
   articles: [
@@ -250,6 +300,11 @@ export default {
       author: "World History Institute",
       text: "The Protestant Reformation changed the course of history more than 500 years ago. From Wycliffe and Hus to Luther, Calvin, and Knox, each generation carried the work forward. Miles Coverdale wrote: \"Wherever the Scripture is known it reformeth all things, and setteth everything in order. And why? Because it is given by the inspiration of God.\"",
       url: "https://www.facebook.com/WorldHistoryInstitute"
+    },
+    {
+      author: "History With Jacob",
+      text: "On Christmas night in 1776, George Washington's army crossed the Delaware River through ice and snow, then marched nine miles to Trenton and surprised the Hessian garrison. The victory revived the American cause at a moment when the Revolution seemed nearly lost.",
+      url: "https://www.facebook.com/profile.php?id=61588770654942"
     }
   ]
 };
