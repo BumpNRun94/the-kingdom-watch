@@ -34,7 +34,7 @@ export default [
         "year": "1853",
         "title": "Chicago Presbyterians oppose slavery",
         "theme": "Religious Movements",
-        "text": "On January 3, 1853, Presbyterians in Chicago passed resolutions against slavery. They called slavery a gross invasion of the natural rights of man and an outrage against Christian liberty. The resolutions showed how many northern church bodies used the Bible and Christian principles to oppose slavery.",
+        "text": "On January 3, 1853, Presbyterians in Chicago passed resolutions against slavery. They called slavery a gross invasion of the natural rights of man and a grievous outrage on civil liberty and Protestant Christianity. The resolutions showed how some northern church bodies used the Bible and Christian principles to oppose slavery.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/1/3"
       }
@@ -111,10 +111,10 @@ export default [
     },
     {
       "history": {
-        "year": "1869",
-        "title": "First African-American Sunday school organized",
+        "year": "1817",
+        "title": "Timothy Dwight dies in New Haven",
         "theme": "Education",
-        "text": "On January 11, 1869, Reverend Kelly Lowe organized the first African-American Sunday school at Springfield Baptist Church in Augusta, Georgia. Sunday schools taught poor children and adults to read, often using the Bible as their first textbook. This work joined Christian faith with education and community care.",
+        "text": "On January 11, 1817, Timothy Dwight died in New Haven, Connecticut. He was president of Yale College, a Congregational minister, and a theologian. He defended historic Christian doctrine and wrote the hymn I Love Thy Kingdom, Lord. His leadership shaped a generation of Christian students.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/1/11"
       }
@@ -122,9 +122,9 @@ export default [
     {
       "history": {
         "year": "1958",
-        "title": "Old Fashioned Revival Hour ends radio run",
+        "title": "Old Fashioned Revival Hour leaves Long Beach auditorium",
         "theme": "Culture",
-        "text": "On January 12, 1958, Charles E. Fuller and the Old Fashioned Revival Hour broadcast for the last time from the Long Beach Municipal Auditorium. The popular radio program had carried Christian preaching and gospel music into millions of American homes. It later moved to a Hollywood recording studio.",
+        "text": "On January 12, 1958, Charles E. Fuller and the Old Fashioned Revival Hour broadcast for the last time from the Long Beach Municipal Auditorium. The popular radio program had carried Christian preaching and gospel music into millions of American homes. It moved to a Hollywood recording studio and continued to air.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/1/12"
       }
@@ -194,7 +194,7 @@ export default [
         "year": "1922",
         "title": "Hymn Society of America formed",
         "theme": "Culture",
-        "text": "On January 19, 1922, church leaders formed the Hymn Society of America. The group worked to improve the words and music of Protestant hymns and to encourage new hymns for worship. Hymnals were among the most widely read books in American homes. The society helped preserve and renew Christian song in the churches.",
+        "text": "On January 19, 1922, church leaders formed the Hymn Society of America. The group worked to improve the words and music of Protestant hymns and to encourage new hymns for worship. The society helped preserve and renew Christian song in the churches.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/1/19"
       }
@@ -214,9 +214,9 @@ export default [
         "year": "1781",
         "title": "Congress asked to approve an American Bible",
         "theme": "Law",
-        "text": "On January 21, 1781, printer Robert Aitken petitioned the Continental Congress to approve his plan to print an English Bible in America. The war had cut off British supplies of Bibles. Congress approved the edition, and Aitken printed the first complete English Bible in America in 1782.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/1/21"
+        "text": "On January 21, 1781, printer Robert Aitken petitioned the Continental Congress to approve his plan to print an English Bible in America. The war had cut off British supplies of Bibles. Congress later endorsed the completed edition, and in 1782 Aitken published the first complete English Bible printed in North America.",
+        "source": "Library of Congress, Religion and the Founding of the American Republic",
+        "sourceUrl": "https://www.loc.gov/exhibits/religion/rel04.html"
       }
     },
     {
@@ -426,7 +426,7 @@ export default [
         "year": "1790",
         "title": "Quakers petition Congress against slavery",
         "theme": "Law",
-        "text": "On February 11, 1790, the Society of Friends presented a petition to Congress calling for the abolition of slavery. Quaker leaders spoke from their Christian conviction that all people are created in God's image. Congress debated the petition and referred it to committee. The petition showed how religious bodies pressed early American law toward liberty.",
+        "text": "On February 11, 1790, Quaker leaders presented petitions to Congress calling for an end to slavery and the slave trade. The petitioners appealed to the Christian belief that all people are formed by the same Almighty Being and are alike objects of His care. Congress debated the petitions and referred them to committee. The petitions showed how religious bodies pressed early American law toward liberty.",
         "source": "Christianity Today, This Day in Christian History",
         "sourceUrl": "https://www.christianitytoday.com/1980/02/february-11"
       }
@@ -446,7 +446,7 @@ export default [
         "year": "1728",
         "title": "Cotton Mather dies",
         "theme": "Culture",
-        "text": "On February 13, 1728, Cotton Mather died in Boston. He was a leading Puritan minister and a prolific writer. Mather supported smallpox vaccination and founded Bible societies and schools. He also defended the Salem witch trials, a serious error. His life shows both the zeal and the limits of colonial Puritan Christianity.",
+        "text": "On February 13, 1728, Cotton Mather died in Boston. He was a leading Puritan minister and a prolific writer. Mather supported smallpox vaccination and wrote hundreds of works. He also defended the Salem witch trials, a serious error. His life shows both the zeal and the limits of colonial Puritan Christianity.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/2/13"
       }
@@ -513,10 +513,10 @@ export default [
     },
     {
       "history": {
-        "year": "1864",
-        "title": "Battle Hymn sung for Lincoln",
-        "theme": "Culture",
-        "text": "On February 20, 1864, Methodist chaplain Charles Cardwell McCabe sang the Battle Hymn of the Republic for President Abraham Lincoln at the White House. Lincoln asked him to sing it again. Julia Ward Howe wrote the hymn from biblical language about God's truth and judgment. The song became a powerful expression of Christian faith during the Civil War.",
+        "year": "1620",
+        "title": "Rasmus Jensen dies at Hudson Bay",
+        "theme": "Religious Movements",
+        "text": "On February 20, 1620, Rasmus Jensen died at Port Churchill on Hudson Bay, Canada. The Danish Lutheran pastor is often remembered as the first Lutheran pastor in North America. He had sailed with Jens Munk's Danish expedition and held Lutheran services during the winter.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/2/20"
       }
@@ -576,7 +576,7 @@ export default [
         "year": "1949",
         "title": "Lucy Peabody dies",
         "theme": "Religious Movements",
-        "text": "On February 26, 1949, Lucy Peabody died in Danvers, Massachusetts. She devoted her life to mission work and helped lead the women's missionary movement. In 1919 she helped start a worldwide day of prayer for missions. Her gifts and service supported missionaries and Christian education in many countries.",
+        "text": "On February 26, 1949, Lucy Peabody died in Danvers, Massachusetts. She devoted her life to mission work and helped lead the women's missionary movement. Her world tour helped lead to the establishment of the World Day of Prayer. Her gifts and service supported missionaries and Christian education in many countries.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/2/26"
       }
@@ -728,9 +728,9 @@ export default [
         "year": "1804",
         "title": "James Waddel Alexander born",
         "theme": "Culture",
-        "text": "On March 13, 1804, James Waddel Alexander was born. He became a Presbyterian minister and professor at Princeton Theological Seminary. He also wrote theological essays and hymns. His English translation of O Sacred Head, Now Wounded remains a favorite hymn in many Christian churches.",
-        "source": "1517, Christian History Almanac",
-        "sourceUrl": "https://www.1517.org/podcast-overview/2024-03-13"
+        "text": "On March 13, 1804, James Waddel Alexander was born in Louisa County, Virginia. He became a Presbyterian minister, editor, and professor at Princeton College and Princeton Theological Seminary. He wrote theological works and translated many German hymns, including O Sacred Head, Now Wounded. Later he pastored the Fifth Avenue Presbyterian Church in New York.",
+        "source": "The Biographical Dictionary of America (Wikisource)",
+        "sourceUrl": "https://en.wikisource.org/wiki/The_Biographical_Dictionary_of_America/Alexander,_James_Waddel"
       }
     },
     {
@@ -788,7 +788,7 @@ export default [
         "year": "1860",
         "title": "William Jennings Bryan born",
         "theme": "Culture",
-        "text": "On March 19, 1860, William Jennings Bryan was born in Salem, Illinois. He served in Congress, ran three times for president, and was a Presbyterian elder. He defended the teaching of creation against evolution in the 1925 Scopes trial and remained a popular Christian speaker.",
+        "text": "On March 19, 1860, William Jennings Bryan was born in Salem, Illinois. He served in Congress, ran three times for president, and was a Presbyterian elder. He defended Tennessee's law against teaching evolution in the 1925 Scopes trial and remained a popular Christian speaker.",
         "source": "This Day in Presbyterian History",
         "sourceUrl": "https://thisday.pcahistory.org/2012/03/march-19-william-jennings-bryan"
       }
@@ -818,7 +818,7 @@ export default [
         "year": "1758",
         "title": "Jonathan Edwards dies in Princeton",
         "theme": "Education",
-        "text": "On March 22, 1758, Jonathan Edwards died in Princeton, New Jersey, from smallpox. He was a Congregational minister and one of America's greatest theologians. His writings and sermons, including Sinners in the Hands of an Angry God, helped shape the Great Awakening.",
+        "text": "On March 22, 1758, Jonathan Edwards died in Princeton, New Jersey, from smallpox. He was a leading Congregational minister and theologian. His writings and sermons, including Sinners in the Hands of an Angry God, helped shape the Great Awakening.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/3/22"
       }
@@ -868,7 +868,7 @@ export default [
         "year": "1802",
         "title": "North Carolina camp meeting gathers",
         "theme": "Religious Movements",
-        "text": "On March 27, 1802, a great camp meeting gathered at New Providence Church in Mecklenburg County, North Carolina. Thousands came to the Presbyterian meeting for preaching and prayer. The event was part of the Second Great Awakening, which renewed American religion and formed new churches.",
+        "text": "On March 27, 1802, thousands gathered at the New Providence Church camp meeting in Mecklenburg County, North Carolina. The Presbyterian meeting was part of the Second Great Awakening, which renewed American religion and formed new churches.",
         "source": "This Day in Presbyterian History",
         "sourceUrl": "https://thisday.pcahistory.org/2013/03/march-27-a-presbyterian-revival"
       }
@@ -876,9 +876,9 @@ export default [
     {
       "history": {
         "year": "1929",
-        "title": "Katherine Lee Bates dies",
+        "title": "Katharine Lee Bates dies",
         "theme": "Culture",
-        "text": "On March 28, 1929, Katherine Lee Bates died in Wellesley, Massachusetts. She is best known for writing the poem America the Beautiful, which praises the land and asks for God's grace. The hymn became a popular expression of Christian patriotism in American churches.",
+        "text": "On March 28, 1929, Katharine Lee Bates died in Wellesley, Massachusetts. She is best known for writing the poem America the Beautiful, which praises the land and asks for God's grace. The hymn became a popular expression of Christian patriotism in American churches.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/3/28"
       }
@@ -920,9 +920,9 @@ export default [
         "year": "1743",
         "title": "David Brainerd begins mission work",
         "theme": "Religious Movements",
-        "text": "On April 1, 1743, David Brainerd arrived at Kaunaumeek in Massachusetts to begin missionary work among Native Americans. He started a school for children and translated psalms. His journal became a classic Christian text that inspired many later missionaries in America and Britain.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/4/1"
+        "text": "On April 1, 1743, David Brainerd arrived at Kaunaumeek, about twenty miles east of Albany in present-day New York, to begin missionary work among Native Americans. He started a school for children and translated psalms. His journal became a classic Christian text that inspired many later missionaries in America and Britain.",
+        "source": "Christian Classics Ethereal Library, The Life of David Brainerd",
+        "sourceUrl": "https://ccel.org/ccel/edwards/works2/works2.ix.vii.html"
       }
     },
     {
@@ -998,9 +998,9 @@ export default [
     {
       "history": {
         "year": "1906",
-        "title": "Azusa Street revival begins",
+        "title": "Event helps launch Azusa Street revival",
         "theme": "Religious Movements",
-        "text": "On April 9, 1906, Edward Lee asked William Seymour to pray for him at the Azusa Street Mission in Los Angeles. He soon spoke in tongues, and the event helped launch the Azusa Street Revival. The revival spread Pentecostal teaching across America and around the world.",
+        "text": "On April 9, 1906, Edward Lee asked Pentecostal evangelist William Seymour to pray for him that he would receive the gift of tongues. When Seymour prayed, Lee spoke in tongues. This was one of the events that helped launch the Azusa Street Revival in Los Angeles. The revival spread Pentecostal teaching across America and around the world.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/4/9"
       }
@@ -1060,7 +1060,7 @@ export default [
         "year": "1817",
         "title": "First American school for deaf opens",
         "theme": "Education",
-        "text": "On April 15, 1817, Thomas H. Gallaudet and Laurent Clerc opened the first American school for the deaf in Hartford, Connecticut. Gallaudet was a Congregational minister who believed every child could be educated. The school, later renamed the American School for the Deaf, became a model for Christian education.",
+        "text": "On April 15, 1817, Thomas H. Gallaudet and Laurent Clerc opened the first American school for the deaf in Hartford, Connecticut. Gallaudet was a Congregational minister who believed every child could be educated. The school, later renamed the American School for the Deaf, became a model for deaf education.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/4/15"
       }
@@ -1168,9 +1168,9 @@ export default [
     {
       "history": {
         "year": "1780",
-        "title": "Colonies observe April fast day",
+        "title": "States observe April fast day",
         "theme": "Government",
-        "text": "On April 26, 1780, the American colonies observed a day of fasting, humiliation, and prayer called by the Continental Congress during the Revolutionary War. The proclamation asked people to repent and seek God's favor. The fast day shows how Congress publicly relied on prayer in times of national danger.",
+        "text": "On April 26, 1780, the American states observed a day of fasting, humiliation, and prayer called by the Continental Congress during the Revolutionary War. The proclamation asked people to repent and seek God's favor. The fast day shows how Congress publicly relied on prayer in times of national danger.",
         "source": "Library of Congress, Rare Book and Special Collections Division",
         "sourceUrl": "https://www.loc.gov/resource/rbpe.08802200?st=text"
       }
@@ -1200,7 +1200,7 @@ export default [
         "year": "1607",
         "title": "Cross raised at Cape Henry",
         "theme": "Founding",
-        "text": "On April 29, 1607, English colonists landed at Cape Henry, Virginia, and set up a wooden cross. The expedition's chaplain, Robert Hunt, led public prayer and thanksgiving. The event marked the start of Anglican worship in Virginia and showed Christian faith at the beginning of English settlement.",
+        "text": "On April 29, 1607, English colonists at Cape Henry, Virginia, set up a wooden cross and held public prayer and thanksgiving. The expedition's chaplain, Robert Hunt, led the worship. The event marked the start of Anglican worship in Virginia and showed Christian faith at the beginning of English settlement.",
         "source": "National Park Service, Colonial National Historical Park",
         "sourceUrl": "https://www.nps.gov/jame/learn/historyculture/the-reverend-robert-hunt-the-first-chaplain-at-jamestown.htm"
       }
@@ -1252,7 +1252,7 @@ export default [
         "year": "1856",
         "title": "D. L. Moody joins Boston church",
         "theme": "Religious Movements",
-        "text": "On May 4, 1856, Mount Vernon Church in Boston accepted Dwight L. Moody into church membership. He had little formal education and had been rejected once before. He became a famous evangelist whose revival meetings reached millions in America and Britain.",
+        "text": "On May 4, 1856, Mount Vernon Church in Boston accepted Dwight L. Moody into church membership. He had little formal education and had been rejected once before. He became a famous evangelist whose revival meetings drew large crowds in America and Britain.",
         "source": "Christian History Institute",
         "sourceUrl": "https://christianhistoryinstitute.org/today/5/4"
       }
@@ -1279,12 +1279,12 @@ export default [
     },
     {
       "history": {
-        "year": "1778",
-        "title": "Continental Congress fast day",
-        "theme": "Government",
-        "text": "On May 7, 1778, the Continental Congress called a day of fasting and prayer. Delegates asked for God's favor while the Revolutionary War continued. The proclamation followed the biblical pattern of public humiliation and prayer seen in colonial fast days.",
-        "source": "Spiritual Foundations of America",
-        "sourceUrl": "https://bumpnrun94.github.io/Spiritual-Foundations-of-America/history.html"
+        "year": "1889",
+        "title": "Katharine Drexel enters Sisters of Mercy",
+        "theme": "Religious Movements",
+        "text": "On May 7, 1889, Katharine Drexel became a postulant with the Sisters of Mercy in Pittsburgh, Pennsylvania. She prepared to found a congregation to serve African American and Native American people. In 1891 she founded the Sisters of the Blessed Sacrament, and she was canonized in 2000.",
+        "source": "Sisters of the Blessed Sacrament, Katharine Drexel Timeline",
+        "sourceUrl": "https://www.katharinedrexel.org/timeline/katharine-enters-the-convent"
       }
     },
     {
@@ -1382,9 +1382,9 @@ export default [
         "year": "1776",
         "title": "Fast day as independence neared",
         "theme": "Government",
-        "text": "On May 17, 1776, the Continental Congress called the colonies to a day of fasting and prayer. The delegates asked God for wisdom as the colonies moved toward independence. This proclamation joined public policy to the biblical pattern of national repentance and prayer.",
-        "source": "Spiritual Foundations of America",
-        "sourceUrl": "https://bumpnrun94.github.io/Spiritual-Foundations-of-America/history.html"
+        "text": "On May 17, 1776, the American colonies observed a day of humiliation, fasting, and prayer that the Continental Congress had proclaimed on March 16. Congress urged the people to confess their sins and seek God's pardon as the colonies moved toward independence. This proclamation joined public policy to the biblical pattern of national repentance and prayer.",
+        "source": "Library of Congress, Religion and the Founding of the American Republic",
+        "sourceUrl": "https://www.loc.gov/exhibits/religion/rel04.html"
       }
     },
     {
@@ -1522,9 +1522,9 @@ export default [
         "year": "1638",
         "title": "Thomas Hooker preaches in Hartford",
         "theme": "Government",
-        "text": "On May 31, 1638, Thomas Hooker preached the opening sermon at the First Church of Hartford, Connecticut. He declared that the foundation of authority is laid in the free consent of the people. His sermon helped shape Connecticut's government and the Puritan idea of covenant.",
-        "source": "Christian History Institute",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/5/31"
+        "text": "On May 31, 1638, Thomas Hooker preached a sermon in Hartford, Connecticut. He declared that the foundation of authority is laid in the free consent of the people. His sermon helped shape Connecticut's government, including the Fundamental Orders of 1639.",
+        "source": "Connecticut History, CTHumanities",
+        "sourceUrl": "https://connecticuthistory.org/the-free-consent-of-the-people-thomas-hooker-and-the-fundamental-orders"
       }
     }
   ],
@@ -1534,9 +1534,9 @@ export default [
         "year": "1774",
         "title": "Virginia fasts for Boston",
         "theme": "Government",
-        "text": "On June 1, 1774, the Virginia House of Burgesses set apart a day of fasting, humiliation, and prayer. The Burgesses acted after Britain closed the port of Boston. Their call showed how colonial leaders treated prayer and repentance as duties of public life.",
-        "source": "Spiritual Foundations of America",
-        "sourceUrl": "https://bumpnrun94.github.io/Spiritual-Foundations-of-America/history.html"
+        "text": "On June 1, 1774, Virginians observed a day of fasting, humiliation, and prayer. The House of Burgesses had set the day apart on May 24 in response to Britain's plan to close Boston's port on June 1. Their call showed how colonial leaders treated prayer and repentance as duties of public life.",
+        "source": "Founders Online, National Archives",
+        "sourceUrl": "https://founders.archives.gov/documents/Jefferson/01-01-02-0082"
       }
     },
     {
@@ -1584,7 +1584,7 @@ export default [
         "year": "1944",
         "title": "Roosevelt's D-Day prayer",
         "theme": "Government",
-        "text": "On June 6, 1944, President Franklin D. Roosevelt led the nation in a radio prayer as Allied troops landed in Normandy. He asked God to strengthen the soldiers and to preserve the Republic, its religion, and its civilization. Millions of Americans joined the broadcast in prayer on D-Day.",
+        "text": "On June 6, 1944, President Franklin D. Roosevelt led the nation in a radio prayer as Allied troops landed in Normandy. He asked God to strengthen the soldiers and to preserve the Republic, its religion, and its civilization.",
         "source": "The American Presidency Project",
         "sourceUrl": "https://www.presidency.ucsb.edu/documents/prayer-d-day"
       }
@@ -1632,11 +1632,11 @@ export default [
     {
       "history": {
         "year": "1936",
-        "title": "Presbyterian Church of North America founded",
+        "title": "Presbyterian Church of America founded",
         "theme": "Religious Movements",
-        "text": "On June 11, 1936, the Presbyterian Church of North America was founded in Philadelphia. J. Gresham Machen and other ministers formed it after leaving the Presbyterian Church in the U.S.A. over theological liberalism. The new church later took the name Orthodox Presbyterian Church.",
-        "source": "Christian History Institute",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/6/11"
+        "text": "On June 11, 1936, the Presbyterian Church of America was founded in Philadelphia. J. Gresham Machen and other ministers formed it after leaving the Presbyterian Church in the U.S.A. over theological liberalism. In 1939 the new church took the name Orthodox Presbyterian Church.",
+        "source": "Orthodox Presbyterian Church, Historian of the OPC",
+        "sourceUrl": "https://opc.org/historian.html"
       }
     },
     {
@@ -1721,10 +1721,10 @@ export default [
     },
     {
       "history": {
-        "year": "1734",
-        "title": "Schwenkfelders sail for America",
+        "year": "1898",
+        "title": "Presbyterians plan mission work in the Philippines",
         "theme": "Religious Movements",
-        "text": "On June 20, 1734, a group of Schwenkfelders left Rotterdam for America to escape religious persecution in Europe. They settled mainly in Pennsylvania and brought a quiet Pietist faith and strong community life. Their migration added to America's pattern of religious refuge and pluralism.",
+        "text": "On June 20, 1898, the Presbyterian General Assembly opened dialogue with Baptists and Methodists about organizing Protestant mission work in the Philippines. The Spanish-American War had brought the islands under American control. The talks showed how American churches organized missions as the nation gained overseas territory.",
         "source": "Christian History Institute",
         "sourceUrl": "https://christianhistoryinstitute.org/today/6/20"
       }
@@ -1804,7 +1804,7 @@ export default [
         "year": "1787",
         "title": "Franklin calls for prayer",
         "theme": "Founding",
-        "text": "On June 28, 1787, Benjamin Franklin rose at the Constitutional Convention and asked the delegates to open each day with prayer. He said God governs the affairs of men and warned that a divided convention could fail without divine aid. The motion did not pass, yet the episode showed how strongly many founders tied government to prayer.",
+        "text": "On June 28, 1787, Benjamin Franklin rose at the Constitutional Convention and asked the delegates to open each day with prayer. He said God governs the affairs of men and warned that a divided convention could fail without divine aid. The convention adjourned without voting on the motion, but the episode showed that some founders saw prayer as important to the nation's work.",
         "source": "National Park Service",
         "sourceUrl": "https://www.nps.gov/articles/constitutionalconvention-june28.htm"
       }
@@ -1856,7 +1856,7 @@ export default [
         "year": "1776",
         "title": "John Adams calls for sacred commemoration",
         "theme": "Culture",
-        "text": "On July 3, 1776, John Adams wrote to Abigail Adams about the vote for independence two days earlier. He said the day should be remembered with solemn acts of devotion to God Almighty, with pomp, parade, and illuminations. His letter shows how many founders saw national liberty as a gift from Providence.",
+        "text": "On July 3, 1776, John Adams wrote to Abigail Adams about the vote for independence one day earlier. He said July 2 should be remembered with solemn acts of devotion to God Almighty, with pomp, parade, and illuminations. His letter shows how he saw national liberty as a gift from Providence.",
         "source": "Founders Online, National Archives",
         "sourceUrl": "https://founders.archives.gov/documents/Adams/04-02-02-0016"
       }
@@ -1907,8 +1907,8 @@ export default [
         "title": "Edwards preaches Sinners in the Hands of an Angry God",
         "theme": "Religious Movements",
         "text": "On July 8, 1741, Jonathan Edwards preached Sinners in the Hands of an Angry God in Enfield, Connecticut. The sermon called listeners to repent and trust God's mercy. It became a famous text of the Great Awakening, a revival that shaped American churches and culture.",
-        "source": "Christian History Institute",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/7/8"
+        "source": "Enfield Historical Society",
+        "sourceUrl": "https://enfieldhistoricalsociety.org/old-town-hall/jonathan-edwards-and-sinners-in-the-hands-of-an-angry-god"
       }
     },
     {
@@ -1956,7 +1956,7 @@ export default [
         "year": "1787",
         "title": "Northwest Ordinance adopted",
         "theme": "Law",
-        "text": "On July 13, 1787, the Continental Congress adopted the Northwest Ordinance for the territory north of the Ohio River. Article 3 linked religion, morality, and knowledge to good government and required schools. The law also promised liberty of worship and barred slavery in the territory.",
+        "text": "On July 13, 1787, the Continental Congress adopted the Northwest Ordinance for the territory north of the Ohio River. Article 3 linked religion, morality, and knowledge to good government and encouraged schools. The law also promised liberty of worship and barred slavery in the territory.",
         "source": "Avalon Project, Yale Law School",
         "sourceUrl": "https://avalon.law.yale.edu/18th_century/nworder.asp"
       }
@@ -2006,7 +2006,7 @@ export default [
         "year": "1827",
         "title": "New Lebanon Conference on revival",
         "theme": "Religious Movements",
-        "text": "On July 18, 1827, Lyman Beecher, Charles Finney, and other Presbyterian leaders met at New Lebanon, New York, to discuss revival methods. The meeting lasted a week and revealed growing divisions over Finney's new measures. It shows how revivalism reshaped American church life in the early republic.",
+        "text": "On July 18, 1827, Lyman Beecher, Charles Finney, and other Presbyterian leaders met at New Lebanon, New York, to discuss revival methods. The meeting ran through July 25 and produced no agreement. It shows how revivalism reshaped American church life in the early republic.",
         "source": "Christian History Institute",
         "sourceUrl": "https://christianhistoryinstitute.org/today/7/18"
       }
@@ -2016,7 +2016,7 @@ export default [
         "year": "1848",
         "title": "Seneca Falls Convention opens in Wesleyan Chapel",
         "theme": "Culture",
-        "text": "On July 19, 1848, the first formal American women's rights convention met in the Wesleyan Methodist Chapel at Seneca Falls, New York. The Declaration of Sentiments addressed the social, civil, and religious condition of women. Many participants drew their arguments for equality from Christian faith and Scripture.",
+        "text": "On July 19, 1848, the first formal American women's rights convention met in the Wesleyan Methodist Chapel at Seneca Falls, New York. The Declaration of Sentiments addressed the social, civil, and religious condition of women. The gathering helped launch the organized women's rights movement in the United States.",
         "source": "National Park Service",
         "sourceUrl": "https://www.nps.gov/wori/learn/historyculture/the-first-womens-rights-convention.htm"
       }
@@ -2024,9 +2024,9 @@ export default [
     {
       "history": {
         "year": "1775",
-        "title": "First national fast day proclaimed",
+        "title": "First national fast day observed",
         "theme": "Government",
-        "text": "On July 20, 1775, the Continental Congress called on the colonies to keep a day of public humiliation and prayer. The delegates asked the people to confess their sins and seek God's protection as war began. This was the first fast day recommended for all the colonies.",
+        "text": "On July 20, 1775, the colonies observed the first national fast day, which the Continental Congress had recommended on June 12. The delegates asked the people to confess their sins and seek God's protection as war began. The day showed how Congress publicly called for prayer in a time of national danger.",
         "source": "Spiritual Foundations of America",
         "sourceUrl": "https://bumpnrun94.github.io/Spiritual-Foundations-of-America/timeline.html"
       }
@@ -2073,12 +2073,12 @@ export default [
     },
     {
       "history": {
-        "year": "1755",
-        "title": "Samuel Davies calls Virginia Christians to duty",
-        "theme": "Education",
-        "text": "On July 25, 1755, Presbyterian minister Samuel Davies preached in Hanover, Virginia, during the French and Indian War. He told his people to defend their families and country and to act as courageous Christians. Davies helped revive religion in Virginia and later served as president of the College of New Jersey.",
-        "source": "This Day in Presbyterian History",
-        "sourceUrl": "https://thisday.pcahistory.org/2019/07/july-25-rev-samuel-davies-2"
+        "year": "1918",
+        "title": "Walter Rauschenbusch dies",
+        "theme": "Religious Movements",
+        "text": "On July 25, 1918, Walter Rauschenbusch died in Rochester, New York. The Baptist minister and theologian served as pastor in New York's Hell's Kitchen and taught at Rochester Theological Seminary. He led the Social Gospel movement and wrote Christianity and the Social Crisis. His work urged Christians to apply their faith to social and economic injustice.",
+        "source": "Christian History Institute",
+        "sourceUrl": "https://christianhistoryinstitute.org/today/7/25"
       }
     },
     {
@@ -2126,7 +2126,7 @@ export default [
         "year": "1718",
         "title": "William Penn dies in England",
         "theme": "Law",
-        "text": "On July 30, 1718, William Penn died in England. The Quaker founder of Pennsylvania built a colony with broad religious liberty and fair dealings with Native Americans. His Frame of Government declared that the glory of God and the good of mankind were the ends of government.",
+        "text": "On July 30, 1718, William Penn died in England. The Quaker founder of Pennsylvania built a colony with broad religious liberty and generally peaceful relations with Native Americans. His Frame of Government declared that the glory of God and the good of mankind were the ends of government.",
         "source": "Christian History Institute",
         "sourceUrl": "https://christianhistoryinstitute.org/today/7/30"
       }
@@ -2136,7 +2136,7 @@ export default [
         "year": "1847",
         "title": "Methodist abolitionist Orange Scott dies",
         "theme": "Religious Movements",
-        "text": "On July 31, 1847, Orange Scott died. He was a Methodist preacher and abolitionist who helped found the Wesleyan Methodist Connection after the Methodist Episcopal Church failed to oppose slavery. His work linked Christian revivals to the fight for human freedom.",
+        "text": "On July 31, 1847, Orange Scott died. He was a Methodist preacher and abolitionist who helped found the Wesleyan Methodist Connection after the Methodist Episcopal Church compromised on slavery and other issues. His work linked Christian revivals to the fight for human freedom.",
         "source": "Christian History Institute",
         "sourceUrl": "https://christianhistoryinstitute.org/today/7/31"
       }
@@ -2238,9 +2238,9 @@ export default [
         "year": "1760",
         "title": "Philip Embury arrives in New York",
         "theme": "Religious Movements",
-        "text": "On August 10, 1760, Philip Embury arrived in New York. He was an early Methodist preacher from Ireland. He soon began preaching in his home and formed the first Methodist society in New York. His work planted a movement that grew into a major American denomination.",
-        "source": "Christianity Today",
-        "sourceUrl": "https://www.christianitytoday.com/1980/08/august-10"
+        "text": "On August 10, 1760, Philip Embury arrived in New York. He was an Irish Methodist local preacher. In 1766 he began preaching in his home, and the small group became the first Methodist society in New York City. His work planted a movement that grew into a major American denomination.",
+        "source": "John Street United Methodist Church, Museum",
+        "sourceUrl": "https://www.johnstreetchurch.org/museum/philipembury.html"
       }
     },
     {
@@ -2268,9 +2268,9 @@ export default [
         "year": "1587",
         "title": "Manteo baptized as a Protestant",
         "theme": "Religious Movements",
-        "text": "On August 13, 1587, Manteo became the first Native American baptized as a Protestant in an English colony. Members of Sir Walter Raleigh's Roanoke expedition baptized him and gave him the name Jack Straw. The event marks an early meeting of English Christianity and Native peoples.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/8/13"
+        "text": "On August 13, 1587, Manteo was baptized by English colonists at Roanoke. He was a Croatoan man who served as translator and guide for the English and was officially named Lord of Dasamongueponke. The event marks an early meeting of English Christianity and Native peoples.",
+        "source": "National Park Service, Fort Raleigh National Historic Site",
+        "sourceUrl": "https://www.nps.gov/people/manteo.htm"
       }
     },
     {
@@ -2345,12 +2345,12 @@ export default [
     },
     {
       "history": {
-        "year": "1843",
-        "title": "Henry Highland Garnet addresses enslaved Americans",
-        "theme": "Culture",
-        "text": "On August 21, 1843, Presbyterian minister Henry Highland Garnet spoke at the National Negro Convention in Buffalo, New York. He called on enslaved people to resist slavery and appealed to Christian duty and human dignity. His address became a landmark in American abolitionist and Black church history.",
-        "source": "Christian History Institute",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/8/21"
+        "year": "1831",
+        "title": "Nat Turner's revolt begins in Virginia",
+        "theme": "Religious Movements",
+        "text": "On the night of August 21, 1831, Nat Turner led a slave revolt in Southampton County, Virginia. Turner was an enslaved preacher and self-styled prophet. Turner and his allies killed fifty-five white men, women, and children. White people then killed roughly three dozen Black people without trials, and Virginia passed new restrictions on Black religion and free Black people.",
+        "source": "Encyclopedia Virginia, Nat Turner's Revolt (1831)",
+        "sourceUrl": "https://encyclopediavirginia.org/entries/turners-revolt-nat-1831"
       }
     },
     {
@@ -2488,11 +2488,11 @@ export default [
     {
       "history": {
         "year": "1646",
-        "title": "First Lutheran church in America dedicated",
+        "title": "First Lutheran church building dedicated",
         "theme": "Religious Movements",
-        "text": "On September 4, 1646, Johann Companius dedicated the first Lutheran church in America. It stood at the Swedish settlement of Christina on Tinicum Island, near present-day Wilmington, Delaware. The church served Swedish and Finnish settlers. Its founding shows that many Christian traditions took root in colonial America.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/9/4"
+        "text": "On September 4, 1646, Johann Companius dedicated the first Lutheran church building in America. It stood on Tinicum Island in the New Sweden colony, in present-day Pennsylvania. The church served Swedish and Finnish settlers. Its founding shows that many Christian traditions took root in colonial America.",
+        "source": "Christianity.com, John Campanius Achieved Firsts in America",
+        "sourceUrl": "https://www.christianity.com/church/church-history/timeline/1601-1700/john-campanius-achieved-firsts-in-america-11630105.html"
       }
     },
     {
@@ -2528,9 +2528,9 @@ export default [
     {
       "history": {
         "year": "1565",
-        "title": "St. Augustine founded with first Catholic parish",
+        "title": "St. Augustine founded with first permanent parish",
         "theme": "Founding",
-        "text": "On September 8, 1565, Don Pedro Menendez de Aviles landed in Florida and founded St. Augustine. Father Francisco Lopez de Mendoza Grajales celebrated the first Mass of Thanksgiving on the shore. The settlement became the first permanent European city in the present United States and the first Catholic parish in America.",
+        "text": "On September 8, 1565, Don Pedro Menendez de Aviles landed in Florida and founded St. Augustine. Father Francisco Lopez de Mendoza Grajales celebrated the first Mass of Thanksgiving on the shore. The settlement became the first permanent European city in the present-day United States, and its parish was the first parish of a permanent European settlement in America.",
         "source": "Diocese of St. Augustine",
         "sourceUrl": "https://dosafl.com/2021/08/06/founders-day-celebrates-americas-first-parish-and-city/"
       }
@@ -2570,7 +2570,7 @@ export default [
         "year": "1782",
         "title": "Congress endorses first American English Bible",
         "theme": "Founding",
-        "text": "On September 12, 1782, the Continental Congress endorsed Robert Aitken's edition of the Bible, the first English Bible printed in North America. Congress recommended it to the people as an aid to religion and public virtue. Aitken had asked Congress for support because war cut off British supplies.",
+        "text": "On September 12, 1782, the Continental Congress endorsed Robert Aitken's edition of the Bible, the first English Bible printed in North America. Congress said the edition served the interest of religion and recommended it to the people of the United States. Aitken had asked Congress for support because war cut off British supplies.",
         "source": "Library of Congress, Religion and the Founding of the American Republic",
         "sourceUrl": "https://www.loc.gov/exhibits/religion/rel04.html"
       }
@@ -2590,7 +2590,7 @@ export default [
         "year": "1814",
         "title": "Francis Scott Key writes Star-Spangled Banner",
         "theme": "Culture",
-        "text": "On September 14, 1814, Francis Scott Key saw that the American flag still flew over Fort McHenry after a night of British bombardment. He wrote the poem that became The Star-Spangled Banner. Key was an Episcopal layman and a founder of the American Sunday School Union. The song credits the Power that preserved the nation.",
+        "text": "On September 14, 1814, Francis Scott Key saw that the American flag still flew over Fort McHenry after a night of British bombardment. He wrote the poem that became The Star-Spangled Banner. Key was a devout Episcopalian and took an active role in several Episcopal churches. The song credits the Power that preserved the nation.",
         "source": "National Park Service, Fort McHenry",
         "sourceUrl": "https://www.nps.gov/fomc/learn/historyculture/francis-scott-key.htm"
       }
@@ -2690,9 +2690,9 @@ export default [
         "year": "1794",
         "title": "Orthodox monks arrive at Kodiak, Alaska",
         "theme": "Religious Movements",
-        "text": "On September 24, 1794, Russian Orthodox monks arrived at Kodiak Island, Alaska. They began a mission among the Alutiiq people and taught the Christian faith. The mission later centered at New Valaam. It became the seed of Orthodox Christianity in North America.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/9/24"
+        "text": "On September 24, 1794, Russian Orthodox monks arrived at Kodiak Island, Alaska, and began a mission among the Native people there. One monk, St. Herman, later withdrew to Spruce Island and named his hermitage New Valaam. The mission became the seed of Orthodox Christianity in North America.",
+        "source": "Orthodox Church in America, Orthodox Christians in North America",
+        "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-1"
       }
     },
     {
@@ -2700,7 +2700,7 @@ export default [
         "year": "1789",
         "title": "Congress sends Bill of Rights to the states",
         "theme": "Law",
-        "text": "On September 25, 1789, the first Congress approved twelve amendments to the Constitution and sent them to the states. Ten were ratified in 1791 as the Bill of Rights. The First Amendment protected religious freedom by barring Congress from establishing a church or prohibiting its free exercise.",
+        "text": "On September 25, 1789, the first Congress approved twelve amendments to the Constitution and sent them to the states. Ten were ratified in 1791 as the Bill of Rights. The First Amendment protected religious freedom by barring Congress from making any law respecting an establishment of religion or prohibiting its free exercise.",
         "source": "National Archives, Milestone Documents",
         "sourceUrl": "https://www.archives.gov/milestone-documents/bill-of-rights"
       }
@@ -2728,11 +2728,11 @@ export default [
     {
       "history": {
         "year": "1833",
-        "title": "Lemuel Haynes dies in Vermont",
+        "title": "Lemuel Haynes dies in New York",
         "theme": "Culture",
-        "text": "On September 28, 1833, Lemuel Haynes died in Vermont. Born to an African father and a white mother, he became the first African-American ordained in the Congregational ministry and pastored a white church in Vermont. He preached against slavery from Scripture and wrote on biblical justice.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/9/28"
+        "text": "On September 28, 1833, Lemuel Haynes died in South Granville, New York. Born to an African father and a white mother, he became the first ordained African American minister and pastored a predominantly white church in Vermont. He preached against slavery from Scripture and wrote against oppression.",
+        "source": "BlackPast, Lemuel Haynes (1753-1833)",
+        "sourceUrl": "https://blackpast.org/african-american-history/haynes-lemuel-1753-1833"
       }
     },
     {
@@ -2772,7 +2772,7 @@ export default [
         "year": "1781",
         "title": "Benjamin Randall founds Freewill Baptist church",
         "theme": "Religious Movements",
-        "text": "On October 2, 1781, Benjamin Randall organized a Freewill Baptist church in Woolwich, Maine, and baptized five believers. A former Continental soldier, he preached salvation open to all who repent and believe. The movement grew into the Freewill Baptist denomination in New England.",
+        "text": "On October 2, 1781, Benjamin Randall organized a Freewill Baptist church in Woolwich, Maine, and baptized five believers. A former New Hampshire militia soldier, he preached salvation open to all who repent and believe. The movement grew into the Freewill Baptist denomination in New England.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/10/2"
       }
@@ -2972,7 +2972,7 @@ export default [
         "year": "1746",
         "title": "College of New Jersey receives its charter",
         "theme": "Education",
-        "text": "On October 22, 1746, Acting Governor John Hamilton granted a charter for the College of New Jersey. The school was founded to train Presbyterian ministers and other learned leaders. It opened in 1747 and later moved to Princeton. The college showed the Christian roots of American higher education.",
+        "text": "On October 22, 1746, Acting Governor John Hamilton granted a charter for the College of New Jersey. The school was founded to educate ministers of the Gospel and other learned leaders. It opened in 1747 and later moved to Princeton. The college showed the Christian roots of American higher education.",
         "source": "Princeton University Archives",
         "sourceUrl": "https://princetoniana.princeton.edu/history/early-years"
       }
@@ -2992,9 +2992,9 @@ export default [
         "year": "1826",
         "title": "Ann Hasseltine Judson dies in Burma",
         "theme": "Religious Movements",
-        "text": "On October 24, 1826, Ann Hasseltine Judson died in Burma at age thirty-seven. She and her husband Adoniram had sailed from America as pioneer Baptist missionaries in 1812. Ann learned Burmese, wrote religious tracts, and ministered amid war and persecution. Her sacrifice inspired many American women to support missions.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/10/24"
+        "text": "On October 24, 1826, Ann Hasseltine Judson died at Amherst, Burma. She and her husband Adoniram sailed for India as missionaries in 1812 and became Baptists after they reached India. In Burma, she ministered amid war and persecution and worked to save her husband from prison. Her sacrifice inspired many American women to support missions.",
+        "source": "Southern Baptist Historical Library & Archives, Ann Hasseltine Judson",
+        "sourceUrl": "https://sbhla.org/biographies/ann-hasseltine-judson"
       }
     },
     {
@@ -3144,7 +3144,7 @@ export default [
         "year": "1837",
         "title": "Mount Holyoke Seminary opens",
         "theme": "Education",
-        "text": "On November 8, 1837, Mary Lyon opened Mount Holyoke Seminary in South Hadley, Massachusetts. It was the first American institution of higher education established for women. The school joined serious academic study with Christian purpose and daily religious instruction. It became a model for women's higher education and later became Mount Holyoke College.",
+        "text": "On November 8, 1837, Mary Lyon opened Mount Holyoke Seminary in South Hadley, Massachusetts. It was one of the first American institutions of higher education established for women. The school joined serious academic study with Christian purpose and daily religious instruction. It became a model for women's higher education and later became Mount Holyoke College.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/11/8"
       }
@@ -3284,9 +3284,9 @@ export default [
         "year": "1633",
         "title": "Ark and Dove sail for Maryland",
         "theme": "Founding",
-        "text": "On November 22, 1633, the Ark and the Dove sailed from the Isle of Man toward Maryland. Cecil Calvert, Lord Baltimore, outfitted the ships to found a colony where English Catholics could worship freely. Maryland later adopted a Toleration Act for Christians. The colony became an early test of religious liberty in English America.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/11/22"
+        "text": "On November 22, 1633, the Ark and the Dove sailed from Cowes on the Isle of Wight toward Maryland. Cecil Calvert, Lord Baltimore, outfitted the ships to found a colony where English Catholics could worship freely. Maryland later adopted a Toleration Act that protected Trinitarian Christians. The colony became an early test of religious liberty in English America.",
+        "source": "Maryland State Archives, The Landing of the Maryland Colonists from the Ark and the Dove",
+        "sourceUrl": "https://msa.maryland.gov/msa/mdstatehouse/html/shcaucusrm_ark_dove.html"
       }
     },
     {
@@ -3456,9 +3456,9 @@ export default [
         "year": "1621",
         "title": "Robert Cushman preaches at Plymouth",
         "theme": "Religious Movements",
-        "text": "On December 9, 1621 (Old Style), Deacon Robert Cushman preached at Plymouth. His sermon was the first recorded in New England and the first printed in America. Cushman had helped organize the Mayflower voyage and negotiate with the colony's investors. His preaching showed how the Pilgrims gave religious instruction a central place in public life.",
-        "source": "Christian History Institute, Today in Christian History",
-        "sourceUrl": "https://christianhistoryinstitute.org/today/12/9"
+        "text": "On December 9, 1621 (Old Style), Deacon Robert Cushman preached at Plymouth. It was one of the earliest sermons recorded in New England, and it was later printed in London. Cushman had helped organize the Mayflower voyage and negotiate with the colony's investors. His preaching showed how the Pilgrims gave religious instruction a central place in public life.",
+        "source": "Colonial Society of Massachusetts, Anno Domini 1621",
+        "sourceUrl": "https://www.colonialsociety.org/publications/3705/anno-1621"
       }
     },
     {
@@ -3516,7 +3516,7 @@ export default [
         "year": "1791",
         "title": "Bill of Rights ratified",
         "theme": "Law",
-        "text": "On December 15, 1791, Virginia ratified the Bill of Rights, completing its adoption. The First Amendment barred Congress from establishing a national church or prohibiting the free exercise of religion. The amendment became a cornerstone of American religious liberty. It protected the rights of conscience for all citizens.",
+        "text": "On December 15, 1791, Virginia ratified the Bill of Rights, completing its adoption. The First Amendment barred Congress from making any law respecting an establishment of religion or prohibiting its free exercise. The amendment became a cornerstone of American religious liberty. It limited the national government and left the states to set their own religious policies.",
         "source": "National Archives, Bill of Rights",
         "sourceUrl": "https://www.archives.gov/founding-docs/bill-of-rights"
       }
@@ -3566,7 +3566,7 @@ export default [
         "year": "1803",
         "title": "Samuel Hopkins dies",
         "theme": "Education",
-        "text": "On December 20, 1803, Samuel Hopkins died in Newport, Rhode Island. The Congregational minister was a leading Calvinist theologian and a student of Jonathan Edwards. He also freed his slaves and denounced slavery as a sin. His writings joined Christian doctrine with moral reform and helped shape American abolitionism.",
+        "text": "On December 20, 1803, Samuel Hopkins died in Newport, Rhode Island. The Congregational minister was a leading Calvinist theologian and a student of Jonathan Edwards. He became an early opponent of slavery, denounced it as a sin, and helped raise money to free enslaved people. His writings joined Christian doctrine with moral reform and helped shape American abolitionism.",
         "source": "Christian History Institute, Today in Christian History",
         "sourceUrl": "https://christianhistoryinstitute.org/today/12/20"
       }
@@ -3613,12 +3613,12 @@ export default [
     },
     {
       "history": {
-        "year": "1659",
-        "title": "Massachusetts bans Christmas observance",
+        "year": "1621",
+        "title": "Pilgrims forsake Christmas games",
         "theme": "Culture",
-        "text": "On December 25, 1659, the General Court of Massachusetts Bay passed a law against observing Christmas. Puritan leaders saw the day as unbiblical and tied it to excess. Anyone who feasted or skipped work could be fined five shillings. The law was repealed in 1681. It showed how colonial faith shaped law and culture.",
-        "source": "Mass Moments, Massachusetts Foundation for the Humanities",
-        "sourceUrl": "https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html"
+        "text": "On December 25, 1621, Plymouth Governor William Bradford called the settlers out to work as usual. Most new arrivals said it went against their consciences to work on Christmas, so Bradford let them stay home. At noon he found them playing games in the street. He took away some of their equipment and said they could keep Christmas privately at home but could not play games or revel in public. The episode showed how Pilgrim faith shaped their view of holy days and public conduct.",
+        "source": "Pilgrim Hall Museum, Christmas",
+        "sourceUrl": "https://www.pilgrimhall.org/christmas"
       }
     },
     {
