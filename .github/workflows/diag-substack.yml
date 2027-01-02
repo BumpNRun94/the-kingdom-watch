@@ -7,17 +7,16 @@ jobs:
   diag:
     runs-on: ubuntu-latest
     steps:
-      - name: Test Substack endpoints
+      - name: Test Substack proxy endpoints
         run: |
           : > /tmp/results.txt
           for site in georgegrant gregreese raymondibrahim truckdrivertheologian lennoxkalifungwa biblicalman; do
-            for mode in watch chrome; do
-              if [ "$mode" = watch ]; then ua="TheKingdomWatch/1.0 (personal daily digest)"; else ua="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"; fi
-              code=$(curl -sS -L --max-time 20 -A "$ua" -H "Accept: application/rss+xml,application/xml,text/xml,*/*" -o /tmp/body -w "%{http_code}" "https://$site.substack.com/feed" || echo ERR)
-              echo "$site feed $mode $code $(wc -c < /tmp/body 2>/dev/null || echo 0)" >> /tmp/results.txt
-            done
-            code=$(curl -sS -L --max-time 20 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" -H "Accept: application/json" -o /tmp/body -w "%{http_code}" "https://$site.substack.com/api/v1/archive?sort=new&limit=1" || echo ERR)
-            echo "$site archive chrome $code $(wc -c < /tmp/body 2>/dev/null || echo 0)" >> /tmp/results.txt
+            code=$(curl -sS -L --max-time 30 -o /tmp/body1 -w "%{http_code}" "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2F$site.substack.com%2Ffeed" || echo ERR)
+            echo "rss2json $site $code $(wc -c < /tmp/body1 2>/dev/null || echo 0) $(head -c 40 /tmp/body1 2>/dev/null | tr '\n' ' ')" >> /tmp/results.txt
+            code=$(curl -sS -L --max-time 30 -o /tmp/body2 -w "%{http_code}" "https://r.jina.ai/https://$site.substack.com/feed" || echo ERR)
+            echo "jina $site $code $(wc -c < /tmp/body2 2>/dev/null || echo 0) $(head -c 40 /tmp/body2 2>/dev/null | tr '\n' ' ')" >> /tmp/results.txt
           done
+          code=$(curl -sS -L --max-time 30 -o /tmp/body3 -w "%{http_code}" "https://lennoxkalifungwa.com/feed/" || echo ERR)
+          echo "lennox custom $code $(wc -c < /tmp/body3 2>/dev/null || echo 0) $(head -c 40 /tmp/body3 2>/dev/null | tr '\n' ' ')" >> /tmp/results.txt
           cat /tmp/results.txt
-          curl -sS -X PUT --data-binary @/tmp/results.txt "https://filebin.net/diag-substack-1798873001/results.txt" -o /dev/null -w "upload %{http_code}\n"
+          curl -sS -X PUT --data-binary @/tmp/results.txt "https://filebin.net/diag-substack-1798873002/results.txt" -o /dev/null -w "upload %{http_code}\n"
