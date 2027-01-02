@@ -327,6 +327,306 @@ export default [
     "year": 1771
   },
   {
+    "text": "It were better that ten suspected witches should escape, than that one innocent person should be condemned; that is an old saying, and true.",
+    "attribution": "Increase Mather",
+    "detail": "Puritan minister and president of Harvard College",
+    "source": "Cases of Conscience Concerning Evil Spirits",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/28513/pg28513.txt",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1693
+  },
+  {
+    "text": "Eternity on one small point dependeth; the man is lost that this short life misspendeth.",
+    "attribution": "Michael Wigglesworth",
+    "detail": "Puritan minister and poet",
+    "source": "The Day of Doom",
+    "sourceUrl": "https://www.gutenberg.org/files/58716/58716-h/58716-h.htm",
+    "group": "cl",
+    "pillar": "morality",
+    "year": 1662
+  },
+  {
+    "text": "The things of Christ should be as Joseph's sheaf, to which all other should bow.",
+    "attribution": "John Davenport",
+    "detail": "Puritan minister and founder of New Haven",
+    "source": "A Sermon Preached at the Election of the Governor, Boston, 1669",
+    "sourceUrl": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1052&context=etas",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1669
+  },
+  {
+    "text": "The Bible, and the Catechism drawn out of the Bible, are general helps to all parts and places about us, and are the ground-work of community amongst all our Indian churches and Christians.",
+    "attribution": "John Eliot",
+    "detail": "Puritan minister and missionary to Native Americans",
+    "source": "A Brief Narrative of the Progress of the Gospel amongst the Indians in New-England",
+    "sourceUrl": "https://biblicalelearning.org/wp-content/uploads/2021/09/John_Eliot_BriefNarrativeofthegospelindians_Michigan.htm",
+    "group": "cl",
+    "pillar": "education",
+    "year": 1670
+  },
+  {
+    "text": "I was both a schoolmaster, and minister to the Indians.",
+    "attribution": "Samson Occom",
+    "detail": "Mohegan Presbyterian minister and missionary",
+    "source": "A Short Narrative of My Life",
+    "sourceUrl": "https://collections.dartmouth.edu/archive/text/occom/normalized/768517-normalized.html",
+    "group": "cl",
+    "pillar": "education",
+    "year": 1768
+  },
+  {
+    "text": "As a faithful ministry is a great ornament, blessing, and comfort to the church of God, even the feet of such messengers are beautiful; so, on the contrary, an ungodly ministry is a great curse and judgment.",
+    "attribution": "Gilbert Tennent",
+    "detail": "Presbyterian minister and Great Awakening leader",
+    "source": "The Danger of an Unconverted Ministry",
+    "sourceUrl": "https://quod.lib.umich.edu/cgi/t/text/text-idx?cc=evans%3Bidno%3DN04113.0001.001%3Bnode%3DN04113.0001.001%3A2%3Brgn%3Ddiv1%3Bview%3Dtext",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1740
+  },
+  {
+    "text": "True religion consists in a conformity to the law of God, and in a compliance with the gospel of Christ.",
+    "attribution": "Joseph Bellamy",
+    "detail": "Congregationalist minister and New Divinity theologian",
+    "source": "True Religion Delineated",
+    "sourceUrl": "https://archive.org/details/truereligiondel00bellgoog",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1750
+  },
+  {
+    "text": "If the Bible be a revelation from heaven, it contains a system of consistent important doctrines; which are so connected, and implied in each other, that one cannot be so well understood, if detached from all the rest, and considered by itself; and some must be first known, before others can be seen in a proper and true light.",
+    "attribution": "Samuel Hopkins",
+    "detail": "Congregationalist minister and theologian",
+    "source": "The System of Doctrines, Vol. I",
+    "sourceUrl": "https://archive.org/details/systemofdoctrine181101hopk",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1793
+  },
+  {
+    "text": "The churches' extremity is God's opportunity.",
+    "attribution": "Aaron Burr Sr.",
+    "detail": "Presbyterian minister and president of the College of New Jersey",
+    "source": "The Watchman's Answer to the Question, What of the Night?",
+    "sourceUrl": "https://quod.lib.umich.edu/e/evans/N06196.0001.001/1:2?rgn=div1;view=text",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1756
+  },
+  {
+    "text": "Prayer is the first thing, the second thing, and the third thing necessary for a minister, especially in seasons of revival.",
+    "attribution": "Edward Payson",
+    "detail": "Congregationalist minister in Portland, Maine",
+    "source": "Memoir, Select Thoughts and Sermons of the Late Rev. Edward Payson, Vol. I",
+    "sourceUrl": "https://archive.org/details/memoirselectthou01cumm",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1851
+  },
+  {
+    "text": "No degree of exactness in externals can determine the state of the heart.",
+    "attribution": "Asahel Nettleton",
+    "detail": "Congregationalist evangelist and revival preacher",
+    "source": "Remains of the Late Rev. Asahel Nettleton, D.D.",
+    "sourceUrl": "https://archive.org/details/remainsoflaterev00nett",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1845
+  },
+  {
+    "text": "The very best cure, therefore, for infidelity, would be, the serious perusal of the Holy Scriptures.",
+    "attribution": "Archibald Alexander",
+    "detail": "Presbyterian theologian and first professor at Princeton Theological Seminary",
+    "source": "Evidences of the Christian Religion",
+    "sourceUrl": "https://ccel.org/ccel/alexander_a/evidences/evidences.ii.xi.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1832
+  },
+  {
+    "text": "All experience proves that without decided, ardent piety, no one is qualified, either to his own comfort, or to the probable advantage of others, to minister in holy things.",
+    "attribution": "Samuel Miller",
+    "detail": "Presbyterian minister and Princeton theologian",
+    "source": "The Importance of a Thorough and Adequate Course of Preparatory Study for the Holy Ministry",
+    "sourceUrl": "https://archive.org/details/importanceofthor02mill",
+    "group": "cl",
+    "pillar": "education",
+    "year": 1832
+  },
+  {
+    "text": "Christ is undoubtedly the Author and Finisher of our faith and the beginning and ending of human salvation. The entire scheme of salvation begins and ends in his person and work.",
+    "attribution": "A. A. Hodge",
+    "detail": "Presbyterian theologian and Princeton professor",
+    "source": "Popular Lectures on Theological Themes",
+    "sourceUrl": "https://archive.org/details/popularlectureso00hodg",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1887
+  },
+  {
+    "text": "The chief obstacle to the spread of the Christian religion is the practical unbelief of speculative believers.",
+    "attribution": "W. G. T. Shedd",
+    "detail": "Presbyterian theologian and professor at Union Theological Seminary",
+    "source": "Sermons to the Natural Man",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/13204/pg13204-images.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1871
+  },
+  {
+    "text": "Nothing is so important as religion, and no temper of mind is more lovely than a disposition to ask the way to heaven.",
+    "attribution": "Albert Barnes",
+    "detail": "Presbyterian minister and Bible commentator",
+    "source": "Notes on the New Testament, Explanatory and Practical",
+    "sourceUrl": "https://ccel.org/ccel/barnes/ntnotes.vii.iii.ii.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1832
+  },
+  {
+    "text": "All knowledge which is unfelt and inoperative puffs up the mind and hardens the heart.",
+    "attribution": "William S. Plumer",
+    "detail": "Presbyterian minister and theologian",
+    "source": "Vital Godliness: A Treatise on Experimental and Practical Piety",
+    "sourceUrl": "https://archive.org/details/vitalgodlinessa00plumgoog",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1864
+  },
+  {
+    "text": "God shapes the world by prayer. Prayers are deathless.",
+    "attribution": "E. M. Bounds",
+    "detail": "Methodist minister and author on prayer",
+    "source": "Purpose in Prayer",
+    "sourceUrl": "https://ccel.org/ccel/bounds/purpose/purpose.I_1.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1920
+  },
+  {
+    "text": "Those who have left the deepest impression on this sin-cursed earth have been men and women of prayer.",
+    "attribution": "Dwight L. Moody",
+    "detail": "American evangelist and revival preacher",
+    "source": "Prevailing Prayer: What Hinders It?",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/61883/pg61883-images.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1884
+  },
+  {
+    "text": "If man is man and God is God, to live without prayer is not merely an awful thing: it is an infinitely foolish thing.",
+    "attribution": "Phillips Brooks",
+    "detail": "Episcopal bishop and preacher",
+    "source": "Addresses by the Right Reverend Phillips Brooks",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/14497/pg14497-images.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1895
+  },
+  {
+    "text": "The possession of the Spirit commits us irrevocably to separation from sin.",
+    "attribution": "A. J. Gordon",
+    "detail": "Baptist minister and founder of Gordon College",
+    "source": "The Ministry of the Spirit",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/25395/pg25395.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1894
+  },
+  {
+    "text": "According to Christian belief, Jesus is our Savior, not by virtue of what He said, not even by virtue of what He was, but by what He did. He is our Savior, not because He has inspired us to live the same kind of life that He lived, but because He took upon Himself the dreadful guilt of our sins and bore it instead of us on the cross.",
+    "attribution": "J. Gresham Machen",
+    "detail": "Presbyterian theologian and founder of Westminster Theological Seminary",
+    "source": "Christianity and Liberalism",
+    "sourceUrl": "https://ccel.org/ccel/machen/liberalism/chr_and_lib_6.html",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1923
+  },
+  {
+    "text": "It belongs to the truth of our Lord's humanity, that he was subject to all sinless human emotions.",
+    "attribution": "B. B. Warfield",
+    "detail": "Presbyterian theologian and Princeton professor",
+    "source": "On the Emotional Life of Our Lord",
+    "sourceUrl": "https://archive.org/details/biblicaltheologi00prin/page/35/mode/1up",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1912
+  },
+  {
+    "text": "That which claims to be Reformatory, yet is not Conservative, is Sectarian; that which claims to be Conservative, and is not Reformatory, is Stagnation and Corruption.",
+    "attribution": "Charles Porterfield Krauth",
+    "detail": "Lutheran theologian and seminary professor",
+    "source": "The Conservative Reformation and Its Theology",
+    "sourceUrl": "https://archive.org/details/conservativeref03kraugoog",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1871
+  },
+  {
+    "text": "Herein consists the renovating influence of Christianity: that, to destroy the bitter fruit of this deadly tree, it does not prune the branches, but corrects it at the root; that, to recover men from a state of sin, it first destroys that enmity against God, which is its origin and its support.",
+    "attribution": "William White",
+    "detail": "Episcopal bishop and first Presiding Bishop of the Episcopal Church",
+    "source": "A Sermon on the Character, the Commission, and the Message of the Gospel Ministry",
+    "sourceUrl": "https://archive.org/details/sermononcharacte00whit",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1808
+  },
+  {
+    "text": "Are you renewed in the spirit of your minds? Have you received a new heart and a new spirit?",
+    "attribution": "Theodorus Jacobus Frelinghuysen",
+    "detail": "Dutch Reformed minister in colonial New Jersey",
+    "source": "Sermons, Translated from the Dutch",
+    "sourceUrl": "https://archive.org/details/sermonstranslate00frel",
+    "group": "cl",
+    "pillar": "faith",
+    "year": 1856
+  },
+  {
+    "text": "May the time speedily commence, when Ethiopia shall stretch forth her hands; when the sun of liberty shall beam resplendent on the whole African race; and its genial influences, promote the luxuriant growth of knowledge and virtue.",
+    "attribution": "Peter Williams Jr.",
+    "detail": "Episcopal priest and abolitionist",
+    "source": "An Oration on the Abolition of the Slave Trade",
+    "sourceUrl": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1015&context=etas",
+    "group": "cl",
+    "pillar": "law",
+    "year": 1808
+  },
+  {
+    "text": "I have set thee apart to educate thyself in order that thou mayest be an educator to thy people.",
+    "attribution": "Daniel Alexander Payne",
+    "detail": "African Methodist Episcopal bishop and educator",
+    "source": "Recollections of Seventy Years",
+    "sourceUrl": "https://docsouth.unc.edu/church/payne70/payne.html",
+    "group": "cl",
+    "pillar": "education",
+    "year": 1888
+  },
+  {
+    "text": "The greatness of peoples springs from their ability to grasp the grand conceptions of being.",
+    "attribution": "Alexander Crummell",
+    "detail": "Episcopal priest and founder of the American Negro Academy",
+    "source": "Civilization the Primal Need of the Race",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31268/pg31268-images.html",
+    "group": "cl",
+    "pillar": "education",
+    "year": 1898
+  },
+  {
+    "text": "Character is the foundation upon which everything else must rest if it is to endure, if it is to be of any permanent value in the elevation of the race.",
+    "attribution": "Francis J. Grimké",
+    "detail": "Presbyterian minister in Washington, D.C.",
+    "source": "Fifty Years of Freedom",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/55548/pg55548-images.html",
+    "group": "cl",
+    "pillar": "morality",
+    "year": 1913
+  },
+  {
     "text": "The God who gave us life gave us liberty at the same time.",
     "attribution": "Thomas Jefferson",
     "detail": "Third President of the United States",
