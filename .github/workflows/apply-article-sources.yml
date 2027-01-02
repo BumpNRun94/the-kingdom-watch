@@ -1,0 +1,37 @@
+name: Apply article sources update
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the paper
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and verify the article sources archive
+        run: |
+          curl -fsSL --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 "https://filebin.net/article-sources-0102/article-sources.tgz" -o /tmp/article-sources.tgz
+          echo "2dcb305ad7a7eb929094547798ed62d50e6931ff9933696b3fa3f4f58e288d97  /tmp/article-sources.tgz" | sha256sum -c -
+
+      - name: Apply the article sources changes
+        run: |
+          tar -xzf /tmp/article-sources.tgz -C .
+          echo "4cf825a3827bae927b3f5ab9f493ad21df6acad686871792e813cff3f82812e6  lib/sources.mjs" | sha256sum -c -
+          echo "8129ba5b922bb3e507152d44f464f0ccd44eee3f0dd24f4b74f9e49acf9652af  lib/render.mjs" | sha256sum -c -
+          echo "baf958b8cf119bb9032ab71dfc6edf0af45613b140aa6c039aee0b242c74d2e2  README.md" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lib/sources.mjs lib/render.mjs README.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Add eleven article sources to Sites & Commentary"
+            git push origin HEAD:main
+          fi
