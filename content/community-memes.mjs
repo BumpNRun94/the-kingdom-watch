@@ -2,6 +2,73 @@
 // Images are stored in content/meme-images and copied to public/memes at build time.
 // Each item links to its original post so readers can view the source.
 export default {
+  bibleIsFunny: {
+    sourceName: "The Bible is Funny",
+    sourceNote: "on Facebook",
+    sourceUrl: "https://www.facebook.com/thebibleisfunny",
+    items: [
+      {
+        caption: "One Million People, Every December 31",
+        alt: "Text meme from The Bible is Funny: one million people every December 31, “we will spend the night in the square” (Genesis 19:2)",
+        image: "tbif-new-years-eve.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747955816681"
+      },
+      {
+        caption: "Are You Going Out for New Year's?",
+        alt: "Text meme from The Bible is Funny: them, are you going out for New Year's? me, “No, I am far too old...” (2 Samuel 19:34)",
+        image: "tbif-too-old.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747952483348"
+      },
+      {
+        caption: "Anything to Be Healthier Next Year",
+        alt: "Text meme from The Bible is Funny: doctor says drink water, get sleep, exercise; me, “This is a hard teaching. Who can accept it?” (John 6:60)",
+        image: "tbif-hard-teaching.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747949150015"
+      },
+      {
+        caption: "New Year... New Wine",
+        alt: "Text meme from The Bible is Funny: new year... new wine (Genesis 27:28)",
+        image: "tbif-new-wine.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747945816682"
+      },
+      {
+        caption: "Nonchalant with Your Crush",
+        alt: "Text meme from The Bible is Funny: when you have been acting nonchalant with your crush all night, but then midnight hits, “Then Jacob kissed Rachel and wept loudly” (Genesis 29:11)",
+        image: "tbif-jacob-rachel.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747942483349"
+      },
+      {
+        caption: "Resting Your Eyes on the Couch",
+        alt: "Text meme from The Bible is Funny: what you tell yourself while you rest your eyes on the couch, “I rise at midnight” (Psalm 119:62)",
+        image: "tbif-midnight.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747939150016"
+      },
+      {
+        caption: "The Same Exact Resolutions",
+        alt: "Text meme from The Bible is Funny: aren't those the same exact resolutions you made last year? “You should mind your own business...” (1 Thessalonians 4:11)",
+        image: "tbif-resolutions.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747935816683"
+      },
+      {
+        caption: "Auld Acquaintances",
+        alt: "Text meme from The Bible is Funny: no one, Auld acquaintances, “I am forgotten...” (Psalms 31:12)",
+        image: "tbif-auld-acquaintances.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1756747932483350"
+      },
+      {
+        caption: "Times Square on New Year's Eve",
+        alt: "Text meme from The Bible is Funny: Times Square on NYE be like, “every leg will be wet with urine” (Ezekiel 7:17)",
+        image: "tbif-times-square.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1755229532635190"
+      },
+      {
+        caption: "One of You Will Betray Me",
+        alt: "Meme from The Bible is Funny: Jesus says one of you will betray me, and the disciples ask WHAT!! Who??",
+        image: "tbif-betray.jpg",
+        sourceUrl: "https://www.facebook.com/photo.php?fbid=1749212136570263"
+      }
+    ]
+  },
   bestChristian: {
     sourceName: "The Best Christian Memes",
     sourceNote: "on Facebook",
