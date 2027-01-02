@@ -95,7 +95,8 @@ async function main() {
   const assetBase = webBase ? `${webBase}/memes` : "memes";
   const flagBase = webBase ? `${webBase}/flags` : "flags";
   const issue = await collectIssue(date, { offline });
-  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase });
+  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, interactive: true });
+  const emailHtml = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase, interactive: false });
   const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase });
   const subject = renderSubject(issue);
 
@@ -107,6 +108,7 @@ async function main() {
   fs.writeFileSync(path.join(publicDir, "today.txt"), text, "utf8");
   fs.writeFileSync(path.join(publicDir, ".nojekyll"), "", "utf8");
   fs.writeFileSync(path.join(archiveDir, `${key}.html`), html, "utf8");
+  fs.writeFileSync(path.join(archiveDir, `${key}.txt`), text, "utf8");
 
   const outArg = flagValue("--out");
   if (outArg) {
@@ -130,7 +132,7 @@ async function main() {
       setOutput("sent", "false");
       return;
     }
-    await sendMail({ from, to, subject, text, html, user: from, pass, fromName: "The Kingdom Watch" });
+    await sendMail({ from, to, subject, text, html: emailHtml, user: from, pass, fromName: "The Kingdom Watch" });
     writeLastSent({
       dateKey: key,
       issueNo: issue.issueNo,
