@@ -8,6 +8,7 @@ import {
 import { collectIssue } from "./lib/sources.mjs";
 import { renderHtml, renderText, renderSubject } from "./lib/render.mjs";
 import { sendMail, smtpCheck } from "./lib/smtp.mjs";
+import { writeFlags } from "./lib/flags.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 loadEnv(ROOT);
@@ -23,7 +24,7 @@ function flagValue(name) {
 
 const timezone = process.env.PAPER_TIMEZONE || "America/New_York";
 const targetHour = Number(process.env.PAPER_HOUR || 6);
-const name = process.env.PAPER_NAME || "Christopher";
+const name = process.env.PAPER_NAME || "Kingdom Crusader";
 const force = hasFlag("--force") || process.env.FORCE_SEND === "1";
 const buildOnly = hasFlag("--build-only");
 const webBase = (process.env.PAPER_WEB_URL || "").trim().replace(/\/+$/, "");
@@ -92,14 +93,16 @@ async function main() {
 
   const webUrl = webBase ? `${webBase}/archive/${key}.html` : "";
   const assetBase = webBase ? `${webBase}/memes` : "memes";
+  const flagBase = webBase ? `${webBase}/flags` : "flags";
   const issue = await collectIssue(date, { offline });
-  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase });
+  const html = renderHtml(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase, flagBase });
   const text = renderText(issue, { name, timezoneLabel: "Eastern", webUrl, assetBase });
   const subject = renderSubject(issue);
 
   const publicDir = path.join(ROOT, "public");
   const archiveDir = path.join(publicDir, "archive");
   fs.mkdirSync(archiveDir, { recursive: true });
+  writeFlags(path.join(publicDir, "flags"));
   fs.writeFileSync(path.join(publicDir, "today.html"), html, "utf8");
   fs.writeFileSync(path.join(publicDir, "today.txt"), text, "utf8");
   fs.writeFileSync(path.join(publicDir, ".nojekyll"), "", "utf8");
